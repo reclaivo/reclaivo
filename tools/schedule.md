@@ -32,3 +32,9 @@ Earlier posts (E1, E2, E4) went out or were removed by the owner. Queue is FULL 
 | E23 | Thu 26 Nov 19:00 | scheduled (Glass, media kit; create_post returned empty payload with no failures key, verify in Publer) |
 | E24 | Fri 27 Nov 19:00 | scheduled (2D promo) |
 Next free slot: Sat 28 Nov 19:00 (1 per day at 19:00 UK, Sunday off). Note: scheduler update_trigger was refused in the 23 Nov run (needs user approval), next run time must be set by Abyan. Pipeline note: build5.py needs a logo_path.txt in a stale scratchpad path (recreated from tools/logo.svg), and the http.server on 8123 must be started with setsid before make_style.
+| E25 | Mon 30 Nov 19:00 | scheduled (Glass, 4 checks before you post) |
+| E26 | Tue 1 Dec 19:00 | scheduled (Walkthrough, agree a date) |
+| E27 | Wed 2 Dec 19:00 | scheduled (2D, post on two feeds) |
+| E28 | Thu 3 Dec 19:00 | scheduled (Glass promo, we help brands; create_post returned empty payload, verify in Publer) |
+Gap note: Sat 28 Nov had no post because the one-shot main task could not re-arm itself (scheduled sessions are refused update_trigger). Next free slot: Fri 4 Dec 19:00, then Sat 5 Dec (Sunday off).
+NEW RULE 29 Nov 2026: voiceover never says the brand name, say we or us.
