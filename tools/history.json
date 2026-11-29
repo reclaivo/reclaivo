@@ -160,6 +160,16 @@
    "id": "E28",
    "topic": "we: 4 ways we help brands",
    "kind": "promo"
+  },
+  {
+   "id": "E29",
+   "topic": "ask a creator for a rate in 4 clicks",
+   "kind": "edu"
+  },
+  {
+   "id": "E30",
+   "topic": "one goal, one ask, one date",
+   "kind": "edu"
   }
  ]
 }

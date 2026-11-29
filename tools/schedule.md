@@ -36,5 +36,7 @@ Next free slot: Sat 28 Nov 19:00 (1 per day at 19:00 UK, Sunday off). Note: sche
 | E26 | Tue 1 Dec 19:00 | scheduled (Walkthrough, agree a date) |
 | E27 | Wed 2 Dec 19:00 | scheduled (2D, post on two feeds) |
 | E28 | Thu 3 Dec 19:00 | scheduled (Glass promo, we help brands; create_post returned empty payload, verify in Publer) |
-Gap note: Sat 28 Nov had no post because the one-shot main task could not re-arm itself (scheduled sessions are refused update_trigger). Next free slot: Fri 4 Dec 19:00, then Sat 5 Dec (Sunday off).
+| E29 | Fri 4 Dec 19:00 | scheduled (Walkthrough, ask for a rate) |
+| E30 | Sat 5 Dec 19:00 | scheduled (2D, one goal one ask one date) |
+Gap note: Sat 28 Nov had no post because the one-shot main task could not re-arm itself (scheduled sessions are refused update_trigger). Next free slot: Mon 7 Dec 19:00 (1 a day Mon to Sat, Sunday off). Zapier calls used since 29 Nov: 12 (6 reels, 24 tasks). A recurring top up task (Mon and Thu 16:30 UK) is needed because scheduled sessions cannot re-arm one-shot tasks.
 NEW RULE 29 Nov 2026: voiceover never says the brand name, say we or us.
