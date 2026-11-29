@@ -2,6 +2,7 @@
 Owner: Abyan. Goal: new Instagram Reels and LinkedIn videos about ONLY influencer marketing agency (IMA) and clipping, posted automatically. Worldwide: never mention any country or the UK.
 
 ## Rules (never break)
+- VOICEOVER NEVER SAYS "Reclaivo" (or "Re clay vee oh"). Say "we" or "us". Check every spoken line before building.
 - Reply starts "Abyan!", never use em or en dashes anywhere (captions, on-screen text, replies), end replies with a separate "Your next task" section.
 - Every reel is new: different hook, topic and wording from everything in tools/history.json. Reuse an old reel only if truly out of ideas.
 - 1 in 4 reels is a genuine promo for Reclaivo (kind "promo"), realistic, no overselling or overclaiming. Allowed claims: we match brands with creators and help with the deal; we turn a long video into short clips that are ready to post; DM or email us. No fake numbers, no guarantees.
@@ -28,7 +29,7 @@ make_week.py already makes frame 0 the designed cover (hook fully shown) via add
 1. `bash tools/pipeline/setup.sh` (rebuilds the workspace, downloads the voice model from GitHub). Then `pip` and playwright chromium are already present; if not, `python3 -m playwright install chromium`.
 2. Read tools/schedule.md and tools/history.json. Work out how many reels are needed to fill every slot from the first unfilled slot through the end of the coming Saturday (cadence above), minus reels already built but unscheduled. Build the shortfall.
 3. Invent new reels. Use WebSearch for current news, platform changes and trends in influencer marketing and clipping, but the reel must stay on IMA or clipping only. Make a spec JSON (example: tools/pipeline/specs-week-2.json): per reel k (P/A/B), ad (hook word with ?, max 6 letters), chips (4 x [text, time, x, y, rotation]), L (exactly 7 lines), tag, src, bg (5 of studio, desk, growth, work1, way2, work5), optional slab (e.g. "{3}" index of the highlighted word in line 3 or 4).
-   - L[0] hook line; L[1] is the big stamp text and MUST be max 5 words (it collides with the logo pill if longer); keep the whole voiceover 15 s or less, spoken lines must fit 15 s in total. Brand is written "Re clay vee oh" in L (spoken correctly, shown as Reclaivo). "DM" is written "D M".
+   - L[0] hook line; L[1] is the big stamp text and MUST be max 5 words (it collides with the logo pill if longer); keep the whole voiceover 15 s or less, spoken lines must fit 15 s in total. NEVER say the brand name in the voiceover (the voice cannot pronounce it, Abyan ordered this 29 Nov 2026). In every spoken line L use "we" or "us" instead (for example "We match brands with creators", "Send us a video"). The name Reclaivo may appear only as on-screen text, the logo and the caption. "DM" is written "D M".
    - Avoid words the voice skips. make_week.py stops and lists any skipped word (OOV): reword and rerun.
 4. `python3 tools/pipeline/make_week.py spec.json /home/claude/out` (use run_in_background, then poll; each 3D reel takes about 10 minutes). It is resumable: if it stops, rerun the same command.
 5. Check one frame sheet of every 3D reel (ffmpeg tile) for overlaps, and durations are under 15 s (the script enforces). Fix and rebuild if wrong.
