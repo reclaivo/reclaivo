@@ -2,7 +2,7 @@ import sys, re, os
 sys.path.insert(0,'/home/claude/build')
 from cardlib import build
 OUT='/home/claude/out/batch1'
-EM="For business enquiries: connect@abyanhammad.com"
+EM="For enquiries: connect@abyanhammad.com"
 def slides(s1, s2, s3):
     return [s1,s2,s3]
 POSTS=[]
