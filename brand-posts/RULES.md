@@ -8,7 +8,7 @@ Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
 
 ## MODE
-MODE = DRAFT. Save every post to Buffer with saveToDraft true and the intended time written in your report. Do NOT schedule. Abyan reviews and approves, then says "go auto". Only after he says so does MODE become AUTO (customScheduled with dueAt, no approval stops).
+MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. Never exceed 10 scheduled posts per channel.
 
 ## Content rules
 - Educational, real researched and verified numbers with a named source. No fabricated figures. No claims of own experience or client results. Opinion only in plain first person ("I would...").
@@ -49,5 +49,5 @@ Next new post number: 07 (violet). Texts of 01 to 06 are in brand-posts/_texts f
 Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "Your next task" section. List each draft: post number, topic, time proposed, whether it is saved in Buffer. Never ask him to check things repeatedly.
 
 
-## STATUS (7 Dec 2026, 21:10 UK)
-Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are saved as Buffer DRAFTS on both channels (LinkedIn PDF, X 3 images), waiting for Abyan's approval. Do NOT recreate them. Next new post number: 07 (violet).
+## STATUS (7 Dec 2026, 21:12 UK)
+Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are BUILT (PDF, PNGs and texts in this repo, texts in _texts) but NOT yet in Buffer (earlier drafts were deleted). Schedule them first, then build 07 onward. Check Buffer list_posts before creating anything so nothing is duplicated.
