@@ -10,6 +10,16 @@ Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
 ## MODE
 MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. Never exceed 10 scheduled posts per channel.
 
+## ACCURACY (research must be verified, never assumed)
+Abyan's rule: no guessing, no figures from memory, no "approximately" invented numbers.
+- Every number, year and source name in a post must come from a WebSearch result retrieved in THIS run. Use mode "extended" for the hard to find facts. Never use training memory for a statistic.
+- Verify each headline number in at least two independent results (the original publisher or study plus one other that quotes it). If only one result shows it, treat it as unverified and choose another statistic.
+- Copy the figure exactly as published (same percentage, same unit, same year, same sample or population, for example "US adults" or "audits of 54 spreadsheets"). Do not round up or reword in a way that changes the meaning. If the finding comes from a specific sector (for example healthcare), say so in the caveat.
+- Name the source, publisher and year in the sources line exactly as found. Do not invent titles or authors. If a title cannot be confirmed, cite the publisher and year only.
+- Prefer primary sources (government, regulators, universities, peer reviewed studies, large named surveys). No blogs, vendors quoting themselves, or unnamed "studies show".
+- Before scheduling, write a short verification note in the repo file brand-posts/postNN/SOURCES.md listing each number, the source, and the URLs of the search results that confirmed it. If any number lacks two confirmations, do not schedule that post.
+- Never claim causation the source does not claim. Keep the honest caveat sentence about evidence quality.
+
 ## NEVER WAIT FOR APPROVAL (unattended runs)
 Runs happen with nobody present. A prompt asking to allow a website or tool cannot be answered and would stall the whole run.
 - Research with WebSearch only (use the search snippets and the source name, year and number they quote). Verify each number appears in at least two independent results (or the original publisher result). Do NOT use WebFetch on websites you have not already used, because it asks for approval.
