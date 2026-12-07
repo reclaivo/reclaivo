@@ -29,6 +29,9 @@ MODE = DRAFT. Save every post to Buffer with saveToDraft true and the intended t
 - Builder code is in brand-posts/_builder (cardlib.py, post01_cards.py, gen_batch1.py). Copy gen_batch1.py as the pattern. Needs python reportlab and pdftoppm. Render PNGs, LOOK at each slide to check nothing overflows or overlaps.
 - Put PNGs in brand-posts/postNN/, commit and push, confirm the raw URL returns HTTP 200 before using it.
 
+## File naming
+Name every PDF and PNG descriptively and appropriately, for example Post07_<Short_Topic>_Carousel.pdf and Post07_<Short_Topic>_Slide-01.png (topic and key number in the name, no vague names). The Buffer document title must be a clean human title.
+
 ## Buffer rules
 - get_account first (timezone Europe/London, currentTime). list_channels for the LinkedIn and X channel IDs. Never guess IDs.
 - create_post per channel, schedulingType automatic, text, LinkedIn channel: assets = the PDF document (see MEDIA RULE). X channel: assets = 3 images (each with altText), same full text.
@@ -44,3 +47,7 @@ Next new post number: 07 (violet). Texts of 01 to 06 are in brand-posts/_texts f
 
 ## Report to Abyan
 Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "Your next task" section. List each draft: post number, topic, time proposed, whether it is saved in Buffer. Never ask him to check things repeatedly.
+
+
+## STATUS (7 Dec 2026, 21:10 UK)
+Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are saved as Buffer DRAFTS on both channels (LinkedIn PDF, X 3 images), waiting for Abyan's approval. Do NOT recreate them. Next new post number: 07 (violet).
