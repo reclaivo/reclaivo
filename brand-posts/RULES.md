@@ -10,6 +10,18 @@ Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
 ## MODE
 MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. Never exceed 10 scheduled posts per channel.
 
+## ANTI AI SLOP (highest priority, overrides everything else)
+Abyan's main requirement: nothing may ever look or read like AI slop. Before saving or scheduling ANY post, run this check and rewrite until every line passes:
+- Banned openers and phrases: "In today's fast paced world", "Let's dive in", "Here's the thing", "game changer", "unlock", "supercharge", "leverage", "revolutionise", "elevate", "seamless", "robust", "delve", "landscape", "journey", "it is important to note", "in conclusion", "the power of", "whether you are X or Y", "not just X but Y" and "it is not X, it is Y" constructions, rhetorical question openers, emoji, arrows, bullet spam, and any filler praise.
+- No lists of three adjectives, no stacked one line dramatic sentences, no "Here is why" cliffhangers, no motivational tone, no hype.
+- Every post must contain specific checkable facts (a real number, a named source and year) and plain concrete advice a small business owner can act on this week.
+- Sentence rhythm must vary: mix short and longer sentences, calm and dry tone, a little casual, slightly imperfect in the minor ways already specified (a few missing commas, small repetitions, never miss full stops).
+- Read the Post 01 text and Posts 02 to 06 texts (brand-posts/_texts) and match their voice. If a draft sounds more polished or more excited than those, rewrite it plainer.
+- Do not reuse the same sentence patterns or the same opening structure in two posts in a row. Vary the hook shape (number first, question about the business, plain statement).
+- Slides: no stock phrases, no decorative filler text, no fake counts. Only facts, steps and sources.
+- Self check: after writing, ask whether a normal small business owner would think a person wrote this. If any sentence could appear in any generic AI post, delete or replace it with something specific.
+- If a post cannot pass, do not schedule it. Report it to Abyan instead.
+
 ## Content rules
 - Educational, real researched and verified numbers with a named source. No fabricated figures. No claims of own experience or client results. Opinion only in plain first person ("I would...").
 - Never post about automating content production. Stay on small business operations. Avoid arguable claims. Must never look like AI slop.
