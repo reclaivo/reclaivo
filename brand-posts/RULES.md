@@ -1,0 +1,45 @@
+# Abyan personal brand: master rules (read fully before doing anything)
+
+Owner: Abyan. Faceless brand on LinkedIn (abyanhammad) and X (abyanhammad_, Premium+). Topic: AI and automation for small business operations (global, occasional UK). Sells nothing. Goal: audience, community, brand deals.
+Posting tool: Buffer MCP (mcp__Buffer__*). NEVER use Zapier (any), Publer, or Instagram.
+Image host: public GitHub repo reclaivo/reclaivo, raw URL https://raw.githubusercontent.com/reclaivo/reclaivo/main/brand-posts/postNN/<file>.png
+Commit messages must end with:
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
+
+## MODE
+MODE = DRAFT. Save every post to Buffer with saveToDraft true and the intended time written in your report. Do NOT schedule. Abyan reviews and approves, then says "go auto". Only after he says so does MODE become AUTO (customScheduled with dueAt, no approval stops).
+
+## Content rules
+- Educational, real researched and verified numbers with a named source. No fabricated figures. No claims of own experience or client results. Opinion only in plain first person ("I would...").
+- Never post about automating content production. Stay on small business operations. Avoid arguable claims. Must never look like AI slop.
+- Never mention Reclaivo, Pixevon, Workflotics or any business name in the post text on LinkedIn or X (colour names are internal only).
+- Hook early: carousel cover and the first lines before "see more". Caption teaches something DIFFERENT from the carousel and ends with a sources line.
+- Human voice: varied sentence lengths, minor repetition, a few missing commas, never miss full stops, casual tone. Structure: point, explain, evaluate, reference, caveat.
+- NEVER write "My take". CTA is a comment ask only. No "follow me", no "one idea a week", no "free lesson" wording.
+- No em dashes, no dashes or hyphens used as punctuation or in compound words in posts. No contractions (possessives only). Check by script before saving.
+- About 5 hashtags per post at the end, relevant (example: #SmallBusiness #Automation #AIAutomation #BusinessOperations #Productivity). Rotate some.
+- Same text for LinkedIn caption and ONE long X post (X Premium long post, full text, not a thread, not truncated).
+
+## Carousel rules
+- Exactly 3 slides, PNG 1080x1350. Same body text size on every slide (bold for emphasis, only the cover title larger). References in italics.
+- Style constant: tweet card style, contour line background, one scalloped blue verified check next to his name, interaction icons start grey and colour gradually across slides.
+- Colour rotation, every post, only these three: violet, blue, lime. Order: 01 violet, 02 blue, 03 lime, 04 violet, 05 blue, 06 lime, 07 violet, 08 blue, 09 lime, then repeat.
+- Builder code is in brand-posts/_builder (cardlib.py, post01_cards.py, gen_batch1.py). Copy gen_batch1.py as the pattern. Needs python reportlab and pdftoppm. Render PNGs, LOOK at each slide to check nothing overflows or overlaps.
+- Put PNGs in brand-posts/postNN/, commit and push, confirm the raw URL returns HTTP 200 before using it.
+
+## Buffer rules
+- get_account first (timezone Europe/London, currentTime). list_channels for the LinkedIn and X channel IDs. Never guess IDs.
+- create_post per channel, schedulingType automatic, text, assets = 3 images (each with altText). X channel gets the same full text.
+- Free plan cap: 10 scheduled posts per channel. Count first with list_posts. Do not exceed.
+- If any call fails once: STOP and report. No trial and error, no retry variations.
+
+## Posting rate and times (UK time)
+2 posts a day, ongoing, no end. Weekdays about 11:00 and 16:00. Weekends about 09:00 and 16:00. (Buffer data: best LinkedIn slots Wed 4 pm, Fri 3 to 4 pm, 3 to 8 pm weekdays; Sprout: Tue to Thu midday to 5 pm.)
+
+## Research rules for NEW posts
+Search the web for a real current statistic from a named reputable source (government, regulator, big survey, peer reviewed). Open the source page to verify the exact number and wording. Topics: small business operations (late payments, admin time, enquiries, scheduling, invoicing, reviews, cash flow, spreadsheets, onboarding, customer support). Do not repeat earlier topics: Post 01 retyping data between tools (Sage), 02 fast replies to enquiries, 03 UK late payments, 04 text reminders and missed appointments, 05 spreadsheet errors, 06 online reviews.
+Next new post number: 07 (violet). Texts of 01 to 06 are in brand-posts/_texts for tone reference.
+
+## Report to Abyan
+Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "Your next task" section. List each draft: post number, topic, time proposed, whether it is saved in Buffer. Never ask him to check things repeatedly.
