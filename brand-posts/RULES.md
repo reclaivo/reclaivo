@@ -23,6 +23,7 @@ Abyan's main requirement: nothing may ever look or read like AI slop. Before sav
 - If a post cannot pass, do not schedule it. Report it to Abyan instead.
 
 ## Content rules
+- NO PRODUCT PROMOTION (standing rule): never name or promote any software product, app or vendor in slides, captions or hashtags (no Zapier, Make, n8n, IFTTT, HubSpot, Calendly, Xero, QuickBooks, ChatGPT, Buffer and so on). Say generic things like "an automation tool", "your booking tool", "your invoicing software". The only names allowed are the sources of research figures (for example Sage, BrightLocal, a government body, a university). Check by script on the slide text (pdftotext) and the caption before saving.
 - Educational, real researched and verified numbers with a named source. No fabricated figures. No claims of own experience or client results. Opinion only in plain first person ("I would...").
 - Never post about automating content production. Stay on small business operations. Avoid arguable claims. Must never look like AI slop.
 - Never mention Reclaivo, Pixevon, Workflotics or any business name in the post text on LinkedIn or X (colour names are internal only).
