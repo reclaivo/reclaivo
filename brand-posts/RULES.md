@@ -20,6 +20,7 @@ MODE = DRAFT. Save every post to Buffer with saveToDraft true and the intended t
 - No em dashes, no dashes or hyphens used as punctuation or in compound words in posts. No contractions (possessives only). Check by script before saving.
 - About 5 hashtags per post at the end, relevant (example: #SmallBusiness #Automation #AIAutomation #BusinessOperations #Productivity). Rotate some.
 - Same text for LinkedIn caption and ONE long X post (X Premium long post, full text, not a thread, not truncated).
+- MEDIA RULE: LinkedIn gets the carousel as ONE PDF DOCUMENT (3 pages), never separate images. In Buffer use assets [{document:{url:<raw PDF url>, title:<post title>, thumbnailUrl:<raw url of slide 1 PNG>}}] on the LinkedIn channel. X gets the 3 PNG images. Always build the PDF (brand-posts/postNN/PostNN_Carousel.pdf) and push it with the PNGs.
 
 ## Carousel rules
 - Exactly 3 slides, PNG 1080x1350. Same body text size on every slide (bold for emphasis, only the cover title larger). References in italics.
@@ -30,7 +31,7 @@ MODE = DRAFT. Save every post to Buffer with saveToDraft true and the intended t
 
 ## Buffer rules
 - get_account first (timezone Europe/London, currentTime). list_channels for the LinkedIn and X channel IDs. Never guess IDs.
-- create_post per channel, schedulingType automatic, text, assets = 3 images (each with altText). X channel gets the same full text.
+- create_post per channel, schedulingType automatic, text, LinkedIn channel: assets = the PDF document (see MEDIA RULE). X channel: assets = 3 images (each with altText), same full text.
 - Free plan cap: 10 scheduled posts per channel. Count first with list_posts. Do not exceed.
 - If any call fails once: STOP and report. No trial and error, no retry variations.
 
