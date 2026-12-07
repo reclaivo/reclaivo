@@ -1,0 +1,23 @@
+POST 01: X SINGLE POST (1610 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+If a customer's name and address get typed into your systems more than once you have found a task worth automating. Here is how to find them all and what to do next.
+
+Start with one real customer. Trace that customer from the first enquiry all the way to the final invoice and write down every single place their details are typed. It is common to find the same details entered in several places, because each tool was bought for one job and never linked to the others.
+
+Then put a rough time and a weekly count against each retype. Biggest total is your first target.
+
+The fix is simpler than it sounds. Nearly every automation is a trigger and an action, when this happens in one app do that in another. For example when someone submits your enquiry form, add a row to your customer sheet and send them a confirmation email. No retyping. It runs the same way every time.
+
+Tidy the process before you build anything, because a rule copies whatever it is given, mistakes included. Decide which tool holds the master copy of a customers details and let the others read from it.
+
+The carousel covers the four ways to connect tools and the order I would try them in.
+
+I would start with the one task nobody would miss doing, which is usually the dullest. Dull jobs are often the repeated ones so a small fix there pays back fastest. A quick win also makes the next quick win easier to justify.
+
+Comment with the two tools in your business that you think could be automated or that most need a link between them.
+
+Source for the carousel: Sage, "The £31bn tech tangle" (September 2026).
+
+#SmallBusiness #Automation

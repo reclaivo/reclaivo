@@ -1,0 +1,21 @@
+POST 04: X SINGLE POST (1672 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+Text reminders cut missed clinic appointments by a quarter in a review of the evidence. 15% of people missed an appointment after a reminder, compared with 21% who got none. Here is how to put that to use if you take bookings.
+
+First work out what a missed slot costs you. Take your usual price for the job or session and multiply it by the number you lost last month. That is the figure to beat, and it tells you how much effort a fix deserves.
+
+Next, you may not need to phone anyone. A Cochrane review found that text message reminders increased attendance compared with no reminder, and had the same impact as phone call reminders. A text takes seconds, a call takes minutes.
+
+The BMJ Open review also concluded that sending more than one notification could improve attendance further. So a confirmation at booking plus a reminder before the day may do more than either alone. I would keep it to two or three messages so it never feels like spam.
+
+However, there is one catch. All of this evidence comes from healthcare, and the Cochrane authors rated the quality as low to moderate. A salon or a tradesperson is a different setting, so test it yourself for a month and compare your no show count.
+
+The carousel covers the three messages to send. I would start with the reminder text, because it is the one thing the research actually measured.
+
+Comment with the booking tool you use, or whether you send reminders at all.
+
+Sources: BMJ Open (2016), Using digital notifications to improve attendance in clinic: systematic review and meta analysis. Cochrane Review, Mobile phone messaging reminders for attendance at healthcare appointments.
+
+#SmallBusiness #Automation

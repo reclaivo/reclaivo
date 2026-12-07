@@ -1,0 +1,23 @@
+POST 05: X SINGLE POST (1689 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+In audits of 54 business spreadsheets carried out since 1997, 91% contained errors. That is from research by Raymond Panko at the University of Hawaii. It sounds extreme, and it is a small sample, but the reason behind it is simple and worth understanding.
+
+Errors build up with size. In the audits that measured it, between 0.4% and 2.5% of cells had a mistake. At 1% a sheet with 1,000 cells would be expected to hold about ten mistakes, and that is only an example. Add more rows and the problem grows with them. So the question is rarely whether a mistake exists, it is whether it matters.
+
+The practical fix is to type less. Every time a figure is typed again that is another chance for a slip, so one master copy that everything else reads from removes whole categories of mistake.
+
+Then add a check you can see. Put a cell that adds the total a second way and shows a warning if the two do not match. It takes a couple of minutes and catches the silly ones.
+
+However, there is one catch. Dropdowns and locks stop typing slips, but they do not stop a formula that was built wrongly in the first place. That needs a person checking it, ideally someone who did not build it.
+
+The carousel covers four habits and I would begin with the master sheet. It is the one that tackles the problem at the source.
+
+On the evidence, the audits are small and some are older, so please treat 91% as a warning and not a forecast for your own sheet.
+
+Comment with the spreadsheet your business depends on most, whether quotes, stock or customers.
+
+Sources: Raymond Panko, University of Hawaii, Spreadsheet Errors: What We Know. What We Think We Can Do. (arXiv 0802.3457).
+
+#SmallBusiness #Spreadsheets

@@ -1,0 +1,23 @@
+POST 03: X SINGLE POST (1837 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+Late payments cost the UK economy almost £11bn a year, and each business that gets hit loses about 86 hours of staff time to them. That comes from the Department for Business and Trade research published in July 2025. Here is how to put a number on it for your own business and what usually helps.
+
+Start with your own chasing. Count the invoices you chased last month and allow five minutes for each email or call. Add it up and multiply by twelve. That is your own version of the 86 hours.
+
+Then look at the front end. Late payment often starts before the invoice exists, in a vague agreement. Put the payment terms in writing before the work starts, with a clear due date. A customer cannot be late against a date nobody set.
+
+Next make it easy to pay. Put a payment link on the invoice so the customer does not have to hunt for your bank details. Small change, one less excuse.
+
+However, there is one catch. Automatic reminders only work when the invoice data is right. A wrong amount or a wrong email address just sends a wrong reminder faster. Check the details once before you switch anything on.
+
+The carousel covers three steps and I would turn reminders on first. I would send the first one a few days before the due date rather than after, because it reads as helpful and not as chasing.
+
+For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates. The interest of 8% plus base rate applies to business to business debts unless your contract sets a different rate.
+
+Comment with the tool you use to send your invoices and whether it sends reminders.
+
+Sources: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025). GOV.UK, Charging interest on commercial debt.
+
+#SmallBusiness #LatePayments

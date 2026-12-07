@@ -1,0 +1,135 @@
+import sys, re
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.colors import HexColor, Color
+from reportlab.lib.utils import ImageReader
+import numpy as np
+from PIL import Image
+from scipy.ndimage import gaussian_filter
+import textures
+L="/usr/share/fonts/truetype/liberation/"
+pdfmetrics.registerFont(TTFont("R",L+"LiberationSans-Regular.ttf"))
+pdfmetrics.registerFont(TTFont("B",L+"LiberationSans-Bold.ttf"))
+pdfmetrics.registerFont(TTFont("I",L+"LiberationSans-Italic.ttf"))
+W,H=1080,1350
+PALS={"violet":dict(base=(240,235,250),line=(130,105,205),acc="#6D28D9",pg="#4B3A8F"),
+      "blue":dict(base=(232,243,254),line=(80,140,225),acc="#1570EF",pg="#2C5A94"),
+      "lime":dict(base=(243,249,224),line=(120,165,45),acc="#4D7C0F",pg="#4F6B1C"),
+      "rose":dict(base=(253,236,242),line=(215,95,140),acc="#BE185D",pg="#9D2A5C"),
+      "teal":dict(base=(225,245,243),line=(50,150,140),acc="#0F766E",pg="#2A6B66"),
+      "amber":dict(base=(254,243,224),line=(225,150,40),acc="#B45309",pg="#8A5A1E")}
+INK=HexColor("#0F1419"); SUB=HexColor("#536471"); EDGE=HexColor("#E1E8ED"); DIV=HexColor("#EFF3F4")
+CX,CW,PAD=70,940,52; TW=CW-2*PAD
+def tokenize(text):
+    toks=[]; pending=False
+    for idx,seg in enumerate(text.split("**")):
+        hi=(idx%2==1); first=True
+        for m in re.finditer(r"(\s*)(\S+)",seg):
+            lead,word=m.group(1),m.group(2)
+            sb=bool(lead) or (first and pending)
+            if not toks: sb=False
+            toks.append((word,hi,sb)); first=False
+        pending=seg.endswith(" ") or (seg=="" and pending)
+    return toks
+def wrap(text,size):
+    lines=[[]];cur=0;sp=pdfmetrics.stringWidth(" ","R",size)
+    for w,hi,sb in tokenize(text):
+        ww=pdfmetrics.stringWidth(w,"B" if hi else "R",size)
+        add=ww+(sp if (sb and lines[-1]) else 0)
+        if lines[-1] and cur+add>TW: lines.append([]);cur=0;add=ww;sb=False
+        cur+=add; lines[-1].append((w,hi,sb))
+    return lines
+def icons(c,y,i=99,n=10):
+    T=(3,5,7,9) if n>5 else ((3,4,5,5) if n>3 else (2,3,3,3))
+    c.setStrokeColor(SUB); c.setLineWidth(4); c.setLineCap(1); c.setLineJoin(1)
+    xs=[CX+PAD+20, CX+PAD+240, CX+PAD+460, CX+PAD+680]
+    c.setStrokeColor(HexColor("#1D9BF0") if i>=T[2] else SUB); x=xs[0]; c.roundRect(x-22,y-16,44,32,10,fill=0,stroke=1); c.line(x-8,y-16,x-14,y-28); c.line(x-14,y-28,x+2,y-16)
+    c.setStrokeColor(HexColor("#00A870") if i>=T[1] else SUB); x=xs[1]; c.line(x-20,y+14,x+16,y+14); c.line(x+16,y+14,x+8,y+22); c.line(x+16,y+14,x+8,y+6)
+    c.line(x+20,y-14,x-16,y-14); c.line(x-16,y-14,x-8,y-6); c.line(x-16,y-14,x-8,y-22)
+    lk=i>=T[0]; c.setStrokeColor(HexColor("#F91880") if lk else SUB); c.setFillColor(HexColor("#F91880")); x=xs[2]; p=c.beginPath(); s=22
+    p.moveTo(x,y-0.9*s); p.curveTo(x-1.5*s,y-0.1*s,x-0.8*s,y+1.1*s,x,y+0.4*s)
+    p.curveTo(x+0.8*s,y+1.1*s,x+1.5*s,y-0.1*s,x,y-0.9*s); c.drawPath(p,stroke=1,fill=1 if lk else 0)
+    c.setStrokeColor(HexColor("#1D9BF0") if i>=T[3] else SUB); x=xs[3]; c.line(x,y+22,x,y-8); c.line(x,y+22,x-9,y+13); c.line(x,y+22,x+9,y+13)
+    c.line(x-18,y-4,x-18,y-20); c.line(x-18,y-20,x+18,y-20); c.line(x+18,y-20,x+18,y-4)
+def x_logo(c,x,y,s):
+    c.saveState(); c.setFillColor(INK); c.setStrokeColor(INK)
+    p=c.beginPath(); p.moveTo(x,y+s); p.lineTo(x+0.28*s,y+s); p.lineTo(x+s,y); p.lineTo(x+0.72*s,y); p.close(); c.drawPath(p,fill=1,stroke=0)
+    c.setLineWidth(s*0.1); c.setLineCap(0); c.line(x+0.04*s,y+0.02*s,x+0.43*s,y+0.5*s); c.line(x+0.57*s,y+0.64*s,x+0.96*s,y+0.98*s)
+    c.restoreState()
+def li_logo(c,x,y,s):
+    c.saveState(); c.setFillColor(HexColor("#0A66C2")); c.roundRect(x,y,s,s,s*0.2,fill=1,stroke=0)
+    c.setFillColor(HexColor("#FFFFFF")); c.setFont("B",s*0.62); c.drawCentredString(x+s*0.5,y+s*0.2,"in")
+    c.restoreState()
+def x_badge(c,x,y,s):
+    import math
+    c.saveState(); c.setFillColor(HexColor("#1D9BF0"))
+    p=c.beginPath(); n=8
+    for k in range(n*2):
+        a=math.pi*k/n; r=s/2*(1.0 if k%2==0 else 0.80)
+        px,py=x+s/2+r*math.cos(a),y+s/2+r*math.sin(a)
+        (p.moveTo if k==0 else p.lineTo)(px,py)
+    p.close(); c.drawPath(p,fill=1,stroke=0)
+    c.setStrokeColor(HexColor("#FFFFFF")); c.setLineWidth(s*0.11); c.setLineCap(1); c.setLineJoin(1)
+    c.line(x+s*0.28,y+s*0.5,x+s*0.44,y+s*0.34); c.line(x+s*0.44,y+s*0.34,x+s*0.73,y+s*0.67)
+    c.restoreState()
+def li_badge(c,x,y,s):
+    c.saveState(); c.setFillColor(HexColor("#0A66C2"))
+    p=c.beginPath(); p.moveTo(x+s*0.5,y); p.curveTo(x+s*0.2,y+s*0.1,x,y+s*0.12,x,y+s*0.35)
+    p.lineTo(x,y+s*0.72); p.curveTo(x,y+s*0.9,x+s*0.2,y+s*0.96,x+s*0.5,y+s); 
+    p.curveTo(x+s*0.8,y+s*0.96,x+s,y+s*0.9,x+s,y+s*0.72); p.lineTo(x+s,y+s*0.35)
+    p.curveTo(x+s,y+s*0.12,x+s*0.8,y+s*0.1,x+s*0.5,y); p.close(); c.drawPath(p,fill=1,stroke=0)
+    c.setStrokeColor(HexColor("#FFFFFF")); c.setLineWidth(s*0.11); c.setLineCap(1); c.setLineJoin(1)
+    c.line(x+s*0.27,y+s*0.5,x+s*0.43,y+s*0.34); c.line(x+s*0.43,y+s*0.34,x+s*0.74,y+s*0.68)
+    c.restoreState()
+def tweet(c,first,bg,pal,i,n,paras):
+    if not first: c.showPage()
+    c.drawImage(ImageReader(bg),0,0,W,H)
+    blocks=[(wrap(t,s),s,g) for t,s,g in paras]
+    body_h=sum(len(l)*s*1.32 for l,s,g in blocks)+34*(len(blocks)-1)
+    head_h=200; foot_h=130; ch=head_h+body_h+foot_h+90
+    top=H/2+ch/2+20; bot=top-ch
+    for k in range(18):
+        c.setFillColor(Color(0.15,0.1,0.3,alpha=0.011)); e=k*5
+        c.roundRect(CX-e,bot-e-20,CW+2*e,ch+2*e,40+e,fill=1,stroke=0)
+    c.setFillColor(HexColor("#FFFFFF")); c.roundRect(CX,bot,CW,ch,40,fill=1,stroke=0)
+    c.setStrokeColor(EDGE); c.setLineWidth(2); c.roundRect(CX,bot,CW,ch,40,fill=0,stroke=1)
+    c.setFillColor(INK); c.setFont("B",42); c.drawString(CX+PAD,top-90,"Abyan Hammad")
+    nw=pdfmetrics.stringWidth("Abyan Hammad","B",42); x_badge(c,CX+PAD+nw+14,top-90-4,38)
+    c.setFillColor(SUB); c.setFont("R",32)
+    li_logo(c,CX+PAD,top-146,26); c.drawString(CX+PAD+42,top-146,"abyanhammad")
+    x_logo(c,CX+PAD,top-190,26); c.drawString(CX+PAD+42,top-190,"abyanhammad_")
+    for k in range(3): c.circle(CX+CW-PAD-60+k*22,top-84,4.5,fill=1,stroke=0)
+    y=top-head_h-30
+    for lines,size,grey in blocks:
+        for ln in lines:
+            x=CX+PAD; sp=pdfmetrics.stringWidth(" ","R",size)
+            for k,(w,hi,sb) in enumerate(ln):
+                if k>0 and sb: x+=sp
+                f="B" if hi else ("I" if grey=="i" else "R"); c.setFont(f,size); c.setFillColor(HexColor(pal["acc"]) if hi else (SUB if grey else INK))
+                c.drawString(x,y-size*0.9,w); x+=pdfmetrics.stringWidth(w,f,size)
+            y-=size*1.32
+        y-=34
+    c.setStrokeColor(DIV); c.setLineWidth(2); c.line(CX+PAD,bot+foot_h,CX+CW-PAD,bot+foot_h)
+    icons(c,bot+foot_h/2,i,n)
+    c.setFillColor(HexColor(pal["pg"])); c.setFont("R",28); c.drawRightString(W-70,60,f"{i}/{n}")
+
+
+def topo(base_c,line_c,seed=11):
+    textures.W,textures.H=W,H
+    textures.rng=np.random.default_rng(seed)
+    f=textures.field([140,320,700],[0.7,1.0,1.2])
+    f=gaussian_filter(f.astype(np.float32),6)
+    f=(f-f.min())/(f.max()-f.min())
+    lines=np.abs(((f*14)%1.0)-0.5)
+    m=np.clip(1-lines/0.035,0,1)[...,None]**1.5
+    base=np.zeros((H,W,3),np.float32); base[...]=base_c
+    base=base*(1-0.5*m)+np.array(line_c,np.float32)*0.5*m
+    textures.rng=np.random.default_rng(seed+1)
+    return textures.grain(Image.fromarray(np.clip(base,0,255).astype(np.uint8)),1.8)
+
+def build(out,title,slides,palette):
+    c=canvas.Canvas(out,pagesize=(W,H)); c.setTitle(title); c.setAuthor("Abyan Hammad")
+    p=PALS[palette]; n=len(slides); bgs=[topo(p["base"],p["line"],seed=11+7*k) for k in range(n)]
+    for i,paras in enumerate(slides,1): tweet(c,i==1,bgs[i-1],p,i,n,paras)
+    c.showPage(); c.save()
