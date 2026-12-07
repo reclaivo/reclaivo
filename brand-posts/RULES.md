@@ -23,6 +23,9 @@ MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with cr
 - MEDIA RULE: LinkedIn gets the carousel as ONE PDF DOCUMENT (3 pages), never separate images. In Buffer use assets [{document:{url:<raw PDF url>, title:<post title>, thumbnailUrl:<raw url of slide 1 PNG>}}] on the LinkedIn channel. X gets the 3 PNG images. Always build the PDF (brand-posts/postNN/PostNN_Carousel.pdf) and push it with the PNGs.
 
 ## Carousel rules
+- QUALITY BENCHMARK: Post 01 (brand-posts/_texts/Post_01_X_Single_Post.txt) is the approved standard. Every post must be educational and informative: teach the reader HOW to do something and WHY it matters, not just state a fact. Cover: hook with the sourced number, how to measure it in your own business, the fix in simple steps, one catch or caveat, honest note on evidence quality, one first step you would take, then a comment ask. Real, current, checkable sources only. Avoid arguable claims. Never read as AI slop.
+- Slide content: slide 1 cover with the sourced hook, slide 2 the steps, slide 3 where to start and the sources in small italics. Carousel teaches something different from the caption.
+- Colours are the three palette accents already coded in brand-posts/_builder/cardlib.py (palette names violet, blue, lime). Reuse that code so the look stays identical to Posts 01 to 06.
 - Exactly 3 slides, PNG 1080x1350. Same body text size on every slide (bold for emphasis, only the cover title larger). References in italics.
 - Style constant: tweet card style, contour line background, one scalloped blue verified check next to his name, interaction icons start grey and colour gradually across slides.
 - Colour rotation, every post, only these three: violet, blue, lime. Order: 01 violet, 02 blue, 03 lime, 04 violet, 05 blue, 06 lime, 07 violet, 08 blue, 09 lime, then repeat.
