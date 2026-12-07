@@ -10,6 +10,12 @@ Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
 ## MODE
 MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. Never exceed 10 scheduled posts per channel.
 
+## NEVER WAIT FOR APPROVAL (unattended runs)
+Runs happen with nobody present. A prompt asking to allow a website or tool cannot be answered and would stall the whole run.
+- Research with WebSearch only (use the search snippets and the source name, year and number they quote). Verify each number appears in at least two independent results (or the original publisher result). Do NOT use WebFetch on websites you have not already used, because it asks for approval.
+- If any tool or website asks for approval or is blocked, do not wait: drop that source, choose a different statistic or topic that WebSearch can verify, and continue. Never stall.
+- If research really cannot be verified without approval, schedule nothing new for that slot and report it in the final message instead of waiting.
+
 ## ANTI AI SLOP (highest priority, overrides everything else)
 Abyan's main requirement: nothing may ever look or read like AI slop. Before saving or scheduling ANY post, run this check and rewrite until every line passes:
 - Banned openers and phrases: "In today's fast paced world", "Let's dive in", "Here's the thing", "game changer", "unlock", "supercharge", "leverage", "revolutionise", "elevate", "seamless", "robust", "delve", "landscape", "journey", "it is important to note", "in conclusion", "the power of", "whether you are X or Y", "not just X but Y" and "it is not X, it is Y" constructions, rhetorical question openers, emoji, arrows, bullet spam, and any filler praise.
