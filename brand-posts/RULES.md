@@ -1,3 +1,14 @@
+# STRICT PRE-POST CHECKLIST (Abyan, 8 Dec 2026: "save all my rules strictly"). Every run must pass ALL of these before saving, scheduling or posting. A failure means fix first.
+1. EDUCATIONAL: slide 2 teaches something specific and non obvious (mechanism, named rule or public tool, sourced number). Never common sense.
+2. NO INTEREST: no "interest", "base rate", borrowing costs anywhere. Search every slide and caption.
+3. FRAME: run _builder/check_cards.py on the PDF, every page must print OK, and look at slide 2.
+4. TEXT: no dashes or hyphens, no contractions, no "My take", no "free", no "lesson", no software product names, no Reclaivo or business name on LinkedIn.
+5. NUMBERS: researched, from named sources, never invented. Hook leads with the educational point, number follows.
+6. HASHTAGS: about 5, trending and related, no product names.
+7. LINKEDIN = one 3 page PDF. X = long post with 3 PNGs. Same text on both. Last slide contact line exactly "For enquiries: connect@abyanhammad.com". Next colour in rotation.
+8. REMAKING A DELETED OR REPEATED POST: Buffer rejects identical text on a channel within 24 hours ("A post with the same content is already scheduled or was sent"). Either delete the old Buffer entry first or change the opening sentence of the caption, then post. Check each channel separately, since one can succeed while the other fails, and report both outcomes.
+9. If anything fails once, stop and report instead of retrying variations, except the duplicate text fix in item 8.
+
 # Abyan personal brand: master rules (read fully before doing anything)
 
 Owner: Abyan. Faceless brand on LinkedIn (abyanhammad) and X (abyanhammad_, Premium+). Topic: AI and automation for small business operations (global, occasional UK). Sells nothing. Goal: audience, community, brand deals.
