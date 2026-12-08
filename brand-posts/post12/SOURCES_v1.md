@@ -1,0 +1,1 @@
+Post 12 sources (each confirmed in 2+ results): Harvard Business School working paper 2023 (758 consultants, 12.2% more tasks, 25.1% faster, over 40% higher quality, 19 percentage points less correct outside the frontier); HBS Working Knowledge 2023; MIT Sloan Ideas Made to Matter 2023; INFORMS Organization Science.
