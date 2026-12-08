@@ -63,7 +63,7 @@ I would time my own four jobs for a week before changing anything.
 
 Comment which of the four jobs eats most of your week.
 
-Sources: UK Government Digital Service, cross government AI assistant experiment findings report (2 June 2025). GOV.UK, Landmark government trial shows AI could save civil servants nearly 2 weeks a year (June 2025). Department for Work and Pensions, evaluation of its AI assistant trial (29 January 2026).
+Sources: UK Government Digital Service, cross government AI assistant experiment findings report (2 June 2025). UK Government press release, Landmark government trial shows AI could save civil servants nearly 2 weeks a year (June 2025). Department for Work and Pensions, evaluation of its AI assistant trial (29 January 2026).
 
 """+H)
 P['11']=dict(pal='blue',slug='AI_Cut_Writing_Time_By_40_Percent',title='AI cut writing time by 40 percent',
