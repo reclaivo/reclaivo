@@ -88,3 +88,12 @@ Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "
 Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are scheduled in Buffer on both channels (02 Tue 8 Dec 11:00 and 16:00 for 03, 04 Wed 9 Dec 11:00 and 05 at 16:00, 06 Thu 10 Dec 11:00) and their caption hooks were rewritten on 8 Dec to follow the CAPTION HOOK RULE. Always check Buffer list_posts before creating anything so nothing is duplicated. Next new post after the queue: 07 (violet), then 08 blue, 09 lime.
 Update 8 Dec 2026 (backup run): posts 07 to 11 built with _builder/gen_batch2.py (texts in _texts, checks in postNN/SOURCES.md) and queued for Thu 10 Dec 16:00, Fri 11 Dec 11:00 and 16:00, Sat 12 Dec 09:00 and 16:00. Topics used: 07 cash buffer days (violet), 08 onboarding (blue), 09 checklists (lime), 10 cyber breaches and phishing (violet), 11 tax admin time (blue). Next new post: 12 (lime), then 13 violet. Always confirm with list_posts.
 Note: _builder/textures.py was missing from the repo and was recreated on 8 Dec.
+
+## REPLIES TO COMMENTS (standing, 8 Dec 2026)
+Whenever a reply to a comment on one of the posts is needed, do this in order:
+1. Read the post text in brand-posts/_texts first. The reply must agree with the post and use only ideas already in it. Never add a new claim, never disagree with the post, never overstate (no "the one decision", no "just").
+2. Read the comment carefully and work out what the person is really saying: agreeing, adding to the post, asking, or disagreeing. Reply to that.
+3. Acknowledge and thank them kindly. Do not repeat their words or their example back to them. Do not lecture, teach or tell them what to do, because they usually already know it. Do not downplay their point.
+4. Style: 2 to 3 short sentences, casual and human, not polished or neat (no tidy summary line), first person "I would" for opinions, no commenter name, no contractions, no dashes or hyphens, no business or product names.
+5. Check the draft once against all of the above before showing it, and give ONE reply only.
+Approved example (reply to a commenter who said the master copy step deserves the most time): "Appreciate you adding that. I agree, it is one of the decisions I would not rush. Much easier to sort out before anything is built than after."
