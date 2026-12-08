@@ -97,3 +97,9 @@ Whenever a reply to a comment on one of the posts is needed, do this in order:
 4. Style: 2 to 3 short sentences, casual and human, not polished or neat (no tidy summary line), first person "I would" for opinions, no commenter name, no contractions, no dashes or hyphens, no business or product names.
 5. Check the draft once against all of the above before showing it, and give ONE reply only.
 Approved example (reply to a commenter who said the master copy step deserves the most time): "Appreciate you adding that. I agree, it is one of the decisions I would not rush. Much easier to sort out before anything is built than after."
+
+## TOPIC MIX (standing, from 8 Dec 2026, starts with the next post that is not yet built)
+- Reason: verified followers on X (needed for X rewards) are mostly Premium subscribers, who lean towards tech, builders and founders. Add an AI agents angle so the page also reaches them, while keeping the small business operations base.
+- Mix: about 2 posts in 3 stay on small business operations exactly as now. About 1 post in 3 covers AI agents applied to small business operations, for example what an AI agent can handle compared with a simple automation rule, which tasks suit each, how to start safely, and the risks. Spread them out, never two agent posts in a row.
+- Every agent post still follows ALL other rules: real researched numbers from named sources checked in 2 independent results, educational (teach how and why), caption hook leads with the lesson, no own experience or client claims, no product or company names, no hype or arguable claims (no predictions about jobs or the future), never about automating content production, not UK only, human voice, 3 slide carousel, colour rotation continues.
+- Check Buffer list_posts first to see the mix already queued, then continue it. Existing scheduled posts are not changed.
