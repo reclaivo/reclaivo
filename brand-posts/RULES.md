@@ -1,4 +1,5 @@
 # STRICT PRE-POST CHECKLIST (Abyan, 8 Dec 2026: "save all my rules strictly"). Every run must pass ALL of these before saving, scheduling or posting. A failure means fix first.
+0. VERY CLEAR (standing, 8 Dec 2026, Abyan: "All things must be very clear!!"): everything in a slide or caption must be instantly understandable by a small business owner who knows nothing about the topic. Name every thing in full the first time, for example "payment practices report" and never just "the report". Say where it is found (the exact site and page name), who it applies to, and what it means in plain words. No vague references like "it", "this" or "the data" without saying what. No jargon without a plain explanation. After writing, reread each slide as a stranger and fix anything that needs guessing.
 1. EDUCATIONAL: slide 2 teaches something specific and non obvious (mechanism, named rule or public tool, sourced number). Never common sense.
 2. NO INTEREST: no "interest", "base rate", borrowing costs anywhere. Search every slide and caption.
 3. FRAME: run _builder/check_cards.py on the PDF, every page must print OK, and look at slide 2.
