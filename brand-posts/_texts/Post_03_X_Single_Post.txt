@@ -1,19 +1,19 @@
-Late payment is mostly a process problem, and you can start fixing it before an invoice is even sent. Government research from July 2025 puts the cost at almost £11bn a year to the UK economy, with each affected business losing about 86 hours of staff time. Here is how to put a number on it for your own business and what usually helps.
+Many late payments start with a mistake on the invoice itself, so a short check before you send is one of the few fixes fully in your control. In UK government research, 24% of businesses said late payments they received from business customers were down to administrative errors, including invoices that were not logged and other invoicing errors. Here is how to use that.
 
-Start with your own chasing. Count the invoices you chased last month and allow five minutes for each email or call. Add it up and multiply by twelve. That is your own version of the 86 hours.
+Start with the customer. Before the work begins, ask what their accounts team needs on an invoice. Some firms will not pay without a purchase order number, a named approver or a specific email address. A US survey of 100 finance executives in 2013 found that 49% cited invalid or missing purchase order information on invoices as a reason their customers did not pay. It is an older and smaller survey, but the mechanism is easy to see.
 
-Then look at the front end. Late payment often starts before the invoice exists, in a vague agreement. Put the payment terms in writing before the work starts, with a clear due date. A customer cannot be late against a date nobody set.
+Then match the details. The name, address, purchase order number and amounts on your invoice should line up with their order. A mismatch usually means the invoice is set aside until someone has time to ring and ask, and meanwhile the due date keeps passing.
 
-Next make it easy to pay. Put a payment link on the invoice so the customer does not have to hunt for your bank details. Small change, one less excuse.
+Next think about who receives it. Send the invoice to the person who actually pays it, and if the customer wants several people copied in, do that.
 
-However, there is one catch. Automatic reminders only work when the invoice data is right. A wrong amount or a wrong email address just sends a wrong reminder faster. Check the details once before you switch anything on.
+However, there is one catch. Automatic invoicing can apply the right prices to every order, which removes one kind of mistake, but it only works when the customer details it starts with are correct. A wrong contact stored once is repeated on every invoice. Check the customer record first.
 
-The carousel covers three steps and I would turn reminders on first. I would send the first one a few days before the due date rather than after, because it reads as helpful and not as chasing.
+I would begin with the first step and ask every new customer one question before the work starts, what does your invoice need to contain to get paid. It takes a minute and the answers tell you which customers need extra care.
 
-For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates.
+On the evidence, the 24% is a survey of what businesses say caused their delays, so it shows what they believe and not a measured cause. The purchase order figure comes from a small US survey of 100 executives and was reported by the trade press, so please treat it as an indication only.
 
-Comment with the tool you use to send your invoices and whether it sends reminders.
+Comment with the invoice detail that customers most often come back to you about.
 
-Source: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025).
+Sources: Department for Business and Trade and IFF Research, Late payments research: understanding variations in payment performance and practices across business sectors and sizes (September 2024). CFO.com, TermSync survey of 100 finance executives on why customers do not pay invoices (2013).
 
 #SmallBusiness #Automation #AI #CashFlow #Invoicing
