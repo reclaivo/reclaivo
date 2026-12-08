@@ -47,7 +47,7 @@ POSTS.append(dict(
  n="03", pal="lime", file="UK_Late_Payments_86_Hours_Lost_Per_Business", title="How UK small businesses can get paid on time",
  S=[
   [("**Late payments take about 86 hours a year from each UK business they hit.**",52,False),("Over 1.5 million businesses, 28% of the total, are affected each year. At any moment they are owed an estimated **£26 billion**.",44,False),("Department for Business and Trade, Late payments research, July 2025",32,"i")],
-  [("**Three steps to get paid on time.**",44,False),("**1. Invoice the same day.** Send it when the work is done, not at the end of the month.",44,False),("**2. Automate reminders.** Many accounting tools can send one before the due date and another after it.",44,False),("**3. Know your rights.** UK interest on late business debts is 8% plus the Bank of England base rate, unless your contract says otherwise.",44,False),("I would switch on step 2 first.",44,False)],
+  [("**Three steps to get paid on time.**",44,False),("**1. Invoice the same day.** Send it when the work is done, not at the end of the month.",44,False),("**2. Automate reminders.** Many accounting tools can send one before the due date and another after it.",44,False),("**3. Agree terms first.** Put the due date and payment terms in writing before the work starts.",44,False),("I would switch on step 2 first.",44,False)],
   [("**This week, check your overdue invoices.**",44,False),("List every unpaid invoice past its due date and note how long each has been outstanding. Start with the oldest.",44,False),("Comment the tool you use to send invoices and whether it sends reminders.",44,False),("Sources in the caption",32,"i"),(EM,32,True)]],
  caption="""Late payments cost the UK economy almost £11bn a year, and each business that gets hit loses about 86 hours of staff time to them. That comes from the Department for Business and Trade research published in July 2025. Here is how to put a number on it for your own business and what usually helps.
 
@@ -61,23 +61,23 @@ However, there is one catch. Automatic reminders only work when the invoice data
 
 The carousel covers three steps and I would turn reminders on first. I would send the first one a few days before the due date rather than after, because it reads as helpful and not as chasing.
 
-For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates. The interest of 8% plus base rate applies to business to business debts unless your contract sets a different rate.
+For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates.
 
 Comment with the tool you use to send your invoices and whether it sends reminders.
 
-Sources: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025). GOV.UK, Charging interest on commercial debt.
+Source: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025).
 
 #SmallBusiness #LatePayments #Invoicing #SME #UKBusiness""",
  thread=[
   (1,"Late payments take about 86 hours a year from each UK business they hit. Over 1.5 million businesses, 28% of the total, are affected every year.\n\nHere is how to get paid on time. A thread."),
   (0,"Put your own number on it. Count last month's chased invoices, allow five minutes for each email or call, and multiply by twelve."),
   (0,"Late payment often starts before the invoice. Put payment terms in writing before the work starts, with a clear due date.\n\nA customer cannot be late against a date nobody set."),
-  (2,"Three steps: invoice the same day the work is done, automate reminders before and after the due date, and know your rights on interest."),
+  (2,"Three steps: invoice the same day the work is done, automate reminders before and after the due date, and agree the payment terms in writing before the work starts."),
   (0,"Put a payment link on every invoice so the customer does not have to hunt for your bank details."),
   (0,"One catch. Automatic reminders only work if the invoice data is right. A wrong amount or email address just sends a wrong reminder faster.\n\nCheck once before switching anything on."),
-  (3,"In the UK, interest on late business to business debts is 8% plus the Bank of England base rate, unless your contract says otherwise.\n\nI would send the first reminder before the due date.\n\nComment the tool you use to send invoices."),
+  (3,"Agree the due date and payment terms in writing before the work starts.\n\nI would send the first reminder before the due date.\n\nComment the tool you use to send invoices."),
  ],
- sources="Sources: Department for Business and Trade, Late payments research (July 2025). GOV.UK, Charging interest on commercial debt."))
+ sources="Source: Department for Business and Trade, Late payments research (July 2025)."))
 
 # ---------- POST 04
 POSTS.append(dict(

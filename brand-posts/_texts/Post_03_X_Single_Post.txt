@@ -10,10 +10,10 @@ However, there is one catch. Automatic reminders only work when the invoice data
 
 The carousel covers three steps and I would turn reminders on first. I would send the first one a few days before the due date rather than after, because it reads as helpful and not as chasing.
 
-For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates. The interest of 8% plus base rate applies to business to business debts unless your contract sets a different rate.
+For the evidence, the research was done by London Economics for the government and built from a survey plus modelling, so treat the figures as estimates.
 
 Comment with the tool you use to send your invoices and whether it sends reminders.
 
-Sources: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025). GOV.UK, Charging interest on commercial debt.
+Source: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025).
 
 #SmallBusiness #Automation #AI #CashFlow #Invoicing
