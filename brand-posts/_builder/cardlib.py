@@ -21,6 +21,7 @@ PALS={"violet":dict(base=(240,235,250),line=(130,105,205),acc="#6D28D9",pg="#4B3
       "amber":dict(base=(254,243,224),line=(225,150,40),acc="#B45309",pg="#8A5A1E")}
 INK=HexColor("#0F1419"); SUB=HexColor("#536471"); EDGE=HexColor("#E1E8ED"); DIV=HexColor("#EFF3F4")
 CX,CW,PAD=70,940,52; TW=CW-2*PAD
+MAXCH=1190  # card must stay fully inside the 1080x1350 frame with margin
 def tokenize(text):
     toks=[]; pending=False
     for idx,seg in enumerate(text.split("**")):
@@ -89,6 +90,7 @@ def tweet(c,first,bg,pal,i,n,paras):
     body_h=sum(len(l)*s*1.32 for l,s,g in blocks)+34*(len(blocks)-1)
     head_h=200; foot_h=130; ch=head_h+body_h+foot_h+90
     top=H/2+ch/2+20; bot=top-ch
+    if ch>MAXCH: raise ValueError(f'SLIDE {i} TOO TALL: card {ch:.0f} > {MAXCH}. Cut text or split. Card would leave the frame.')
     for k in range(18):
         c.setFillColor(Color(0.15,0.1,0.3,alpha=0.011)); e=k*5
         c.roundRect(CX-e,bot-e-20,CW+2*e,ch+2*e,40+e,fill=1,stroke=0)

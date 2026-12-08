@@ -118,3 +118,11 @@ Never mention interest in any slide, caption, hook, hashtag or reply: no interes
 Every slide, especially slide 2, must teach something specific and non obvious that a small business owner could not guess alone: a mechanism (why it happens), a named rule, law or public tool, a real number with its source, or a concrete method with the exact steps. Generic advice such as "send invoices on time", "check your list", "ask the customer", "start with step one" is common sense and is NOT allowed as the main content.
 Test before saving: (1) Could a reader have written this advice without reading the post? If yes, rewrite. (2) Does slide 2 name something they can look up or use, with a source? (3) Does the post teach HOW and WHY, not only WHAT? Research first, then write. Never fill slide 2 with three generic steps.
 This rule sits alongside the NO INTEREST rule: never mention interest, base rate or borrowing costs, even when the researched source (for example late payment legislation) also covers them. Use the parts of the source that do not involve interest.
+
+## FRAME CHECK BEFORE ANY SAVE, UPLOAD, SCHEDULE OR POST (standing, 8 Dec 2026, Abyan: "second carousel was out of frame ... never happens again", "always check before posting")
+A carousel card must sit fully inside the 1080x1350 frame, never cut off at the top or bottom. Slide 2 is the usual culprit because it carries the most text.
+1. cardlib.py now refuses to build a slide whose card is taller than 1190 (MAXCH). If it raises "TOO TALL", cut words or merge points, never shrink below the standard body size.
+2. After building ANY carousel, run: python3 brand-posts/_builder/check_cards.py <the PDF>. Every page must print OK (card within y 60 to 1260 of 1350). Any other result means fix and rebuild before anything else.
+3. Also LOOK at slide 2 (open the PNG with Read) before uploading. Only after the check passes and the picture looks right may you upload to Buffer or create a post.
+4. This applies to every run: top ups, the backup task, remakes, edits and manual requests. Never post a carousel that has not passed the check. If the check fails twice, stop and report instead of posting.
+5. Also confirm the final PDF has 3 pages and the PNG names match the version just built.
