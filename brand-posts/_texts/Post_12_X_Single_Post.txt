@@ -6,7 +6,7 @@ So the practical step is to break one job into small tasks and test each one wit
 
 However, this was one firm, with strong professionals, using an early AI model, and the tasks were designed for the experiment. Treat the numbers as a guide to what testing can find and not as a promise for your own business.
 
-I would test three small tasks one by one before changing a whole job.
+I would test three small tasks one by one before changing a whole job, because the weak spots are hard to see in advance, and a small test is a cheap way to find where AI helps and where it quietly gets things wrong.
 
 Comment the task you would test first.
 

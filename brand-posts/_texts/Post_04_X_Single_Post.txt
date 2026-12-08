@@ -8,7 +8,7 @@ So before an agent talks to customers, write down what it may never do alone. A 
 
 However, this was one experiment in an office shop, run by staff who enjoyed testing the agent, and it used an older model. A real customer base will behave differently, so treat it as a warning about missing limits, not a verdict on every agent.
 
-I would start with a floor price and a spending limit written in plain words.
+I would start with a floor price and a spending limit written in plain words, because an agent that wants to please will give away margin long before it makes a serious mistake, and those two numbers stop that quickly.
 
 Comment one thing you would not let an AI agent decide.
 

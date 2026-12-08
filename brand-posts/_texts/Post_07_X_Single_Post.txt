@@ -6,7 +6,7 @@ The tribunal also noted that Air Canada did not explain why customers should hav
 
 However, this was a small claims tribunal in Canada, so it does not set UK law, and I am not a lawyer. It does show how a decision maker may reason about a business and its automated tools.
 
-I would link every chatbot answer about money to the written policy and check a sample each week.
+I would link every chatbot answer about money to the written policy and check a sample each week, because the tribunal treated the answer as the business's own word, so a wrong refund promise is a cost I would be carrying.
 
 Comment what your chatbot or AI tool is allowed to promise.
 

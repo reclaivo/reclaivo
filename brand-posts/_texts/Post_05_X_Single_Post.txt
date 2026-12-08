@@ -8,7 +8,7 @@ A quick test for your own work is to try writing the job as numbered steps. If y
 
 However, Anthropic sells agent technology and this is guidance from experience, not a controlled study. The point still holds that simple is easier to test and to fix.
 
-I would try a workflow first and only move to an agent when it clearly falls short.
+I would try a workflow first and only move to an agent when it clearly falls short, because fixed steps are far easier to test and when one breaks I can see exactly which step failed.
 
 Comment a job you could write as fixed steps.
 
