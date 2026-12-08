@@ -1,19 +1,17 @@
-Reviews often decide who gets the call, so a steady flow of them is worth building into your routine. BrightLocal's 2026 survey of 1,002 US adults found that 97% read online reviews when they look at local businesses, and 41% say they always do. Here is how to get more of them without it taking over your week.
+Plenty of AI agent projects will be dropped before they pay off, so the smart move is to check cost, value and risk before you commit. Gartner, a technology research firm, predicts that over 40% of agentic AI projects will be cancelled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls.
 
-Start with how people use them. In the same survey 85% said they were more likely to use a business after reading positive reviews, and 77% said negative ones put them off. So reviews work in both directions, which is why a steady flow matters more than a single burst.
+Agentic AI means software that makes decisions and takes actions itself instead of waiting for each instruction. Gartner also warns about agent washing, where vendors rebrand existing products such as chatbots, assistants and robotic process automation tools as agents without real agentic ability. It estimates only about 130 of the thousands of agentic AI vendors are genuine.
 
-Then think about the bar. 31% said they would only use a business rated 4.5 stars or higher, up from 17% the year before. That is a lot of people filtering before they read a word. So the aim is a healthy average, and asking everyone gives a truer picture than asking only the people you expect to be happy.
+The same announcement quotes a January 2025 Gartner poll of 3,412 webinar attendees. 19% said their organisation had made significant investments in agentic AI, 42% had made conservative investments, 8% none, and 31% were waiting or unsure. So most buyers are still experimenting.
 
-Replying matters too. The survey summary notes that people expect replies, so a short polite answer to each review is worth the two minutes.
+For a small business this turns into three questions. What does the tool actually do without a person. What will it cost each month at your volume. And can the vendor show it finishing one of your own jobs, not a polished demo.
 
-However, there is one catch. A flood of reviews in one week looks odd and goes stale quickly, because people also want recent ones. A steady trickle beats a burst. That is the reason I would automate the request so it goes out after every job.
+However, this is a forecast, not a measurement, and the poll covered webinar attendees rather than all firms. Gartner also sells research on the subject. Treat the 40% as a reason to ask questions, not as a certain outcome.
 
-The carousel covers three steps. This post covers what the numbers say about why it is worth the effort.
+I would insist on seeing the agent complete one of my own jobs before paying for anything.
 
-On the evidence, this is a survey of US adults, so other markets may differ, and it reports what people say they do and not what they actually do.
+Comment the first question you would ask a vendor.
 
-Comment with the review site your customers use most.
+Sources: Gartner, Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027 (25 June 2025).
 
-Sources: BrightLocal, Local Consumer Review Survey 2026 (February 2026). PinMeto, Review survey 2026: 85% act on reviews, recency decides.
-
-#SmallBusiness #Automation #AI #OnlineReviews #CustomerExperience
+#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness

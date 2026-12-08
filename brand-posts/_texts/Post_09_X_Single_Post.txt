@@ -1,17 +1,15 @@
-The jobs that go wrong are often ones your team has done a hundred times, because familiar work is where a step gets skipped without anyone noticing. A short written check helps with that. In a study of surgery in eight hospitals, inpatient complications fell from 11.0% of patients to 7.0% after a checklist was brought in.
+An AI agent that reads your email or browses the web can be tricked by text hidden inside what it reads, so the safest design assumes it will sometimes be fooled. The UK's National Cyber Security Centre, the NCSC, published a blog in December 2025 warning that prompt injection attacks may never be totally mitigated.
 
-The list had 19 items. It was read at set moments, and that detail is easy to miss. A document sitting in a folder does nothing. A check that happens at a known point in the job, said out loud or ticked on a phone, has a chance of being used.
+Prompt injection means someone hides instructions inside an email, web page or document, and the AI follows them as if you had written them. The NCSC explains why this differs from the older SQL injection problem. With SQL injection the fix is to keep data and instructions apart, but language models cannot reliably tell the two apart, so the same fix does not exist.
 
-Writing one is less work than it sounds. Ask the person who does the job to list what they check without thinking. Then ask what went wrong the last few times. Where the two lists meet is your first draft. Cut anything nobody would ever get wrong, as a long list gets ticked without being read.
+The NCSC's technical director argues developers should treat a language model as a confusable deputy and design systems so that the damage from a compromised output is limited. For a small business that means being strict about what an agent can touch. Start with read only access, never let it send money or share files without a person approving, and remove access it does not need.
 
-Try it on paper for two weeks before you put it in any software. Paper is quick to change. After the two weeks remove the lines that never caught anything and reword the ones people stumbled on.
+However, this is an assessment from one NCSC technical director rather than a survey, and the field is moving fast. Better defences may reduce the risk even if they cannot remove it.
 
-I would let the team own it. If it arrives as a rule from above people treat it like a form, and a form gets filled in at the end of the day from memory.
+I would list every account an AI tool can reach and cut it back to the minimum.
 
-Now the caveat. This was surgery, which is a very different setting from a workshop or an office. The study compared before and after and was not randomised, so other changes could have played a part. Take the idea and test it on your own work, counting callbacks or redone jobs before and after.
+Comment one thing an AI tool should never do alone.
 
-Comment with a job in your business that would suit a five line check.
+Sources: National Cyber Security Centre, Prompt injection is not SQL injection (it may be worse) (December 2025).
 
-Source: Haynes AB and others, A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population, New England Journal of Medicine (2009).
-
-#SmallBusiness #Automation #AI #Checklists #BusinessProcesses
+#AIAgents #AgenticAI #AIAutomation #Automation #Cybersecurity

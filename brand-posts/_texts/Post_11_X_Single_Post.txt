@@ -1,17 +1,15 @@
-Tax admin gets slow when it is left to pile up, because finding and remembering things months later takes far longer than recording them on the day. Research from the Federation of Small Businesses in 2025 puts the average UK small firm at 44 hours a year on tax compliance. That is more than a typical working week.
+Any AI output that goes to a customer needs a checkpoint, because even leading assistants get facts and sources wrong far more often than people expect. A study coordinated by the European Broadcasting Union and led by the BBC found that 45% of AI assistant answers about the news had at least one significant issue.
 
-Before changing anything, find out where your hours go. For one month write down each time you touch tax paperwork and roughly how long it took. Mark whether you were recording something, searching for something or fixing something. Searching and fixing are the two worth attacking.
+The study involved 22 public service media organisations across 18 countries and tested around 3,000 responses in 14 languages from leading AI assistants. 31% of responses showed serious sourcing problems, meaning missing, misleading or incorrect attribution, and 20% contained major accuracy errors such as made up details or outdated information. The result held regardless of language or country.
 
-Searching is usually a storage problem. Pick one place for receipts and bills, one only, and send everything there the day it arrives. A phone photo is a good start, though check what records you are required to keep and for how long before you throw any paper away.
+For an automated workflow that means the AI should not be the last step. If an agent drafts a quote, a reply or a summary, add a checkpoint where a person or a second check confirms the numbers and opens the source. Spot checking five outputs a week costs minutes and catches the pattern early.
 
-Fixing is usually a coding problem. If the same supplier lands in a different category each quarter, write the category down once on a short list. Your accounting software may be able to remember it for you. Check its choices now and then, as a wrong rule repeats the mistake every month.
+However, this study asked about news and current events, which is harder than many routine business tasks, and models are updated often so the percentages will change. The habit of checking still makes sense.
 
-I would do the weekly slot on a quiet morning and protect it like a customer appointment. It is dull. It also means the deadline week is mostly checking.
+I would ask the AI for its source every time and open it before I trust it.
 
-On the evidence, the Federation represents small firms so it has an interest in the subject, and the coverage I read does not give a sample size. Your own log is a better guide than the average.
+Comment how many of five you think it gets right.
 
-Comment with the part of your tax admin that eats the most time.
+Sources: European Broadcasting Union and BBC, News Integrity in AI Assistants (22 October 2025).
 
-Source: Federation of Small Businesses research on tax compliance costs (2025).
-
-#SmallBusiness #Automation #AI #Bookkeeping #TaxAdmin
+#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness

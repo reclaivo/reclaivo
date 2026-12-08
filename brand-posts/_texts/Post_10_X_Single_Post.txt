@@ -1,17 +1,15 @@
-Plenty of attacks on a business start with an ordinary looking message to a busy person, so the cheapest protection is a few habits that everyone follows. The UK government survey published in April 2026 found that 38% of businesses had experienced phishing in the previous year. Phishing means a fake email or text built to get a password or a payment out of you.
+If an AI tool decides something important about a person with no human involved, UK data protection law has specific rules, and they changed in 2025. The Data (Use and Access) Act received Royal Assent on 19 June 2025 and created a more permissive framework for solely automated decisions, as long as certain safeguards are in place.
 
-Start with money. If anyone asks to change bank details, ring them on a number you already hold and never on the one in the message. Make that a rule with no exceptions, including for the owner. A rushed Friday afternoon is exactly when someone will want to skip it.
+The Information Commissioner's Office, the ICO, explains that these rules only apply when three things are present. A system is making a decision about a person. The decision has legal or similarly significant effects. And the decision is solely automated, meaning there is no meaningful human involvement. The safeguards include giving people information about the decision, letting them challenge it and letting them obtain human intervention.
 
-Next, add a second step to your logins. That is a code or a tap on your phone as well as the password. In the same survey only 47% of businesses had this kind of check in place. Email comes first, because whoever controls your inbox can usually reset everything else.
+For a small business the practical check is simple. Make a list of any automated tool that accepts, rejects or ranks people, for example for jobs, credit or access to a service, and see whether a person genuinely reviews the result. A quick sign off that nobody really reads is unlikely to count as meaningful human involvement.
 
-Then make reporting easy. Tell your team that a person who clicks something and says so straight away will be thanked. Blame makes people go quiet and the quiet hours are the expensive ones.
+However, the ICO guidance was updated as a draft in March 2026 for consultation, so the details may change, and I am not a lawyer. Check the ICO website for the current version before relying on it.
 
-I would also test one backup this month by actually restoring a file from it. A backup nobody has opened is only a hope.
+I would keep a person in charge of any decision about hiring or access to a service.
 
-About the numbers. The survey can only count what organisations noticed and were willing to report, and its authors say it may underestimate the true picture. It also leaves out sole traders. So read it as a minimum for firms like those surveyed.
+Comment one decision you would keep with a person.
 
-Comment with the one login in your business that still has only a password.
+Sources: UK Government, Data (Use and Access) Act 2025: data protection and privacy changes. Information Commissioner's Office, Automated decision making guidance (draft updated 31 March 2026).
 
-Source: Department for Science, Innovation and Technology and Home Office, Cyber Security Breaches Survey 2025/2026 (April 2026).
-
-#SmallBusiness #CyberSecurity #AI #Phishing #BusinessOperations
+#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness

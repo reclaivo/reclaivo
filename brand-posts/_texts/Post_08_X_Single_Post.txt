@@ -1,17 +1,15 @@
-A new starter learns how your business really works in the first few weeks, whether anyone planned it or not. If nobody plans it they learn from guesswork and from whoever happens to be nearby. Gallup reports that only 12% of employees strongly agree their organisation does a great job of onboarding, so there is plenty of room here.
+An AI agent copes much better when it has every detail up front, so write the whole brief before it starts. Salesforce AI Research tested leading AI agents on business tasks and found that they succeeded about 58% of the time on single step tasks, but only about 35% when the job needed several turns of conversation to gather missing details.
 
-The person who matters most is the manager, which in a small firm often means you. Gallup also found that when managers take an active role, employees are 3.4 times as likely to strongly agree their onboarding was exceptional. That does not need a training department. It needs you in the diary.
+The benchmark is called CRMArena Pro. It simulates sales, customer service and quoting work using made up company data, and it tested 19 different business tasks. The easier ground was workflow execution, where the top agents passed over 83% of single step tasks. The weak spots were tasks that needed follow up questions and tasks involving confidential data, where the agents showed close to zero awareness that information should be protected.
 
-So book the time before they arrive. Half an hour at the start of day one, ten minutes at the end of each day that week, and a longer chat at the end of the month. Put them in the calendar with a reminder. Otherwise the first urgent job eats them, and it usually does.
+For a small business that points to a simple habit. Give the agent complete instructions, the customer details it needs and the exact rules to follow, so it never has to guess or chase missing information. And keep sensitive data away from it unless the tool is properly protected.
 
-Then be clear about what good looks like. Pick three tasks they should be able to do alone by day thirty and tell them which three. A list like that is kinder than a general welcome, because they can see how they are getting on.
+However, this is a simulated environment built by a company that sells agent software, so real results will differ. Models also improve quickly, so the exact percentages will date.
 
-I would also keep a running note of every question they ask. Same question twice from two different people means the process is missing a line, so add it.
+I would write a one page brief for a single job and test it before adding a second job.
 
-Bear in mind what this evidence is. These are survey answers about how people felt, the pages I used do not give a sample size, and the link with managers does not prove that one causes the other.
+Comment one job you could brief fully in a page.
 
-Comment with how long it usually takes a new person in your business to work on their own.
+Sources: Salesforce AI Research, CRMArena Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions (2025).
 
-Sources: Gallup, Why the Onboarding Experience Is Key for Retention (2018). Gallup perspective paper on onboarding new employees (2019).
-
-#SmallBusiness #Automation #AI #Onboarding #Hiring
+#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness
