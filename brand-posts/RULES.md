@@ -43,6 +43,7 @@ Abyan's main requirement: nothing may ever look or read like AI slop. Before sav
 - Educational, real researched and verified numbers with a named source. No fabricated figures. No claims of own experience or client results. Opinion only in plain first person ("I would...").
 - Never post about automating content production. Stay on small business operations. Avoid arguable claims. Must never look like AI slop.
 - Never mention Reclaivo, Pixevon, Workflotics or any business name in the post text on LinkedIn or X (colour names are internal only).
+- CAPTION HOOK RULE (8 Dec 2026, standing, applies to every post): the first lines of the caption must lead with the EDUCATIONAL POINT, meaning the lesson or the reason the reader needs this, in plain words (for example: "How fast you reply to a new enquiry decides more sales than most people expect"). Do NOT open the caption with the statistic. The sourced number comes in the second or third sentence as proof, then the "here is how" line. The carousel cover may still lead with the number.
 - Hook early: carousel cover and the first lines before "see more". Caption teaches something DIFFERENT from the carousel and ends with a sources line.
 - Human voice: varied sentence lengths, minor repetition, a few missing commas, never miss full stops, casual tone. Structure: point, explain, evaluate, reference, caveat.
 - NEVER write "My take". CTA is a comment ask only. No "follow me", no "one idea a week", no "free lesson" wording.
@@ -83,5 +84,5 @@ Next new post number: 07 (violet). Texts of 01 to 06 are in brand-posts/_texts f
 Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "Your next task" section. List each draft: post number, topic, time proposed, whether it is saved in Buffer. Never ask him to check things repeatedly.
 
 
-## STATUS (7 Dec 2026, 21:12 UK)
-Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are BUILT (PDF, PNGs and texts in this repo, texts in _texts) but NOT yet in Buffer (earlier drafts were deleted). Schedule them first, then build 07 onward. Check Buffer list_posts before creating anything so nothing is duplicated.
+## STATUS (8 Dec 2026)
+Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are scheduled in Buffer on both channels (02 Tue 8 Dec 11:00 and 16:00 for 03, 04 Wed 9 Dec 11:00 and 05 at 16:00, 06 Thu 10 Dec 11:00) and their caption hooks were rewritten on 8 Dec to follow the CAPTION HOOK RULE. Always check Buffer list_posts before creating anything so nothing is duplicated. Next new post after the queue: 07 (violet), then 08 blue, 09 lime.

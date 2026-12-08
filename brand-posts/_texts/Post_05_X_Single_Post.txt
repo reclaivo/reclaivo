@@ -2,7 +2,7 @@ POST 05: X SINGLE POST (1689 characters, Premium long post)
 Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
 
 === POST
-In audits of 54 business spreadsheets carried out since 1997, 91% contained errors. That is from research by Raymond Panko at the University of Hawaii. It sounds extreme, and it is a small sample, but the reason behind it is simple and worth understanding.
+Most spreadsheet mistakes are a size problem and not a carelessness problem, and a few simple habits cut them down a lot. In audits of 54 business spreadsheets carried out since 1997, 91% contained errors. That is from research by Raymond Panko at the University of Hawaii. It is a small sample, but the reason behind it is simple and worth understanding.
 
 Errors build up with size. In the audits that measured it, between 0.4% and 2.5% of cells had a mistake. At 1% a sheet with 1,000 cells would be expected to hold about ten mistakes, and that is only an example. Add more rows and the problem grows with them. So the question is rarely whether a mistake exists, it is whether it matters.
 
