@@ -1,10 +1,6 @@
-POST 05: X SINGLE POST (1689 characters, Premium long post)
-Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
-
-=== POST
 Most spreadsheet mistakes are a size problem and not a carelessness problem, and a few simple habits cut them down a lot. In audits of 54 business spreadsheets carried out since 1997, 91% contained errors. That is from research by Raymond Panko at the University of Hawaii. It is a small sample, but the reason behind it is simple and worth understanding.
 
-Errors build up with size. In the audits that measured it, between 0.4% and 2.5% of cells had a mistake. At 1% a sheet with 1,000 cells would be expected to hold about ten mistakes, and that is only an example. Add more rows and the problem grows with them. So the question is rarely whether a mistake exists, it is whether it matters.
+Errors build up with size. In the audits that measured it, between 0.4% and 2.5% of cells had a mistake. At 1% a sheet with 1,000 cells would be expected to hold about ten mistakes, and that is only an example. Add more rows and the problem grows with them. So assume a large sheet has at least one and check the figures that would cost you money if they were wrong.
 
 The practical fix is to type less. Every time a figure is typed again that is another chance for a slip, so one master copy that everything else reads from removes whole categories of mistake.
 
@@ -20,4 +16,4 @@ Comment with the spreadsheet your business depends on most, whether quotes, stoc
 
 Sources: Raymond Panko, University of Hawaii, Spreadsheet Errors: What We Know. What We Think We Can Do. (arXiv 0802.3457).
 
-#SmallBusiness #Spreadsheets
+#SmallBusiness #Automation #AI #DataQuality #Productivity

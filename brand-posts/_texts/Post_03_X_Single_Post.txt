@@ -1,7 +1,3 @@
-POST 03: X SINGLE POST (1837 characters, Premium long post)
-Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
-
-=== POST
 Late payment is mostly a process problem, and you can start fixing it before an invoice is even sent. Government research from July 2025 puts the cost at almost £11bn a year to the UK economy, with each affected business losing about 86 hours of staff time. Here is how to put a number on it for your own business and what usually helps.
 
 Start with your own chasing. Count the invoices you chased last month and allow five minutes for each email or call. Add it up and multiply by twelve. That is your own version of the 86 hours.
@@ -20,4 +16,4 @@ Comment with the tool you use to send your invoices and whether it sends reminde
 
 Sources: Department for Business and Trade, Late payments research: impact on the UK economy (July 2025). GOV.UK, Charging interest on commercial debt.
 
-#SmallBusiness #LatePayments
+#SmallBusiness #Automation #AI #CashFlow #Invoicing

@@ -1,7 +1,3 @@
-POST 08: X SINGLE POST (1787 characters, Premium long post)
-Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
-
-=== POST
 A new starter learns how your business really works in the first few weeks, whether anyone planned it or not. If nobody plans it they learn from guesswork and from whoever happens to be nearby. Gallup reports that only 12% of employees strongly agree their organisation does a great job of onboarding, so there is plenty of room here.
 
 The person who matters most is the manager, which in a small firm often means you. Gallup also found that when managers take an active role, employees are 3.4 times as likely to strongly agree their onboarding was exceptional. That does not need a training department. It needs you in the diary.
@@ -18,4 +14,4 @@ Comment with how long it usually takes a new person in your business to work on 
 
 Sources: Gallup, Why the Onboarding Experience Is Key for Retention (2018). Gallup perspective paper on onboarding new employees (2019).
 
-#SmallBusiness #Onboarding #Hiring #TeamManagement #BusinessOperations
+#SmallBusiness #Automation #AI #Onboarding #Hiring

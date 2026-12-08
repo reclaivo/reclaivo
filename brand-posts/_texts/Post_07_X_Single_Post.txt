@@ -1,7 +1,3 @@
-POST 07: X SINGLE POST (1721 characters, Premium long post)
-Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
-
-=== POST
 Profit on paper does not pay the rent, so it helps to know how many days your business could keep going if the money stopped coming in. It is easy to know the bank balance and never turn it into days. The JPMorgan Chase Institute did this for 597,000 US small businesses and the median one held 27 days of cash in reserve.
 
 The spread between trades is the useful part. In the same study the median restaurant had 16 days and the median real estate business had 47. So a figure that is comfortable in one line of work can be thin in another, and your own pattern of bills matters more than the headline.
@@ -16,4 +12,4 @@ Comment with your trade and the one cost that catches you out most often.
 
 Source: JPMorgan Chase Institute, Cash is King: Flows, Balances, and Buffer Days (September 2016).
 
-#SmallBusiness #CashFlow #BusinessFinance #BusinessOperations #Bookkeeping
+#SmallBusiness #Automation #AI #CashFlow #BusinessFinance
