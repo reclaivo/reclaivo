@@ -1,19 +1,15 @@
-Many late payments start with a mistake on the invoice itself, so a short check before you send is one of the few fixes fully in your control. In UK government research, 24% of businesses said late payments they received from business customers were down to administrative errors, including invoices that were not logged and other invoicing errors. Here is how to use that.
+Before you agree payment terms with a large customer you can look up how they really pay, because large UK businesses have to publish it. In 2025 they paid 15% of their invoices late, and they took 32 days on average to pay suppliers. Here is how to use that.
 
-Start with the customer. Before the work begins, ask what their accounts team needs on an invoice. Some firms will not pay without a purchase order number, a named approver or a specific email address. A US survey of 100 finance executives in 2013 found that 49% cited invalid or missing purchase order information on invoices as a reason their customers did not pay. It is an older and smaller survey, but the mechanism is easy to see.
+Each business reports twice a year. The report shows the average days it takes them to pay, the share of invoices paid within 30 days, between 31 and 60 days and after 61 days, and the share not paid within the agreed period. It also shows their shortest and longest standard payment terms.
 
-Then match the details. The name, address, purchase order number and amounts on your invoice should line up with their order. A mismatch usually means the invoice is set aside until someone has time to ring and ask, and meanwhile the due date keeps passing.
+The useful part is the gap. If a customer says 30 days but their report shows an average of 50 days, the contract is not what you will experience. Your cash arrives on the average and not on the promise. A customer with a high share of payments in the 61 days or more band is one you should plan your cash around, or negotiate with before you start.
 
-Next think about who receives it. Send the invoice to the person who actually pays it, and if the customer wants several people copied in, do that.
+I would look up any large customer before the first invoice and compare their agreed terms with their average days. It takes a few minutes and costs nothing.
 
-However, there is one catch. Automatic invoicing can apply the right prices to every order, which removes one kind of mistake, but it only works when the customer details it starts with are correct. A wrong contact stored once is repeated on every invoice. Check the customer record first.
+However, there are limits. Only large businesses must report, so smaller customers will not appear. The figures are averages reported by the business itself across all its suppliers, so your own experience can differ, and they are published twice a year so they can be a little behind.
 
-I would begin with the first step and ask every new customer one question before the work starts, what does your invoice need to contain to get paid. It takes a minute and the answers tell you which customers need extra care.
+Comment which large customer you would look up first.
 
-On the evidence, the 24% is a survey of what businesses say caused their delays, so it shows what they believe and not a measured cause. The purchase order figure comes from a small US survey of 100 executives and was reported by the trade press, so please treat it as an indication only.
-
-Comment with the invoice detail that customers most often come back to you about.
-
-Sources: Department for Business and Trade and IFF Research, Late payments research: understanding variations in payment performance and practices across business sectors and sizes (September 2024). CFO.com, TermSync survey of 100 finance executives on why customers do not pay invoices (2013).
+Sources: Department for Business and Trade, Large businesses payment practices and performance statistics 2025, GOV.UK. Small Business Commissioner, Payment Practices and Performance reporting and how it is supporting small firms. GOV.UK, Check when large businesses pay their suppliers.
 
 #SmallBusiness #Automation #AI #CashFlow #Invoicing
