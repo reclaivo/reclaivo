@@ -1,17 +1,15 @@
-Plenty of AI agent projects will be dropped before they pay off, so the smart move is to check cost, value and risk before you commit. Gartner, a technology research firm, predicts that over 40% of agentic AI projects will be cancelled by the end of 2027 because of escalating costs, unclear business value or inadequate risk controls.
+The more regularly you use AI for the same jobs, the more time it saves, so build it into a daily routine job rather than trying it now and then. The Federal Reserve Bank of St. Louis measured this in a national survey of US workers.
 
-Agentic AI means software that makes decisions and takes actions itself instead of waiting for each instruction. Gartner also warns about agent washing, where vendors rebrand existing products such as chatbots, assistants and robotic process automation tools as agents without real agentic ability. It estimates only about 130 of the thousands of agentic AI vendors are genuine.
+Researchers Alexander Bick, Adam Blandin and David Deming found that workers who used generative AI in the previous week reported saving 5.4% of their work hours, which is roughly 2.2 hours in a 40 hour week. The survey was run in November 2024. How often people used it mattered. A third of workers who use it every day reported saving at least four hours a week, while only about 1 in 10 of those who use it one day a week reported that much.
 
-The same announcement quotes a January 2025 Gartner poll of 3,412 webinar attendees. 19% said their organisation had made significant investments in agentic AI, 42% had made conservative investments, 8% none, and 31% were waiting or unsure. So most buyers are still experimenting.
+So the practical step is to pick one job you do every day, for example answering the same customer questions or writing up notes, and use an AI tool on it every day for two weeks. Count the minutes before and after.
 
-For a small business this turns into three questions. What does the tool actually do without a person. What will it cost each month at your volume. And can the vendor show it finishing one of your own jobs, not a polished demo.
+However, these are the hours workers reported themselves, not measured time, and across all workers including those who do not use AI the average saving was 1.4% of hours. The survey is also American, so UK businesses may differ.
 
-However, this is a forecast, not a measurement, and the poll covered webinar attendees rather than all firms. Gartner also sells research on the subject. Treat the 40% as a reason to ask questions, not as a certain outcome.
+I would test one daily job for two weeks and write down the time saved.
 
-I would insist on seeing the agent complete one of my own jobs before paying for anything.
+Comment the job you do every day that you would try first.
 
-Comment the first question you would ask a vendor.
+Sources: Federal Reserve Bank of St. Louis, The Impact of Generative AI on Work Productivity (February 2025). Federal Reserve Bank of St. Louis, Generative AI, Productivity and the Future of Work (October 2025).
 
-Sources: Gartner, Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027 (25 June 2025).
-
-#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness
+#AIAutomation #AIAgents #SmallBusiness #Productivity #Automation

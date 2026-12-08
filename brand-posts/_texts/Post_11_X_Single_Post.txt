@@ -1,15 +1,17 @@
-Any AI output that goes to a customer needs a checkpoint, because even leading assistants get facts and sources wrong far more often than people expect. A study coordinated by the European Broadcasting Union and led by the BBC found that 45% of AI assistant answers about the news had at least one significant issue.
+AI is best used for the rough first draft, with a person doing the checking and finishing, because that is where the time is saved. Economists at MIT tested this with 453 professionals and the differences were large.
 
-The study involved 22 public service media organisations across 18 countries and tested around 3,000 responses in 14 languages from leading AI assistants. 31% of responses showed serious sourcing problems, meaning missing, misleading or incorrect attribution, and 20% contained major accuracy errors such as made up details or outdated information. The result held regardless of language or country.
+Shakked Noy and Whitney Zhang gave 453 college educated marketers, grant writers, consultants, data analysts, human resource professionals and managers two writing tasks, such as a cover letter for a grant application or an email about a company restructuring. Each task took 20 to 30 minutes. Half of them were allowed to use an AI chatbot on the second task. Those workers took 40% less time on average and independent evaluators rated their work 18% higher. They finished about 11 minutes faster. The study was published in the journal Science in 2023.
 
-For an automated workflow that means the AI should not be the last step. If an agent drafts a quote, a reply or a summary, add a checkpoint where a person or a second check confirms the numbers and opens the source. Spot checking five outputs a week costs minutes and catches the pattern early.
+Why does it work? The chatbot took over the slow part, turning ideas into a rough draft, and the person then edited it. The study also found that the gap between weaker and stronger writers narrowed.
 
-However, this study asked about news and current events, which is harder than many routine business tasks, and models are updated often so the percentages will change. The habit of checking still makes sense.
+To use the same idea, pick one writing job you repeat, for example replies to quote requests, and keep a note of what a good one contains. Let the AI draft it, then check every name, price and date before it goes out.
 
-I would ask the AI for its source every time and open it before I trust it.
+However, the tasks were short and written for the experiment, they did not need accurate facts about a real company, and no fact checkers were used. The tool tested was an early version, so treat the gains as a guide to what is possible, not a promise.
 
-Comment how many of five you think it gets right.
+I would let AI write the first draft and keep the facts check for myself.
 
-Sources: European Broadcasting Union and BBC, News Integrity in AI Assistants (22 October 2025).
+Comment one writing job you repeat every week.
 
-#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness
+Sources: Noy and Zhang, Experimental evidence on the productivity effects of generative artificial intelligence, Science (2023). MIT News, study on AI and professional writing productivity (14 July 2023).
+
+#AIAutomation #AIAgents #SmallBusiness #Productivity #Automation

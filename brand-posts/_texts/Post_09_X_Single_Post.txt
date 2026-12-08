@@ -1,15 +1,15 @@
-An AI agent that reads your email or browses the web can be tricked by text hidden inside what it reads, so the safest design assumes it will sometimes be fooled. The UK's National Cyber Security Centre, the NCSC, published a blog in December 2025 warning that prompt injection attacks may never be totally mitigated.
+The jobs where an AI assistant saves the most time are the repeated office tasks like drafting, summarising and updating records, so start there. The UK Government Digital Service tested this at scale in a trial that ran from 30 September to 31 December 2024.
 
-Prompt injection means someone hides instructions inside an email, web page or document, and the AI follows them as if you had written them. The NCSC explains why this differs from the older SQL injection problem. With SQL injection the fix is to keep data and instructions apart, but language models cannot reliably tell the two apart, so the same fix does not exist.
+The trial involved 20,000 government employees across 12 organisations, using an AI assistant built into everyday office software. They saved an average of 26 minutes a day, which the government described as nearly 2 weeks a year. The tasks included drafting documents, summarising long emails, updating records and preparing reports. Civil servants spend around 30 minutes daily on emails, and the government said AI could cut that effort by over 70%.
 
-The NCSC's technical director argues developers should treat a language model as a confusable deputy and design systems so that the damage from a compromised output is limited. For a small business that means being strict about what an agent can touch. Start with read only access, never let it send money or share files without a person approving, and remove access it does not need.
+For your own business you can copy the method. For one week write down how long you spend on four jobs: writing emails, finding information, summarising meetings or documents, and updating records. Then trial an AI assistant on the slowest of the four and time it again.
 
-However, this is an assessment from one NCSC technical director rather than a survey, and the field is moving fast. Better defences may reduce the risk even if they cannot remove it.
+However, the figure is based on what staff reported in surveys and not on a stopwatch, and the people taking part were government office staff. A later evaluation of one department, the Department for Work and Pensions, estimated 19 minutes a day. So expect a figure somewhere in that range and measure your own.
 
-I would list every account an AI tool can reach and cut it back to the minimum.
+I would time my own four jobs for a week before changing anything.
 
-Comment one thing an AI tool should never do alone.
+Comment which of the four jobs eats most of your week.
 
-Sources: National Cyber Security Centre, Prompt injection is not SQL injection (it may be worse) (December 2025).
+Sources: UK Government Digital Service, cross government AI assistant experiment findings report (2 June 2025). GOV.UK, Landmark government trial shows AI could save civil servants nearly 2 weeks a year (June 2025). Department for Work and Pensions, evaluation of its AI assistant trial (29 January 2026).
 
-#AIAgents #AgenticAI #AIAutomation #Automation #Cybersecurity
+#AIAutomation #AIAgents #SmallBusiness #Productivity #Automation

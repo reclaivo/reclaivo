@@ -1,15 +1,17 @@
-An AI agent copes much better when it has every detail up front, so write the whole brief before it starts. Salesforce AI Research tested leading AI agents on business tasks and found that they succeeded about 58% of the time on single step tasks, but only about 35% when the job needed several turns of conversation to gather missing details.
+An AI assistant that suggests replies helps your least experienced people the most, because it passes on the habits of your best people. Researchers found this when a software company gave an AI tool to its customer support agents.
 
-The benchmark is called CRMArena Pro. It simulates sales, customer service and quoting work using made up company data, and it tested 19 different business tasks. The easier ground was workflow execution, where the top agents passed over 83% of single step tasks. The weak spots were tasks that needed follow up questions and tasks involving confidential data, where the agents showed close to zero awareness that information should be protected.
+The study, by researchers from Stanford University and MIT, covered about 5,200 customer support agents at a Fortune 500 software company. The AI tool read each live chat and suggested how to reply, with links to internal documents on technical problems. Agents who had it resolved about 15% more customer issues per hour in the published version of the study, and the earlier working paper reported 14%. For the least experienced and lowest skilled agents the gain was up to about 35%, with minimal impact on the most experienced.
 
-For a small business that points to a simple habit. Give the agent complete instructions, the customer details it needs and the exact rules to follow, so it never has to guess or chase missing information. And keep sensitive data away from it unless the tool is properly protected.
+The reason matters for your own business. The tool based its suggestions on what the top performing agents wrote, so newer staff got the benefit of that knowledge from the start. Stanford also reported that customers were happier.
 
-However, this is a simulated environment built by a company that sells agent software, so real results will differ. Models also improve quickly, so the exact percentages will date.
+To copy the idea, collect your ten best replies to your most common customer questions and keep them in one document. Give an AI assistant that document, let it draft the reply, and have a person read and send it.
 
-I would write a one page brief for a single job and test it before adding a second job.
+However, this was one large software company with trained support staff working in chat, so a small shop with different questions may see a smaller gain. The tool also suggested replies and did not send them alone.
 
-Comment one job you could brief fully in a page.
+I would write down my best answers before I bought any tool.
 
-Sources: Salesforce AI Research, CRMArena Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions (2025).
+Comment the question your customers ask most.
 
-#AIAgents #AgenticAI #AIAutomation #Automation #SmallBusiness
+Sources: Brynjolfsson, Li and Raymond, Generative AI at Work, National Bureau of Economic Research working paper 31161 (2023), published in the Quarterly Journal of Economics (2025). Stanford Graduate School of Business, Generative AI Can Boost Productivity Without Replacing Workers (December 2023).
+
+#AIAutomation #AIAgents #SmallBusiness #Productivity #Automation
