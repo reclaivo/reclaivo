@@ -48,7 +48,7 @@ Abyan's main requirement: nothing may ever look or read like AI slop. Before sav
 - Human voice: varied sentence lengths, minor repetition, a few missing commas, never miss full stops, casual tone. Structure: point, explain, evaluate, reference, caveat.
 - NEVER write "My take". CTA is a comment ask only. No "follow me", no "one idea a week", no "free lesson" wording.
 - No em dashes, no dashes or hyphens used as punctuation or in compound words in posts. No contractions (possessives only). Check by script before saving.
-- About 5 hashtags per post at the end, relevant (example: #SmallBusiness #Automation #AIAutomation #BusinessOperations #Productivity). Rotate some.
+- About 5 hashtags per post at the end, TRENDING and relevant (see HASHTAG RULE below). Never generic filler.
 - Same text for LinkedIn caption and ONE long X post (X Premium long post, full text, not a thread, not truncated).
 - MEDIA RULE: LinkedIn gets the carousel as ONE PDF DOCUMENT (3 pages), never separate images. In Buffer use assets [{document:{url:<raw PDF url>, title:<post title>, thumbnailUrl:<raw url of slide 1 PNG>}}] on the LinkedIn channel. X gets the 3 PNG images. Always build the PDF (brand-posts/postNN/PostNN_Carousel.pdf) and push it with the PNGs.
 
@@ -103,3 +103,9 @@ Approved example (reply to a commenter who said the master copy step deserves th
 - Mix: about 2 posts in 3 stay on small business operations exactly as now. About 1 post in 3 covers AI agents applied to small business operations, for example what an AI agent can handle compared with a simple automation rule, which tasks suit each, how to start safely, and the risks. Spread them out, never two agent posts in a row.
 - Every agent post still follows ALL other rules: real researched numbers from named sources checked in 2 independent results, educational (teach how and why), caption hook leads with the lesson, no own experience or client claims, no product or company names, no hype or arguable claims (no predictions about jobs or the future), never about automating content production, not UK only, human voice, 3 slide carousel, colour rotation continues.
 - Check Buffer list_posts first to see the mix already queued, then continue it. Existing scheduled posts are not changed.
+
+## HASHTAG RULE (standing, 8 Dec 2026, applies to every caption not yet written)
+- Use about 5 hashtags that are currently trending AND closely related to the post topic and to Abyan's niche (small business operations, automation, AI agents). No generic filler such as #Success #Motivation #Business #Growth #Entrepreneur.
+- Before writing each caption, run a WebSearch for what is trending right now in this niche (for example hashtags used on recent popular posts about AI agents, automation and small business) and pick from what actually shows up. Never invent a hashtag or claim one is trending without seeing it. If search shows nothing clear, use specific niche tags that people really follow (for example #AIAgents #SmallBusiness #Automation) rather than vague ones.
+- Mix: 2 to 3 trending tags tied to the topic plus 2 evergreen niche tags. Rotate them between posts so the same set is not repeated every time.
+- Still never name a software product or vendor in a hashtag. All other caption rules still apply. Existing scheduled posts are not changed.
