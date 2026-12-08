@@ -1,0 +1,21 @@
+POST 09: X SINGLE POST (1825 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+The jobs that go wrong are often ones your team has done a hundred times, because familiar work is where a step gets skipped without anyone noticing. A short written check helps with that. In a study of surgery in eight hospitals, inpatient complications fell from 11.0% of patients to 7.0% after a checklist was brought in.
+
+The list had 19 items. It was read at set moments, and that detail is easy to miss. A document sitting in a folder does nothing. A check that happens at a known point in the job, said out loud or ticked on a phone, has a chance of being used.
+
+Writing one is less work than it sounds. Ask the person who does the job to list what they check without thinking. Then ask what went wrong the last few times. Where the two lists meet is your first draft. Cut anything nobody would ever get wrong, as a long list gets ticked without being read.
+
+Try it on paper for two weeks before you put it in any software. Paper is quick to change. After the two weeks remove the lines that never caught anything and reword the ones people stumbled on.
+
+I would let the team own it. If it arrives as a rule from above people treat it like a form, and a form gets filled in at the end of the day from memory.
+
+Now the caveat. This was surgery, which is a very different setting from a workshop or an office. The study compared before and after and was not randomised, so other changes could have played a part. Take the idea and test it on your own work, counting callbacks or redone jobs before and after.
+
+Comment with a job in your business that would suit a five line check.
+
+Source: Haynes AB and others, A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population, New England Journal of Medicine (2009).
+
+#SmallBusiness #Checklists #BusinessProcesses #QualityControl #BusinessOperations

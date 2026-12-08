@@ -86,3 +86,5 @@ Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "
 
 ## STATUS (8 Dec 2026)
 Post 01 published on LinkedIn (PDF) and X. Posts 02 to 06 are scheduled in Buffer on both channels (02 Tue 8 Dec 11:00 and 16:00 for 03, 04 Wed 9 Dec 11:00 and 05 at 16:00, 06 Thu 10 Dec 11:00) and their caption hooks were rewritten on 8 Dec to follow the CAPTION HOOK RULE. Always check Buffer list_posts before creating anything so nothing is duplicated. Next new post after the queue: 07 (violet), then 08 blue, 09 lime.
+Update 8 Dec 2026 (backup run): posts 07 to 11 built with _builder/gen_batch2.py (texts in _texts, checks in postNN/SOURCES.md) and queued for Thu 10 Dec 16:00, Fri 11 Dec 11:00 and 16:00, Sat 12 Dec 09:00 and 16:00. Topics used: 07 cash buffer days (violet), 08 onboarding (blue), 09 checklists (lime), 10 cyber breaches and phishing (violet), 11 tax admin time (blue). Next new post: 12 (lime), then 13 violet. Always confirm with list_posts.
+Note: _builder/textures.py was missing from the repo and was recreated on 8 Dec.

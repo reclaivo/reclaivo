@@ -1,0 +1,21 @@
+POST 10: X SINGLE POST (1744 characters, Premium long post)
+Attach the 3 carousel slide images (Slide 01, 02, 03) to this one post.
+
+=== POST
+Plenty of attacks on a business start with an ordinary looking message to a busy person, so the cheapest protection is a few habits that everyone follows. The UK government survey published in April 2026 found that 38% of businesses had experienced phishing in the previous year. Phishing means a fake email or text built to get a password or a payment out of you.
+
+Start with money. If anyone asks to change bank details, ring them on a number you already hold and never on the one in the message. Make that a rule with no exceptions, including for the owner. A rushed Friday afternoon is exactly when someone will want to skip it.
+
+Next, add a second step to your logins. That is a code or a tap on your phone as well as the password. In the same survey only 47% of businesses had this kind of check in place. Email comes first, because whoever controls your inbox can usually reset everything else.
+
+Then make reporting easy. Tell your team that a person who clicks something and says so straight away will be thanked. Blame makes people go quiet and the quiet hours are the expensive ones.
+
+I would also test one backup this month by actually restoring a file from it. A backup nobody has opened is only a hope.
+
+About the numbers. The survey can only count what organisations noticed and were willing to report, and its authors say it may underestimate the true picture. It also leaves out sole traders. So read it as a minimum for firms like those surveyed.
+
+Comment with the one login in your business that still has only a password.
+
+Source: Department for Science, Innovation and Technology and Home Office, Cyber Security Breaches Survey 2025/2026 (April 2026).
+
+#SmallBusiness #CyberSecurity #Phishing #UKBusiness #BusinessOperations
