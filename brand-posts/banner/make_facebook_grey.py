@@ -35,15 +35,14 @@ arr=np.maximum(arr, lines*mk*1.0)
 arr=np.clip(arr,0,255).astype(np.uint8)
 big=Image.fromarray(arr).convert("RGB")
 S=3; hi=big.resize((W*S,H*S),Image.LANCZOS); d=ImageDraw.Draw(hi)
-anton=ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",int(132*S))
-inter=ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Medium.otf",int(32*S))
-RIGHT=(W-125)*S
-def right_spaced(text,f,y,track,fill):
-    widths=[d.textlength(c,font=f) for c in text]; x=RIGHT-(sum(widths)+track*S*(len(text)-1))
-    for c,wd in zip(text,widths): d.text((x,y),c,font=f,fill=fill); x+=wd+track*S
-right_spaced("WWW.ABYANHAMMAD.COM",inter,226*S,5,(232,232,232))
-right_spaced("ABYAN HAMMAD",anton,247*S,4,(250,250,250))
-nb=d.textbbox((0,0),"ABYAN HAMMAD",font=anton)
-x_left=RIGHT-(sum(d.textlength(c,font=anton) for c in "ABYAN HAMMAD")+4*S*11)
-d.rectangle([x_left,433*S,x_left+54*S,436*S],fill=(250,250,250))
+anton=ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",int(68*S))
+inter=ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Medium.otf",int(20*S))
+X0=520*S
+def left_spaced(text,f,y,track,fill):
+    x=X0
+    for c in text:
+        d.text((x,y),c,font=f,fill=fill); x+=d.textlength(c,font=f)+track*S
+# phone safe zone: below the status bar, above the profile photo, left of the top right buttons
+left_spaced("ABYAN HAMMAD",anton,83*S,4,(250,250,250))
+left_spaced("WWW.ABYANHAMMAD.COM",inter,170*S,3,(232,232,232))
 out=hi.resize((W,H),Image.LANCZOS); out.save("Facebook_Cover_1640x624.png",optimize=True); print(out.size)
