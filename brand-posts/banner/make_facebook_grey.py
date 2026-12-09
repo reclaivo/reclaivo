@@ -19,9 +19,9 @@ RIGHT=(W-125)*S
 def right_spaced(text,f,y,track,fill):
     widths=[d.textlength(c,font=f) for c in text]; x=RIGHT-(sum(widths)+track*S*(len(text)-1))
     for c,wd in zip(text,widths): d.text((x,y),c,font=f,fill=fill); x+=wd+track*S
-right_spaced("WWW.ABYANHAMMAD.COM",inter,208*S,5,(232,232,232))
-right_spaced("ABYAN HAMMAD",anton,262*S,4,(250,250,250))
+right_spaced("WWW.ABYANHAMMAD.COM",inter,226*S,5,(232,232,232))
+right_spaced("ABYAN HAMMAD",anton,247*S,4,(250,250,250))
 nb=d.textbbox((0,0),"ABYAN HAMMAD",font=anton)
 x_left=RIGHT-(sum(d.textlength(c,font=anton) for c in "ABYAN HAMMAD")+4*S*11)
-d.rectangle([x_left,454*S,x_left+54*S,457*S],fill=(250,250,250))
+d.rectangle([x_left,433*S,x_left+54*S,436*S],fill=(250,250,250))
 out=hi.resize((W,H),Image.LANCZOS); out.save("Facebook_Cover_1640x624.png",optimize=True); print(out.size)
