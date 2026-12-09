@@ -173,3 +173,5 @@ PRE-SCHEDULE CHECKLIST (standing, 8 Dec 2026, Abyan: "Ensure always all checks d
 9. Report to Abyan: start "Abyan!", mobile friendly, send the PDF, state which checks passed, end with a separate "Your next task" section.
 
 G. NO "PER" (standing, 9 Dec 2026): on X always write "Source: <publisher>, <title or year>." at the end, never "Per X". LinkedIn already uses a "Sources:" line. Count the 280 characters after the change.
+
+H. X ENDING QUESTION (standing, 9 Dec 2026, friend feedback): every X post ends with a short question to the reader, placed AFTER the source. Order: idea, "I would ... because ...", "Source: <publisher>, <title or year>.", then the question (for example "Would you trust an agent with your prices?"). Keep the opening as the most surprising number or claim, one idea, no promotion of Abyan's businesses, and the whole text at or under 280 characters INCLUDING the question (count by script). Friend noted the "agent lost money by saying yes" opening was the best so far, so lead with a concrete, surprising result.
