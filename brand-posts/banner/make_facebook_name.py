@@ -2,7 +2,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 src=open("make_banners.py").read().split("def verified")[0]
 src=(src.replace("BLUE=(21,112,239)","BLUE=(235,235,235)").replace("[109,40,217]","[235,235,235]").replace("[15,150,140]","[235,235,235]")
-        .replace("step=0.07","step=0.10").replace("alpha=(m*0.5)","alpha=(m*0.42)").replace("lw=1.6*S/2","lw=2.2*S/2"))
+        .replace("step=0.07","step=0.10").replace("alpha=(m*0.5)","alpha=(m*0.24)").replace("lw=1.6*S/2","lw=1.8*S/2"))
 ns={}; exec(src,ns)
 W,H=1640,624; S=ns["S"]
 bg=ns["contour_bg"](W,H,5).convert("RGB")
