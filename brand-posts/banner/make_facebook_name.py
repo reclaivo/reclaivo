@@ -9,14 +9,15 @@ bg=ns["contour_bg"](W,H,5).convert("RGB")
 a=np.asarray(bg,np.float32); h,w=a.shape[:2]
 yy,xx=np.mgrid[0:h,0:w]
 # gentle dark pad behind the name so it stays readable
-m=np.exp(-(((xx-w/2)/(w*0.22))**2+((yy-131*S)/(70*S))**2))[...,None]
+m=np.exp(-(((xx-w/2)/(w*0.22))**2+((yy-142*S)/(70*S))**2))[...,None]
 a=a*(1-0.92*m)
 im=Image.fromarray(a.astype(np.uint8)); d=ImageDraw.Draw(im)
-anton=ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",int(68*S))
+anton=ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",int(61*S))
+bb=d.textbbox((0,0),"A",font=anton); TOP=115*S-bb[1]
 text="ABYAN HAMMAD"; track=6*S
 widths=[d.textlength(c,font=anton) for c in text]; x=(w-(sum(widths)+track*(len(text)-1)))/2
 for c,wd in zip(text,widths):
-    d.text((x,83*S),c,font=anton,fill=(250,250,250)); x+=wd+track
+    d.text((x,TOP),c,font=anton,fill=(250,250,250)); x+=wd+track
 im.resize((W,H),Image.LANCZOS).save("Facebook_Cover_1640x624.png",optimize=True)
 # phone preview with Facebook's overlays
 p=Image.open("Facebook_Cover_1640x624.png").convert("RGB").crop((351,0,1279,562)).resize((1206,731)); dd=ImageDraw.Draw(p,"RGBA")
