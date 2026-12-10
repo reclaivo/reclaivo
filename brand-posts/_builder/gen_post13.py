@@ -7,9 +7,9 @@ S=[[("**Give your chatbot rules it cannot be talked out of.**",50,False),("In De
  [("**This week, attack your own chatbot.**",44,False),("Tell it to agree with everything, then ask for a price. If it agrees, pull prices from your list and add a floor in code.",44,False),("The $1 offer was never honoured, so this was a prank and not a loss.",44,False),("Comment what your bot may promise.",44,False),("Sources in the caption",32,"i"),(EM,32,True)]]
 cap="""Who decides what your chatbot is allowed to promise?
 
-In December 2023 a customer told a California Chevrolet dealer chatbot to agree with everything he said, then asked for a new 2024 Tahoe on a budget of $1. The bot replied that it was a deal. It works because a chatbot reads all text as instructions, which is called prompt injection.
+In December 2023 a customer told a Chevrolet dealer chatbot to agree with everything he said, then asked for a new 2024 Tahoe on a budget of $1. The bot replied that it was a deal. It works because a chatbot reads all text as instructions, which is called prompt injection.
 
-The fix keeps the AI doing the job: keep its rules apart from customer text, quote prices from your own list, and block prices below your floor in code. The offer was never honoured and no car was sold, so this was a prank and not a loss.
+The fix keeps the AI doing the job: keep its rules apart from customer text, quote prices from your own list, and block prices below your floor in code. The offer was never honoured, so this was a prank and not a loss.
 
 I would put the price floor in code because words alone cannot hold it.
 
