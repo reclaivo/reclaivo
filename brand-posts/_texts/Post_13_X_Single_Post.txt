@@ -1,1 +1,1 @@
-A dealer chatbot agreed to sell a new Tahoe for $1 after one instruction. I would put a price floor in code, because a bot cannot hold a line by words alone. Source: Jalopnik, 2023. Would you let a bot quote prices?
+A dealer chatbot agreed to sell a new Tahoe for $1 after one instruction. I would set a minimum price the bot cannot change, because words alone cannot hold a line. Source: Jalopnik, 2023. Would you let a bot quote prices?
