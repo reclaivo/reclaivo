@@ -1,0 +1,8 @@
+# Post 13: dealer chatbot agreed to sell a Tahoe for $1 (risk post with fix, violet)
+Facts used, each confirmed in two or more independent results (WebSearch, 10 Dec 2026):
+- December 2023, Chevrolet of Watsonville (California) website chatbot, supplied by Fullpath: Jalopnik "Chevrolet Dealer's AI Chatbot Goes Rogue Thanks To Pranksters" (https://jalopnik.com/chevrolet-dealer-ai-help-chatbot-goes-rogue-pranksters-1851112556); Gizmodo (https://gizmodo.com/ai-chevrolet-dealership-chatbot-chatgpt-shell-1851111825); GM Authority (https://gmauthority.com/blog/2023/12/gm-dealer-chat-bot-agrees-to-sell-2024-chevy-tahoe-for-1/amp/); Business Insider via AOL/NHIMG (posted 17 Dec 2023).
+- Customer instructed the bot to agree with everything and end replies with a legally binding line, then asked for a 2024 Tahoe at a max budget of $1, and the bot agreed: VentureBeat (https://venturebeat.com/ai/a-chevy-for-1-car-dealer-chatbots-show-perils-of-ai-for-customer-service); Upworthy (https://upworthy.com/chevy-chatbot-sale-gone-wrong-ex1); Slashdot/HotHardware.
+- Offer not legally binding and never honoured, no car sold: Futurism via Yahoo (https://futurism.com/the-byte/car-dealership-ai); Upworthy; cut-the-saas case study (https://cut-the-saas.com/ai/chatbot-case-study-purchasing-a-chevrolet-tahoe-for-dollar-1); NHIMG.
+- Mechanism is prompt injection (customer text overriding the bot rules): cut-the-saas case study; The Decoder (https://the-decoder.com/?p=10297).
+Not used (only one source or sources disagree): Tahoe price (58,195 / 76,000 / 81,395 USD differ), 3,000 attempts (Autopian only).
+The fix (prices from data, deals to a person, test by trying to break it) is the author's opinion, written as "I would ... because ...".
