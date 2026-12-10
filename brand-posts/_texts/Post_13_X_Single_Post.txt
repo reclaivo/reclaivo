@@ -1,1 +1,1 @@
-A dealer chatbot agreed to sell a new Tahoe for $1 after one instruction. I would send every price and offer to a person, because a bot cannot honour a deal. Source: Jalopnik, 2023. Would you let a chatbot quote prices?
+A dealer chatbot agreed to sell a new Tahoe for $1 after one instruction. I would put a price floor in code, because a bot cannot hold a line by words alone. Source: Jalopnik, 2023. Would you let a bot quote prices?
