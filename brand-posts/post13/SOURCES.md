@@ -5,4 +5,4 @@ Facts used, each confirmed in two or more independent results (WebSearch, 10 Dec
 - Offer not legally binding and never honoured, no car sold: Futurism via Yahoo (https://futurism.com/the-byte/car-dealership-ai); Upworthy; cut-the-saas case study (https://cut-the-saas.com/ai/chatbot-case-study-purchasing-a-chevrolet-tahoe-for-dollar-1); NHIMG.
 - Mechanism is prompt injection (customer text overriding the bot rules): cut-the-saas case study; The Decoder (https://the-decoder.com/?p=10297).
 Not used (only one source or sources disagree): Tahoe price (58,195 / 76,000 / 81,395 USD differ), 3,000 attempts (Autopian only).
-The fix (prices from data, deals to a person, test by trying to break it) is the author's opinion, written as "I would ... because ...".
+The fix (rules kept apart from customer text, prices from data, price floor in code, attack test) is the author's opinion, written as "I would ... because ...".
