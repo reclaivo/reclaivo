@@ -53,17 +53,31 @@ def icons(c,y,i=99,n=10):
     p.curveTo(x+0.8*s,y+1.1*s,x+1.5*s,y-0.1*s,x,y-0.9*s); c.drawPath(p,stroke=1,fill=1 if lk else 0)
     c.setStrokeColor(HexColor("#1D9BF0") if i>=T[3] else SUB); x=xs[3]; c.line(x,y+22,x,y-8); c.line(x,y+22,x-9,y+13); c.line(x,y+22,x+9,y+13)
     c.line(x-18,y-4,x-18,y-20); c.line(x-18,y-20,x+18,y-20); c.line(x+18,y-20,x+18,y-4)
-def x_logo(c,x,y,s):
-    c.saveState(); c.setFillColor(INK); c.setStrokeColor(INK)
-    p=c.beginPath(); p.moveTo(x,y+s); p.lineTo(x+0.28*s,y+s); p.lineTo(x+s,y); p.lineTo(x+0.72*s,y); p.close(); c.drawPath(p,fill=1,stroke=0)
-    c.setLineWidth(s*0.1); c.setLineCap(0); c.line(x+0.04*s,y+0.02*s,x+0.43*s,y+0.5*s); c.line(x+0.57*s,y+0.64*s,x+0.96*s,y+0.98*s)
-    c.restoreState()
+def _sq(c,x,y,s,col):
+    c.setFillColor(HexColor(col)); c.roundRect(x,y,s,s,s*0.22,fill=1,stroke=0)
 def li_logo(c,x,y,s):
-    c.saveState(); c.setFillColor(HexColor("#0A66C2")); c.roundRect(x,y,s,s,s*0.2,fill=1,stroke=0)
-    c.setFillColor(HexColor("#FFFFFF")); c.setFont("B",s*0.62); c.drawCentredString(x+s*0.5,y+s*0.2,"in")
+    c.saveState(); _sq(c,x,y,s,"#0A66C2"); c.setFillColor(HexColor("#FFFFFF"))
+    c.circle(x+s*0.25,y+s*0.73,s*0.075,fill=1,stroke=0)
+    c.rect(x+s*0.19,y+s*0.22,s*0.12,s*0.37,fill=1,stroke=0)
+    c.rect(x+s*0.40,y+s*0.22,s*0.12,s*0.37,fill=1,stroke=0)
+    c.setStrokeColor(HexColor("#FFFFFF")); c.setLineWidth(s*0.12); c.setLineCap(0)
+    p=c.beginPath(); p.moveTo(x+s*0.46,y+s*0.50); p.curveTo(x+s*0.52,y+s*0.66,x+s*0.76,y+s*0.66,x+s*0.76,y+s*0.44); p.lineTo(x+s*0.76,y+s*0.22); c.drawPath(p,stroke=1,fill=0)
+    c.restoreState()
+def x_logo(c,x,y,s):
+    c.saveState(); _sq(c,x,y,s,"#000000"); c.setStrokeColor(HexColor("#FFFFFF")); c.setLineCap(0)
+    c.setLineWidth(s*0.13); c.line(x+s*0.24,y+s*0.78,x+s*0.76,y+s*0.22)
+    c.setLineWidth(s*0.07); c.line(x+s*0.24,y+s*0.22,x+s*0.76,y+s*0.78)
     c.restoreState()
 def threads_logo(c,x,y,s):
-    c.saveState(); c.setFillColor(INK); c.setFont("B",s*1.12); c.drawCentredString(x+s*0.5,y+s*0.08,"@"); c.restoreState()
+    c.saveState(); _sq(c,x,y,s,"#000000"); c.setStrokeColor(HexColor("#FFFFFF")); c.setLineCap(1); c.setLineJoin(1)
+    c.setLineWidth(s*0.085); cx,cy=x+s*0.5,y+s*0.5
+    c.circle(cx,cy,s*0.115,fill=0,stroke=1)
+    p=c.beginPath(); r=s*0.30
+    p.arc(cx-r,cy-r,cx+r,cy+r,20,330)
+    c.drawPath(p,stroke=1,fill=0)
+    p=c.beginPath(); p.moveTo(cx+s*0.115,cy); p.curveTo(cx+s*0.115,cy-s*0.18,cx+s*0.30,cy-s*0.18,cx+s*0.30,cy-s*0.02)
+    c.drawPath(p,stroke=1,fill=0)
+    c.restoreState()
 def x_badge(c,x,y,s):
     import math
     c.saveState(); c.setFillColor(HexColor("#1D9BF0"))
@@ -101,8 +115,8 @@ def tweet(c,first,bg,pal,i,n,paras):
     c.setFillColor(INK); c.setFont("B",42); c.drawString(CX+PAD,top-90,"Abyan Hammad")
     nw=pdfmetrics.stringWidth("Abyan Hammad","B",42); x_badge(c,CX+PAD+nw+14,top-90-4,38)
     c.setFillColor(SUB); c.setFont("R",32)
-    li_logo(c,CX+PAD,top-146,26); c.drawString(CX+PAD+42,top-146,"abyanhammad")
-    x_logo(c,CX+PAD,top-190,26); threads_logo(c,CX+PAD+38,top-190,26); c.drawString(CX+PAD+80,top-190,"abyanhammad_")
+    li_logo(c,CX+PAD,top-146,28); c.drawString(CX+PAD+42,top-146,"abyanhammad")
+    x_logo(c,CX+PAD,top-190,28); threads_logo(c,CX+PAD+36,top-190,28); c.drawString(CX+PAD+76,top-190,"abyanhammad_")
     for k in range(3): c.circle(CX+CW-PAD-60+k*22,top-84,4.5,fill=1,stroke=0)
     y=top-head_h-30
     for lines,size,grey in blocks:
