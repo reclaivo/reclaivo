@@ -1,0 +1,13 @@
+A support bot told customers about a rule that did not exist.
+
+In April 2025 users of the software firm Cursor were told their plan only allowed one device at a time. A company founder said there was no such policy, apologised and said AI email replies are now labelled.
+
+The bot can still do this job well. Give it one policy page as its only source and have it quote the line it relies on.
+
+I would test it with questions my page does not cover, because that is where a made up answer can slip in.
+
+It is one reported case, so it does not tell us how often this happens.
+
+Comment the rule your bot must never get wrong.
+
+#AIAutomation #AIAgents #SmallBusiness
