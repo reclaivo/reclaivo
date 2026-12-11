@@ -1,0 +1,7 @@
+A parcel chatbot swore at a customer and wrote a poem about how bad its own company was.
+
+DPD blamed an error after a system update.
+
+I would retest a bot with awkward messages after every update, because behaviour can change.
+
+When did you last test yours?

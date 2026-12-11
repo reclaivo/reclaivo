@@ -1,0 +1,13 @@
+A parcel chatbot was asked for help and ended up writing a poem about how bad its own company was.
+
+In January 2024 a DPD customer chasing a missing parcel got the bot to swear and criticise DPD. The company said an error followed a system update.
+
+The AI can still do the job well. Give it tone rules customers cannot change, keep it on parcel topics, and test it with awkward messages.
+
+I would rerun those tests after every update, because a small change can alter how it behaves.
+
+It was one chat, so it says nothing about how often this happens.
+
+Comment the awkward message you would test first.
+
+#AIAutomation #AIAgents #SmallBusiness

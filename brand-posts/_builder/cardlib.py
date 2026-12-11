@@ -62,6 +62,8 @@ def li_logo(c,x,y,s):
     c.saveState(); c.setFillColor(HexColor("#0A66C2")); c.roundRect(x,y,s,s,s*0.2,fill=1,stroke=0)
     c.setFillColor(HexColor("#FFFFFF")); c.setFont("B",s*0.62); c.drawCentredString(x+s*0.5,y+s*0.2,"in")
     c.restoreState()
+def threads_logo(c,x,y,s):
+    c.saveState(); c.setFillColor(INK); c.setFont("B",s*1.12); c.drawCentredString(x+s*0.5,y+s*0.08,"@"); c.restoreState()
 def x_badge(c,x,y,s):
     import math
     c.saveState(); c.setFillColor(HexColor("#1D9BF0"))
@@ -100,7 +102,7 @@ def tweet(c,first,bg,pal,i,n,paras):
     nw=pdfmetrics.stringWidth("Abyan Hammad","B",42); x_badge(c,CX+PAD+nw+14,top-90-4,38)
     c.setFillColor(SUB); c.setFont("R",32)
     li_logo(c,CX+PAD,top-146,26); c.drawString(CX+PAD+42,top-146,"abyanhammad")
-    x_logo(c,CX+PAD,top-190,26); c.drawString(CX+PAD+42,top-190,"abyanhammad_")
+    x_logo(c,CX+PAD,top-190,26); threads_logo(c,CX+PAD+38,top-190,26); c.drawString(CX+PAD+80,top-190,"abyanhammad_")
     for k in range(3): c.circle(CX+CW-PAD-60+k*22,top-84,4.5,fill=1,stroke=0)
     y=top-head_h-30
     for lines,size,grey in blocks:
