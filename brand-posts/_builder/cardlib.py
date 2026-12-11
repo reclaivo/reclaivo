@@ -69,13 +69,22 @@ def x_logo(c,x,y,s):
     c.setLineWidth(s*0.07); c.line(x+s*0.24,y+s*0.22,x+s*0.76,y+s*0.78)
     c.restoreState()
 def threads_logo(c,x,y,s):
-    c.saveState(); _sq(c,x,y,s,"#000000"); c.setStrokeColor(HexColor("#FFFFFF")); c.setLineCap(1); c.setLineJoin(1)
-    c.setLineWidth(s*0.085); cx,cy=x+s*0.5,y+s*0.5
-    c.circle(cx,cy,s*0.115,fill=0,stroke=1)
-    p=c.beginPath(); r=s*0.30
-    p.arc(cx-r,cy-r,cx+r,cy+r,20,330)
+    """Threads mark: one looping stroke (outer swirl, inner bowl, hooked tail) on a black rounded square"""
+    c.saveState(); _sq(c,x,y,s,"#000000")
+    c.setStrokeColor(HexColor("#FFFFFF")); c.setLineCap(1); c.setLineJoin(1); c.setLineWidth(s*0.092)
+    def P(u,v): return (x+s*u, y+s*v)
+    # outer swirl: starts at the bowl on the right, rises over the top, down the left, round the bottom and ends in a hooked tail
+    p=c.beginPath(); p.moveTo(*P(0.745,0.545))
+    p.curveTo(*P(0.74,0.80),*P(0.60,0.84),*P(0.50,0.84))
+    p.curveTo(*P(0.32,0.84),*P(0.21,0.69),*P(0.21,0.50))
+    p.curveTo(*P(0.21,0.30),*P(0.31,0.16),*P(0.50,0.16))
+    p.curveTo(*P(0.66,0.16),*P(0.77,0.25),*P(0.795,0.355))
     c.drawPath(p,stroke=1,fill=0)
-    p=c.beginPath(); p.moveTo(cx+s*0.115,cy); p.curveTo(cx+s*0.115,cy-s*0.18,cx+s*0.30,cy-s*0.18,cx+s*0.30,cy-s*0.02)
+    # inner bowl, joined to the swirl on its right side
+    p=c.beginPath(); p.moveTo(*P(0.745,0.545))
+    p.curveTo(*P(0.70,0.62),*P(0.43,0.62),*P(0.40,0.42))
+    p.curveTo(*P(0.38,0.28),*P(0.56,0.26),*P(0.64,0.33))
+    p.curveTo(*P(0.71,0.39),*P(0.745,0.46),*P(0.745,0.545))
     c.drawPath(p,stroke=1,fill=0)
     c.restoreState()
 def x_badge(c,x,y,s):
@@ -99,18 +108,53 @@ def li_badge(c,x,y,s):
     c.setStrokeColor(HexColor("#FFFFFF")); c.setLineWidth(s*0.11); c.setLineCap(1); c.setLineJoin(1)
     c.line(x+s*0.27,y+s*0.5,x+s*0.43,y+s*0.34); c.line(x+s*0.43,y+s*0.34,x+s*0.74,y+s*0.68)
     c.restoreState()
-def tweet(c,first,bg,pal,i,n,paras):
+HEAD_H=200; FOOT_H=130; TARGET_CH=1010   # every slide of a post gets the same card height
+def card_h(paras,scale):
+    blocks=[(wrap(t,s*scale),s*scale,g) for t,s,g in paras]
+    body_h=sum(len(l)*s*1.32 for l,s,g in blocks)+34*(len(blocks)-1)
+    return HEAD_H+body_h+FOOT_H+90,blocks,body_h
+def shine(top,ch,pal):
+    """subtle liquid glass touch on the white card: faint colour at the rim, a soft sheen, a thin highlight. Centre stays pure white."""
+    import numpy as np
+    from PIL import Image
+    w,h=CW,int(round(ch)); R=40.0
+    yy,xx=np.mgrid[0:h,0:w].astype(np.float32); xx+=0.5; yy+=0.5
+    qx=np.abs(xx-w/2)-(w/2-R); qy=np.abs(yy-h/2)-(h/2-R)
+    sd=np.sqrt(np.maximum(qx,0)**2+np.maximum(qy,0)**2)+np.minimum(np.maximum(qx,qy),0)-R   # <0 inside
+    d=np.maximum(-sd,0)                                   # distance in from the edge
+    acc=np.array([int(pal["acc"][k:k+2],16) for k in (1,3,5)],np.float32)
+    rgb=np.zeros((h,w,3),np.float32); al=np.zeros((h,w),np.float32)
+    # 1 coloured lens edge, strongest along the top left and bottom right
+    edge=np.exp(-d/16.0); tl=np.clip(1.15-((xx/w)*0.8+(yy/h)*0.9),0,1); br=np.clip(((xx/w)*0.8+(yy/h)*0.9)-0.75,0,1)
+    a1=edge*(0.05+0.09*tl+0.08*br)
+    # 2 soft diagonal sheen across the top left corner
+    sheen=np.clip(1-(((xx/w)*0.75+(yy/h)*1.0)/0.62),0,1)**2*0.05
+    # 3 thin inner highlight just inside the edge (reads as a glass bevel)
+    rim=np.clip(1-np.abs(d-2.5)/1.6,0,1)*0.18
+    # 4 tiny specular arc near the top
+    spec=np.exp(-(((yy-14)/5.0)**2))*np.clip(1-np.abs(xx/w-0.30)/0.20,0,1)*(d>10)*0.10
+    rgb=acc[None,None,:]*np.ones((h,w,1),np.float32)
+    A=np.clip(a1+sheen,0,1)
+    out=np.zeros((h,w,4),np.float32); out[...,:3]=rgb; out[...,3]=A
+    # white highlights composited over the colour layer
+    hl=np.clip(rim+spec,0,1)
+    out[...,:3]=out[...,:3]*(1-hl[...,None])+255*hl[...,None]
+    out[...,3]=np.clip(A+hl-A*hl,0,1)
+    out[...,3]*=(sd<0)
+    out[...,3]*=255
+    return Image.fromarray(np.clip(out,0,255).astype(np.uint8),"RGBA")
+def tweet(c,first,bg,pal,i,n,paras,scale=1.0,ch=None):
     if not first: c.showPage()
     c.drawImage(ImageReader(bg),0,0,W,H)
-    blocks=[(wrap(t,s),s,g) for t,s,g in paras]
-    body_h=sum(len(l)*s*1.32 for l,s,g in blocks)+34*(len(blocks)-1)
-    head_h=200; foot_h=130; ch=head_h+body_h+foot_h+90
+    need,blocks,body_h=card_h(paras,scale)
+    if ch is None: ch=need
+    if need>ch+0.5 or ch>MAXCH: raise ValueError(f'SLIDE {i} TOO TALL: card {need:.0f} > {ch:.0f} (max {MAXCH}). Cut text or split. Card would leave the frame.')
     top=H/2+ch/2+20; bot=top-ch
-    if ch>MAXCH: raise ValueError(f'SLIDE {i} TOO TALL: card {ch:.0f} > {MAXCH}. Cut text or split. Card would leave the frame.')
     for k in range(18):
         c.setFillColor(Color(0.15,0.1,0.3,alpha=0.011)); e=k*5
         c.roundRect(CX-e,bot-e-20,CW+2*e,ch+2*e,40+e,fill=1,stroke=0)
     c.setFillColor(HexColor("#FFFFFF")); c.roundRect(CX,bot,CW,ch,40,fill=1,stroke=0)
+    c.drawImage(ImageReader(shine(top,ch,pal)),CX,bot,CW,ch,mask='auto')
     c.setStrokeColor(EDGE); c.setLineWidth(2); c.roundRect(CX,bot,CW,ch,40,fill=0,stroke=1)
     c.setFillColor(INK); c.setFont("B",42); c.drawString(CX+PAD,top-90,"Abyan Hammad")
     nw=pdfmetrics.stringWidth("Abyan Hammad","B",42); x_badge(c,CX+PAD+nw+14,top-90-4,38)
@@ -118,7 +162,8 @@ def tweet(c,first,bg,pal,i,n,paras):
     li_logo(c,CX+PAD,top-146,28); c.drawString(CX+PAD+42,top-146,"abyanhammad")
     x_logo(c,CX+PAD,top-190,28); threads_logo(c,CX+PAD+36,top-190,28); c.drawString(CX+PAD+76,top-190,"abyanhammad_")
     for k in range(3): c.circle(CX+CW-PAD-60+k*22,top-84,4.5,fill=1,stroke=0)
-    y=top-head_h-30
+    free=ch-need
+    y=top-HEAD_H-30-free*0.40
     for lines,size,grey in blocks:
         for ln in lines:
             x=CX+PAD; sp=pdfmetrics.stringWidth(" ","R",size)
@@ -127,9 +172,9 @@ def tweet(c,first,bg,pal,i,n,paras):
                 f="B" if hi else ("I" if grey=="i" else "R"); c.setFont(f,size); c.setFillColor(HexColor(pal["acc"]) if hi else (SUB if grey else INK))
                 c.drawString(x,y-size*0.9,w); x+=pdfmetrics.stringWidth(w,f,size)
             y-=size*1.32
-        y-=34
-    c.setStrokeColor(DIV); c.setLineWidth(2); c.line(CX+PAD,bot+foot_h,CX+CW-PAD,bot+foot_h)
-    icons(c,bot+foot_h/2,i,n)
+        y-=34*scale
+    c.setStrokeColor(DIV); c.setLineWidth(2); c.line(CX+PAD,bot+FOOT_H,CX+CW-PAD,bot+FOOT_H)
+    icons(c,bot+FOOT_H/2,i,n)
     c.setFillColor(HexColor(pal["pg"])); c.setFont("R",28); c.drawRightString(W-70,60,f"{i}/{n}")
 
 
@@ -149,5 +194,8 @@ def topo(base_c,line_c,seed=11):
 def build(out,title,slides,palette):
     c=canvas.Canvas(out,pagesize=(W,H)); c.setTitle(title); c.setAuthor("Abyan Hammad")
     p=PALS[palette]; n=len(slides); bgs=[topo(p["base"],p["line"],seed=11+7*k) for k in range(n)]
-    for i,paras in enumerate(slides,1): tweet(c,i==1,bgs[i-1],p,i,n,paras)
+    scale=1.0   # one text scale for the whole post so every card is the same height
+    while scale>0.84 and max(card_h(sl,scale)[0] for sl in slides)>TARGET_CH: scale=round(scale-0.02,2)
+    ch=max(TARGET_CH,max(card_h(sl,scale)[0] for sl in slides))
+    for i,paras in enumerate(slides,1): tweet(c,i==1,bgs[i-1],p,i,n,paras,scale,ch)
     c.showPage(); c.save()
