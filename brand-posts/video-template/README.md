@@ -29,4 +29,4 @@ Base template for the occasional 4th pipeline post (a short explainer video). NO
 14. Numbers, times and prices on screen are written as digits.
 15. Sound: background music and sound effects (whooshes at scene changes, pops, clicks, typing ticks, a final chime), ducked under the voice, like the reference video.
 16. The caption, when posted, must say he created a short explainer with the things it covers.
-17. Cadence plan: 3 carousels, then 1 video, repeating. Posted occasionally. Not started yet.
+17. Cadence plan: after every 6 carousels, 1 video (changed from 3 on 12 Dec 2026). Not started yet; wait for Abyan to say so.
