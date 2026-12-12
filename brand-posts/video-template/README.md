@@ -14,7 +14,7 @@ Base template for the occasional 4th pipeline post (a short explainer video). NO
 
 ## Abyan's rules (every one is mandatory)
 1. Purpose: educational explainer, not a promo. The voiceover never says his name. His name appears on screen only.
-2. His name is always shown with the blue verified check AND both usernames with logos: LinkedIn "abyanhammad", X and Threads "abyanhammad_". Use the NAMEH helper everywhere. Name, photo and usernames only. No taglines, no "AI automation" wording about who he is.
+Posting rule (12 Dec 2026): videos are NEVER automated. Abyan tells me when to post one. I then schedule it in that slot and move any carousel already scheduled there one day forward. Guideline only: about 1 video per 6 carousels. Not started yet.
 3. His profile photo is used at original crop (cover), never zoomed, and not as a redundant element.
 4. (Updated 12 Dec 2026, clarified) At least 90 percent of the cards in the video must be REAL Abyan tweets, exactly like his carousel tweets: white tweet card with photo, name, blue check, both usernames with logos, the tweet text, and the reply/retweet/like/share row. Use the TW() helper for them. Only a few other cards (calendar, checklist, tool chips, icons) are allowed. Original rule: Twitter (tweet) style cards are the main style: one at the START, at least one in the MIDDLE, and one at the END. Any card holding his name is a white tweet card (Liberation Sans, bold name, grey handles), matching the carousels.
 5. The end is the tweet card that morphs into the name card, with his email on it (connect@abyanhammad.com). No separate end card, no dark scene.
