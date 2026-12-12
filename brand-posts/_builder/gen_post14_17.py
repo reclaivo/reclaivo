@@ -8,7 +8,7 @@ def p(t): return (t,44,False)
 def ref(t): return (t,32,"i")
 def end(a): return [*a,(EM,32,True)]
 POSTS={}
-POSTS[14]=dict(name="Post14_AI_Voice_Agent_Interviews_12_Percent",title="AI voice agent interviews and 12% more job offers",pal="blue",
+POSTS[14]=dict(name="Post14_AI_Voice_Agent_Interviews_12_Percent",title="AI voice agent interviews and 12% more job offers",pal="lime",
 S=[[h("An AI voice agent ran first job interviews and 12% more applicants got offers."),p("70,000 people applying for customer service jobs were randomly given an AI, a recruiter or a choice."),ref("Jabarian and Henkel field experiment")],
  [h("Set the interview up properly."),p("**1. Fixed questions.** The same for all."),p("**2. Clear marks.** Define a good answer."),p("**3. Full record.** Save every call."),p("**I would fix the questions before the first call** because it makes answers easy to compare, and I would want to test it on myself first.")],
  end([h("This week, write 5 questions."),p("Pick one role you hire for often. Write the 5 things you always need to know and what a good answer sounds like."),p("This was one recruitment firm hiring at high volume, so a small team may see less."),p("Comment the first question you would ask.")])],

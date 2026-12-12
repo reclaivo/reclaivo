@@ -33,7 +33,7 @@ I would test one repeat task with an AI agent this week, because a small test co
 Which task would you hand over first?"""
 os.makedirs(f'post{n}',exist_ok=True)
 pdf=f"post{n}/{name}_Carousel.pdf"
-build(pdf,"Top 10 companies hold 41% of the S&P 500","" and S,"lime") if False else build(pdf,"Top 10 companies hold 41% of the S&P 500",S,"lime")
+build(pdf,"Top 10 companies hold 41% of the S&P 500",S,"violet")
 subprocess.run(['pdftoppm','-png','-r','72',pdf,f"post{n}/{name}_Slide"],check=True)
 open(f'_texts/Post_{n}_LinkedIn_Caption.txt','w').write(li)
 open(f'_texts/Post_{n}_X_Single_Post.txt','w').write(x)
