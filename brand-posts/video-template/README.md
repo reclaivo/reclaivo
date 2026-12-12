@@ -1,6 +1,6 @@
 # Video template v1 (APPROVED by Abyan, 12 Dec 2026)
 
-Base template for the occasional 4th pipeline post (a short explainer video). NOT in use yet. Do not add it to the 13:00 pipeline or any scheduled task until Abyan says so. The approved example is example_v10_real_tweet_cards.mp4 (42.6s, 1280x720, 30fps).
+Base template for the occasional 4th pipeline post (a short explainer video). NOT in use yet. Do not add it to the 13:00 pipeline or any scheduled task until Abyan says so. The approved example is example_v11.mp4 (42.6s, 1280x720, 30fps).
 
 ## Files
 - template.html : the whole scene, driven by render(t). Edit the text, timings and cards here.
@@ -30,3 +30,7 @@ Base template for the occasional 4th pipeline post (a short explainer video). NO
 15. Sound: background music and sound effects (whooshes at scene changes, pops, clicks, typing ticks, a final chime), ducked under the voice, like the reference video.
 16. The caption, when posted, must say he created a short explainer with the things it covers.
 17. Cadence plan: after every 6 carousels, 1 video (changed from 3 on 12 Dec 2026). Not started yet; wait for Abyan to say so.
+18. (12 Dec 2026) Colours: use only his 3 brand colours in cards and text (violet #6D28D9, near black, white, with grey for secondary text). No red, green, orange or other colours in text boxes. Backgrounds may keep the blue, violet and pink blobs. The blue verified check and the LinkedIn and X logos keep their own colours.
+19. Liquid glass: tweet cards keep the carousel liquid glass look (translucent white, rim highlights, sheen, soft shadow). Card content must sit above the sheen so text stays crisp.
+20. Some tweets are from AI agents (name plus violet 'AI agent' tag, robot profile picture, handle). Abyan tweets carry his photo, check and both usernames. Use TWA() for agent tweets and TW() for his.
+21. Give every card clear padding from its neighbours (no cards touching, no circle icons crowding tweets, at least about 30px gaps).
