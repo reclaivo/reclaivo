@@ -1,6 +1,6 @@
 # Video template v1 (APPROVED by Abyan, 12 Dec 2026)
 
-Base template for the occasional 4th pipeline post (a short explainer video). NOT in use yet. Do not add it to the 13:00 pipeline or any scheduled task until Abyan says so. The approved example is APPROVED_example_v8.mp4 (42.6s, 1280x720, 30fps).
+Base template for the occasional 4th pipeline post (a short explainer video). NOT in use yet. Do not add it to the 13:00 pipeline or any scheduled task until Abyan says so. The approved example is APPROVED_example_v9_tweet_style.mp4 (42.6s, 1280x720, 30fps).
 
 ## Files
 - template.html : the whole scene, driven by render(t). Edit the text, timings and cards here.
@@ -16,7 +16,7 @@ Base template for the occasional 4th pipeline post (a short explainer video). NO
 1. Purpose: educational explainer, not a promo. The voiceover never says his name. His name appears on screen only.
 2. His name is always shown with the blue verified check AND both usernames with logos: LinkedIn "abyanhammad", X and Threads "abyanhammad_". Use the NAMEH helper everywhere. Name, photo and usernames only. No taglines, no "AI automation" wording about who he is.
 3. His profile photo is used at original crop (cover), never zoomed, and not as a redundant element.
-4. Twitter (tweet) style cards are the main style: one at the START, at least one in the MIDDLE, and one at the END. Any card holding his name is a white tweet card (Liberation Sans, bold name, grey handles), matching the carousels.
+4. (Updated 12 Dec 2026) About 90 percent of the video is Twitter (tweet) style cards, to keep his brand style. Every card, chat bubble, pill and panel uses the white tweet card look (white, soft grey ring, Liberation Sans, rounded). Original rule: Twitter (tweet) style cards are the main style: one at the START, at least one in the MIDDLE, and one at the END. Any card holding his name is a white tweet card (Liberation Sans, bold name, grey handles), matching the carousels.
 5. The end is the tweet card that morphs into the name card, with his email on it (connect@abyanhammad.com). No separate end card, no dark scene.
 6. Keep everything away from the edges. Nothing may sit close to or move off screen, at any time (64px margin, check with chk.py). Slide-ins travel short distances.
 7. Text on cards must move with the card. No blur filters or backdrop blur on cards while they animate (this caused the glitch).
