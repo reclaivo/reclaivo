@@ -1,0 +1,295 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1280px;height:720px;overflow:hidden;background:#000;font-family:Poppins,Inter,sans-serif;color:#1c1a3a}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden}
+.abs{position:absolute;left:0;top:0;transform-origin:50% 50%}
+.scene{position:absolute;left:0;top:0;width:1280px;height:720px}
+.card{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(255,255,255,.86));border-radius:20px;box-shadow:0 22px 50px rgba(70,50,160,.24),inset 0 0 0 1.5px rgba(255,255,255,.95),inset 3px 3px 9px rgba(255,255,255,.95),inset -4px -7px 16px rgba(140,120,255,.16),inset 2px 0 4px rgba(120,160,255,.18),inset -2px 0 4px rgba(255,150,210,.18)}
+.card::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.65) 0%,rgba(255,255,255,0) 36%),radial-gradient(110% 55% at 18% -8%,rgba(255,255,255,.75),transparent 55%)}
+.card::after{content:'';position:absolute;left:10%;width:34%;top:2px;height:3px;border-radius:3px;background:rgba(255,255,255,.95);filter:blur(1px);pointer-events:none}
+.glass{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.50));border-radius:22px;box-shadow:0 22px 56px rgba(70,50,160,.28),inset 0 0 0 1.5px rgba(255,255,255,.95),inset 3px 3px 9px rgba(255,255,255,.9),inset -4px -6px 14px rgba(150,130,255,.2),inset 2px 0 4px rgba(120,160,255,.28),inset -2px 0 4px rgba(255,150,210,.28)}
+.glass::after{content:'';position:absolute;left:12%;width:30%;top:2px;height:3px;border-radius:3px;background:rgba(255,255,255,.95);filter:blur(1px);pointer-events:none}
+.tweet{font-family:'Liberation Sans',Arial,sans-serif!important;border-radius:28px!important;background:#fff!important;box-shadow:0 26px 60px rgba(60,40,140,.3),inset 0 0 0 2px #E1E8ED!important}
+.tweet::before,.tweet::after{display:none!important}
+.tweet [style*="5d5a80"]{color:#536471!important}
+.tweet .row[style*="font-weight:600"]{font-weight:700!important;color:#0F1419}
+.row{display:flex;align-items:center;gap:12px}
+.av{border-radius:50%;flex:none;overflow:hidden;position:relative}
+.photo{background:url(me.png) center/cover no-repeat #111}
+.chip{display:inline-flex;align-items:center;padding:5px 13px;border-radius:9px;font-size:17px;font-weight:600;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:12px;padding:14px 24px;border-radius:18px;font-size:26px;font-weight:500;white-space:nowrap}
+.mut{color:#7a7799}
+b,.b{font-weight:600}
+</style>
+<div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="hb5" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur id="hb5s" stdDeviation="0 0"/></filter>
+<filter id="hb6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur id="hb6s" stdDeviation="0 0"/></filter>
+<filter id="hbb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="70 6"/></filter>
+</defs></svg>
+<div id="bg" class="abs" style="width:1280px;height:720px"></div>
+<div id="pale" class="abs" style="width:1280px;height:720px;opacity:1"></div>
+<div id="purple" class="abs" style="width:1280px;height:720px;opacity:0"></div>
+<div id="endbg" class="abs" style="width:1280px;height:720px;opacity:0;background:linear-gradient(160deg,#f1ecfb,#e6defa)"></div>
+<div id="tw1" class="abs" style="width:1700px;height:1000px;background:url(topoW1.png);opacity:0"></div>
+<div id="tw2" class="abs" style="width:1700px;height:1000px;background:url(topoW2.png);opacity:0"></div>
+<div id="tv" class="abs" style="width:1700px;height:1000px;background:url(topoV.png);opacity:0"></div>
+<div id="dim" class="abs" style="width:1280px;height:720px;background:#19104f;opacity:0"></div><div id="s1" class="scene"></div><div id="s2" class="scene"></div><div id="s3" class="scene"></div><div id="s4" class="scene"></div>
+<div id="s5" class="scene"></div><div id="s6" class="scene"></div><div id="s7" class="scene"></div><div id="s8" class="scene"></div>
+<svg id="cur" class="abs" width="38" height="38" viewBox="0 0 24 24" style="filter:drop-shadow(0 3px 5px rgba(0,0,0,.35))"><path d="M4 2l15 9-6.5 1.8L9.5 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+<div id="rip" class="abs" style="width:60px;height:60px;border-radius:50%;border:4px solid rgba(255,255,255,.9);opacity:0"></div>
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const $=id=>document.getElementById(id);
+let TT=0,CNT=0;
+function mk(parent,html,style){const d=document.createElement('div');d.className='abs';d._fl=(++CNT)*1.37;d.innerHTML=html;if(style)d.style.cssText+=style;parent.appendChild(d);d._w=null;return d}
+function P(el,x,y,o={}){
+  if(el._w==null){el._w=el.offsetWidth;el._h=el.offsetHeight}
+  const s=o.s==null?1:o.s,op=o.o==null?1:o.o,b=o.b||0,r=o.r||0;
+  const fy=(el._fl!=null&&op>.01)?Math.sin(TT*1.5+el._fl)*4.5:0;
+  el.style.transform=`translate(${x-el._w/2}px,${y-el._h/2+fy}px) scale(${s}) rotate(${r}deg)`;
+  el.style.opacity=op;
+}
+function typed(el,str,p,caret){const n=Math.floor(clamp(p)*str.length);el.textContent=str.slice(0,n)+(caret&&p<1&&p>0?'▏':'')}
+function pop(t,a,dur=.55){const p=prog(t,a,a+dur);return {s:.84+.16*back(p),o:eo(prog(t,a,a+.3)),b:(1-eo(p))*10,p}}
+function sceneAB(t,a,b,f=.4){const i=eo(prog(t,a,a+f)),o=eo(prog(t,b-f,b));return {o:i*(1-o),b:(1-i)*12+o*12}}
+function setScene(el,v,extra){el.style.opacity=v.o;el.style.visibility=v.o<=0.003?'hidden':'visible';el.style.filter=extra||(v.b>0.1?`blur(${v.b}px)`:'none')}
+
+/* flat illustrated avatars */
+function mono(ch,c1,c2,s){return `<div style="width:${s}px;height:${s}px;background:linear-gradient(145deg,${c1},${c2});display:flex;align-items:center;justify-content:center;font-weight:600;font-size:${s*.44}px;line-height:1;color:#fff"><span style="display:block;line-height:1;transform:translateY(${s*.0}px)">${ch}</span></div>`}
+const PEOPLE={ava:s=>mono('A','#ff9a6b','#f0578f',s),zoe:s=>mono('Z','#4fb6ff','#4a6df0',s),maya:s=>mono('M','#ffc24f','#f07a4a',s),ben:s=>mono('B','#3fd6a0','#1f9a8f',s),sam:s=>mono('S','#a58bff','#6a4de0',s)};
+const AGENT=s=>`<div style="width:${s}px;height:${s}px;background:linear-gradient(145deg,#8b7bff,#5b4de0);display:flex;align-items:center;justify-content:center"><svg width="${s*.56}" height="${s*.56}" viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z" fill="#fff"/><path d="M19 15l.9 2.4 2.4.9-2.4.9L19 21.6l-.9-2.4-2.4-.9 2.4-.9z" fill="#fff" opacity=".85"/></svg></div>`;
+function avCircle(k,s){return `<div class="av" style="width:${s}px;height:${s}px">${PEOPLE[k](s)}</div>`}
+const NAMES={ava:'Ava',zoe:'Zoe',maya:'Maya',ben:'Ben',sam:'Sam'};
+
+
+const LI=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#0A66C2"/><circle cx="7" cy="7.6" r="2.1" fill="#fff"/><rect x="5.2" y="11.4" width="3.6" height="10.4" fill="#fff"/><rect x="11.2" y="11.4" width="3.4" height="10.4" fill="#fff"/><path d="M13 15.4C14.6 11 21.5 11 21.5 16V21.8" stroke="#fff" stroke-width="3.4" fill="none"/></svg>`;
+const XL=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#000"/><path d="M6.7 6.2L21.3 21.8" stroke="#fff" stroke-width="3.6"/><path d="M6.7 21.8L21.3 6.2" stroke="#fff" stroke-width="2"/></svg>`;
+const TH=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 1 1" style="flex:none"><rect width="1" height="1" rx=".22" fill="#000"/><g fill="none" stroke="#fff" stroke-width=".092" stroke-linecap="round" stroke-linejoin="round"><path d="M.745 .455C.74 .20 .60 .16 .50 .16C.32 .16 .21 .31 .21 .50C.21 .70 .31 .84 .50 .84C.66 .84 .77 .75 .795 .645"/><path d="M.745 .455C.70 .38 .43 .38 .40 .58C.38 .72 .56 .74 .64 .67C.71 .61 .745 .54 .745 .455Z"/></g></svg>`;
+const _bp=[...Array(16).keys()].map(k=>{const r=k%2==0?1:.8;return (r*Math.cos(Math.PI*k/8)).toFixed(3)+','+(r*Math.sin(Math.PI*k/8)).toFixed(3)}).join(' ');
+const VB=(z)=>`<svg width="${z}" height="${z}" viewBox="-1 -1 2 2" style="flex:none"><polygon fill="#1D9BF0" points="${_bp}"/><path d="M-.45 0L-.12 .33L.5 -.4" stroke="#fff" stroke-width=".22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const NAMEH=(ps,f1,f2,photo)=>`<div class="row" style="gap:12px;align-items:center">${photo?`<div class="av photo" style="width:${ps}px;height:${ps}px;flex:none"></div>`:''}<div><div class="row" style="gap:6px;font-size:${f1}px;font-weight:600;line-height:1.2;white-space:nowrap">Abyan Hammad ${VB(f1+3)}</div><div class="row" style="gap:5px;font-size:${f2}px;font-weight:500;color:#5d5a80;margin-top:2px;white-space:nowrap">${LI(f2+4)}abyanhammad<span style="width:6px"></span>${XL(f2+4)}${TH(f2+4)}abyanhammad_</div></div></div>`;
+/* ---------- S1 pale: calendar ---------- */
+const S={};for(let i=1;i<=8;i++)S['s'+i]=$('s'+i);
+
+
+
+
+
+
+
+
+const BL=[[0, 0, "Status meeting", 0], [1, 0, "Status meeting", 0], [2, 0, "Status meeting", 0], [3, 0, "Status meeting", 0], [4, 0, "Status meeting", 0], [0, 1, "Status sync", 1], [1, 1, "Check in", 2], [2, 1, "Status sync", 1], [3, 1, "Status meeting", 0], [4, 1, "Check in", 2], [0, 2, "Check in", 2], [1, 2, "Status meeting", 0], [2, 2, "Status meeting", 0], [3, 2, "Status sync", 1], [4, 2, "Status meeting", 0]];const BC=[['#5b4de0','#ece8ff','#d8d0ff'],['#b5503a','#ffe9df','#ffd2bf'],['#1f8f6a','#e0f7ee','#c3ecdb']];
+const calC=mk(S.s1,`<div class="card" style="width:840px;height:470px;padding:26px 30px;border-radius:26px"><div class="row" style="justify-content:space-between"><div style="font-size:30px;font-weight:600">This week</div><div class="row" style="gap:10px;background:#ece8ff;border-radius:14px;padding:8px 16px"><div id="cnt" style="font-size:30px;font-weight:600;color:#5b4de0;min-width:34px;text-align:right">0</div><div style="font-size:18px;font-weight:500;color:#5d5a80">meetings a week</div></div></div><div style="position:relative;margin-top:22px;height:340px">${['Mon','Tue','Wed','Thu','Fri'].map((d,i)=>`<div style="position:absolute;left:${i*154}px;top:0;width:142px;font-size:16px;font-weight:600;color:#7a7799">${d}</div><div style="position:absolute;left:${i*154}px;top:30px;width:142px;height:300px;border-radius:14px;background:rgba(120,100,220,.06)"></div>`).join('')}${BL.map((b,k)=>`<div id="bk${k}" style="position:absolute;left:${b[0]*154+6}px;top:${40+b[1]*98}px;width:130px;height:84px;border-radius:12px;background:${BC[b[3]][1]};box-shadow:inset 4px 0 0 ${BC[b[3]][0]};padding:12px 12px 0 16px;font-size:15px;font-weight:600;color:${BC[b[3]][0]};opacity:0">${b[2]}<div style="font-size:12px;font-weight:500;color:#7a7799;margin-top:4px">${['9:00 AM','11:00 AM','2:00 PM'][b[1]]}</div></div>`).join('')}</div></div>`);
+const openT=mk(S.s1,`<div class="card tweet" style="width:860px;height:215px;padding:22px 34px;border-radius:30px">${NAMEH(60,24,17,true)}<div id="ot" style="font-size:38px;font-weight:500;color:#0F1419;margin-top:14px;min-height:46px;font-family:'Liberation Sans',Arial,sans-serif"></div></div>`);
+/* ---------- S2 chat ---------- */
+const chatData=[['abyan','Abyan Hammad','9:00 AM','Where is this up to?'],['maya','Maya','9:02 AM','Almost there.'],['zoe','Zoe','9:00 AM','No blockers. Still in progress.'],['ava','Ava','9:00 AM','Same as last week.'],['ben','Ben','9:04 AM','Waiting on review.']];
+const avA=(k,s)=>k=='abyan'?`<div class="av photo" style="width:${s}px;height:${s}px"></div>`:avCircle(k,s);
+const bubs=chatData.map((d,i)=>mk(S.s2,i==0?`<div class="card tweet row" style="width:560px;height:104px;padding:10px 18px;gap:14px;border-radius:18px;box-shadow:0 14px 34px rgba(40,30,120,.25),inset 0 0 0 2px #b9a8ff"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,15,12,false)}<div class="bt" style="font-size:21px;font-weight:500;margin-top:4px">${d[3]}</div></div></div>`:`<div class="card row" style="width:520px;height:78px;padding:10px 18px;gap:14px;border-radius:18px;box-shadow:0 14px 34px rgba(40,30,120,.25),inset 0 0 0 2px #e6e1ff">${avA(d[0],46)}<div><div style="font-size:14px;font-weight:600">${d[1]} <span class="mut" style="font-weight:400;font-size:12px">${d[2]}</span></div><div class="bt" style="font-size:20px;font-weight:500">${d[3]}</div></div></div>`));
+const bigPill=mk(S.s2,`<div style="width:860px;height:170px;border-radius:70px;background:linear-gradient(135deg,rgba(255,255,255,.5),rgba(255,255,255,.22));box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center"><div style="width:700px;height:112px;border-radius:50px;background:#f7f7fb;display:flex;align-items:center;justify-content:center"><div style="width:12px;height:12px;border-radius:50%;background:#5b4de0"></div></div></div>`);
+const nobody=mk(S.s2,`<div id="nb" style="font-size:58px;font-weight:500;color:#fff;white-space:nowrap;text-shadow:0 4px 30px rgba(40,20,120,.5)">Nobody can see what is stuck.</div>`);
+/* ---------- S3 typing box + assigning ---------- */
+const tbox=mk(S.s3,`<div class="card tweet" style="width:700px;height:215px;padding:20px 28px;border-radius:22px">${NAMEH(56,19,14,true)}<div id="tb" style="font-size:28px;font-weight:500;min-height:40px;margin-top:16px"></div><div class="row" style="margin-top:14px;gap:10px" id="chips"></div></div>`);
+const chipsEl=tbox.querySelector('#chips');
+const chip3=[['Job','#efe6ff','#7a45d6','&#10022;'],['Access','#e1ecff','#3563d6','&#9906;'],['Rules','#ffe9d6','#d3702a','&#9881;']].map(c=>{const e=document.createElement('span');e.className='chip';e.style.cssText=`background:${c[1]};color:${c[2]}`;e.innerHTML=c[3]+'&nbsp;'+c[0];e.style.opacity=0;chipsEl.appendChild(e);return e});
+const assign=mk(S.s3,`<div class="card row" style="padding:10px 22px;border-radius:40px;gap:10px;font-size:19px;font-weight:500"><span id="spin" style="display:inline-block;width:18px;height:18px;border-radius:50%;border:3px solid #cfcaf0;border-top-color:#5b4de0"></span>Assigning agents...</div>`);
+
+/* ---------- S4 part one ---------- */
+const listC=mk(S.s4,`<div class="card" style="width:330px;height:210px;padding:20px 24px;border-radius:20px"><div class="row" style="font-size:17px;font-weight:600;margin-bottom:14px"><span style="color:#7a45d6">&#10022;</span>Assigning agents</div>${['Job','Access','Rules'].map((x,i)=>`<div class="row" style="margin:12px 0;font-size:17px;font-weight:500;gap:10px"><span class="lc" style="width:20px;height:20px;border-radius:50%;border:2.5px solid #cfcaf0;display:inline-block"></span>${x}</div>`).join('')}</div>`);
+const agDefs=[['Task Checker','Reads every task','ava'],['Blocker Finder','Flags what is stuck','zoe'],['Reminder Sender','Pushes it forward','maya']];
+const agCards=agDefs.map(d=>mk(S.s4,`<div class="card" style="width:250px;height:284px;padding:10px;border-radius:20px"><div style="border-radius:14px;overflow:hidden;height:178px"><div style="margin-top:-26px">${PEOPLE[d[2]](230)}</div></div><div style="font-size:19px;font-weight:600;margin:12px 6px 0">${d[0]}</div><div class="mut" style="font-size:14px;font-weight:500;margin:2px 6px">${d[1]}</div></div>`));
+const circ=mk(S.s4,`<div class="av" style="width:150px;height:150px;box-shadow:0 18px 44px rgba(80,50,170,.4),0 0 0 6px #fff">${AGENT(150)}</div>`);
+const jobChip=mk(S.s4,`<div class="pill glass" style="font-size:22px;padding:9px 20px"><span class="chip" style="background:#efe6ff;color:#7a45d6">1 Job</span>One task, plain English</div>`);
+const msgA=mk(S.s4,`<div class="card tweet row" style="width:640px;padding:16px 22px;gap:16px;align-items:flex-start;border-radius:20px"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,16,12,false)}<div id="ma" style="font-size:23px;font-weight:500;margin-top:4px;line-height:1.3;min-height:60px"></div></div></div>`);
+const msgR=mk(S.s4,`<div class="card row" style="width:330px;padding:12px 20px;gap:14px;border-radius:20px">${avCircle('ava',40)}<div><div style="font-size:14px;font-weight:600">Agent</div><div style="font-size:20px;font-weight:500">Got it.</div></div></div>`);
+/* ---------- S5 (part two) ---------- */
+const circ5=mk(S.s5,`<div class="av" style="width:112px;height:112px;box-shadow:0 14px 34px rgba(80,50,170,.4),0 0 0 5px #fff">${AGENT(112)}</div>`);
+const readPill=mk(S.s5,`<div class="pill glass"><span class="chip" style="background:#dbe7ff;color:#3563d6">2 Access</span>Read the tools your team uses</div>`);
+const board=mk(S.s5,`<div class="card" style="width:320px;height:230px;padding:22px 26px"><div style="font-size:22px;font-weight:600;margin-bottom:10px">Task board</div>${['Website quote','Supplier order','Photo shoot'].map((x,i)=>`<div class="row" style="margin:11px 0;font-size:18px;font-weight:500"><div style="width:20px;height:20px;border-radius:6px;background:${['#7ac7a0','#f2a65a','#d6204a'][i]}"></div>${x}</div>`).join('')}</div>`);
+const inbox=mk(S.s5,`<div class="card" style="width:320px;height:230px;padding:22px 26px"><div style="font-size:22px;font-weight:600;margin-bottom:10px">Shared inbox</div>${['Quote request','Late delivery','Invoice query'].map(x=>`<div class="row" style="margin:11px 0;font-size:18px;font-weight:500"><div style="width:20px;height:14px;border-radius:3px;border:3px solid #5b4de0"></div>${x}</div>`).join('')}</div>`);
+const toolDefs=[['Calendar','#7a45d6','&#9783;'],['Email','#3563d6','&#9993;'],['Sheets','#1f8f6b','&#9638;'],['Chat','#c2306a','&#9993;']];
+const toolC=toolDefs.map(d=>mk(S.s5,`<div class="pill glass" style="font-size:21px;padding:10px 20px;border-radius:16px"><span style="width:30px;height:30px;border-radius:9px;background:${d[1]}22;color:${d[1]};display:inline-flex;align-items:center;justify-content:center;font-size:17px">${d[2]}</span>${d[0]}</div>`));
+const credC=mk(S.s5,`<div class="card tweet" style="width:800px;height:150px;padding:18px 32px;border-radius:30px">${NAMEH(56,22,16,true)}<div id="mt" style="font-size:34px;font-weight:500;color:#0F1419;margin-top:12px;min-height:42px;font-family:'Liberation Sans',Arial,sans-serif"></div></div>`);
+const link5=mk(S.s5,`<svg width="1280" height="720"><path id="l5" d="" stroke="rgba(255,255,255,.95)" stroke-width="4" fill="none" stroke-dasharray="10 8"/></svg>`);
+/* ---------- S6 (part three): rule pills ---------- */
+const circ6=mk(S.s6,`<div class="av" style="width:84px;height:84px;box-shadow:0 12px 30px rgba(80,50,170,.4),0 0 0 4px #fff">${AGENT(84)}</div>`);
+const dayP=mk(S.s6,`<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#fff0d6;color:#c77a14">Idle</span><span id="dn" style="display:inline-block;min-width:92px">Day 1</span></div>`);
+const rules=[`<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#dbe7ff;color:#3563d6">3 Rules</span>If no progress for 3 days</div>`,
+ `<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#ffe0ea;color:#c2306a">Flag</span>it as<span class="chip" style="background:#d6204a;color:#fff;font-size:18px">Stuck</span></div>`,
+ `<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#dff5e9;color:#1f8f6b">Send</span>the reminder</div>`].map(h=>mk(S.s6,h));
+/* ---------- S7 report ---------- */
+const chatQ=mk(S.s7,`<div class="card row" style="width:560px;padding:14px 22px;gap:16px;border-radius:22px">${avCircle('ava',48)}<div><div style="font-size:14px;font-weight:600">Ava <span class="mut" style="font-weight:400;font-size:12px">9:10 AM</span></div><div style="font-size:22px;font-weight:500">Where are we on the launch checklist?</div></div></div>`);
+const chatA=mk(S.s7,`<div class="card tweet row" style="width:660px;padding:14px 22px;gap:16px;border-radius:22px;align-items:flex-start"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,16,12,false)}<div id="ca" style="font-size:22px;font-weight:500;margin-top:2px;min-height:30px"></div></div></div>`);
+function rc(title,col,big,sub,badge,rows,w,h){return `<div class="card" style="width:${w}px;height:${h}px;padding:12px;border-radius:22px"><div style="border-radius:16px;height:${h*.4}px;background:linear-gradient(145deg,${col}22,${col}55);display:flex;align-items:center;justify-content:center;font-size:84px;font-weight:600;color:${col}">${big}</div>${badge?`<div style="position:absolute;left:22px;top:22px;background:#12c46f;color:#fff;font-size:15px;font-weight:600;padding:6px 14px;border-radius:10px">${badge}</div>`:''}<div class="row" style="margin:16px 8px 6px;font-size:22px;font-weight:600"><span style="width:12px;height:12px;border-radius:50%;background:${col}"></span>${title}</div><div class="mut" style="margin:0 8px 8px;font-size:15px;font-weight:500">${sub}</div>${rows.map(r=>`<div class="row" style="margin:7px 8px;font-size:17px;font-weight:500;justify-content:space-between"><span class="mut">${r[0]}</span><span style="font-weight:600">${r[1]}</span></div>`).join('')}<div class="mut" style="position:absolute;left:22px;bottom:12px;font-size:12px;font-weight:500">Example data</div></div>`}
+const cardA=mk(S.s7,rc('Moved','#2db37a','5','Website quote, supplier order, client invoice',null,[['Status','On track'],['Owner','Team']],300,400));
+const cardB=mk(S.s7,rc('Not moved','#d6204a','2','Launch checklist, venue booking','Needs you',[['Idle for','3 days'],['Action','Reminder sent']],300,400));
+const cardC=mk(S.s7,rc('Reminders sent','#5b4de0','2','Sent to the task owners',null,[['Sent','Today'],['Reply','Waiting']],300,400));
+/* ---------- S8 tweet ---------- */
+const BADGE=document.createElementNS('http://www.w3.org/2000/svg','svg');
+const logoLI='<svg width="30" height="30" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#0A66C2"/><circle cx="7" cy="7.6" r="2.1" fill="#fff"/><rect x="5.2" y="11.4" width="3.6" height="10.4" fill="#fff"/><rect x="11.2" y="11.4" width="3.4" height="10.4" fill="#fff"/><path d="M13 15.4C14.6 11 21.5 11 21.5 16V21.8" stroke="#fff" stroke-width="3.4" fill="none"/></svg>';
+const logoX='<svg width="30" height="30" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#000"/><path d="M6.7 6.2L21.3 21.8" stroke="#fff" stroke-width="3.6"/><path d="M6.7 21.8L21.3 6.2" stroke="#fff" stroke-width="2"/></svg>';
+const logoTH='<svg width="30" height="30" viewBox="0 0 1 1" style="flex:none"><rect width="1" height="1" rx=".22" fill="#000"/><g fill="none" stroke="#fff" stroke-width=".092" stroke-linecap="round" stroke-linejoin="round"><path d="M.745 .455C.74 .20 .60 .16 .50 .16C.32 .16 .21 .31 .21 .50C.21 .70 .31 .84 .50 .84C.66 .84 .77 .75 .795 .645"/><path d="M.745 .455C.70 .38 .43 .38 .40 .58C.38 .72 .56 .74 .64 .67C.71 .61 .745 .54 .745 .455Z"/></g></svg>';
+const bpts=[...Array(16).keys()].map(k=>{const r=k%2==0?1:.8;return (r*Math.cos(Math.PI*k/8)).toFixed(3)+','+(r*Math.sin(Math.PI*k/8)).toFixed(3)}).join(' ');
+const vbadge=`<svg width="40" height="40" viewBox="-1 -1 2 2" style="flex:none"><polygon fill="#1D9BF0" points="${bpts}"/><path d="M-.45 0L-.12 .33L.5 -.4" stroke="#fff" stroke-width=".22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ic=(d)=>`<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#536471" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const tw=mk(S.s8,`<div id="twc" class="card" style="width:860px;height:520px;border-radius:40px;overflow:hidden;font-family:'Liberation Sans',Arial,sans-serif;box-shadow:0 34px 80px rgba(60,40,140,.32),inset 0 0 0 2px #E1E8ED,inset 3px 3px 10px rgba(255,255,255,.95),inset -4px -7px 18px rgba(140,120,255,.14)">
+ <div style="position:absolute;left:56px;top:40px"><div class="row" style="gap:14px;font-size:44px;font-weight:700;color:#0F1419">Abyan Hammad ${vbadge}</div>
+ <div class="row" style="gap:14px;font-size:32px;color:#536471;margin-top:14px">${logoLI}abyanhammad</div>
+ <div class="row" style="gap:10px;font-size:32px;color:#536471;margin-top:12px">${logoX}${logoTH}<span style="margin-left:4px">abyanhammad_</span></div>
+ <div id="twm" class="row" style="gap:12px;font-size:32px;color:#6D28D9;margin-top:12px;opacity:0"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 7l9 6 9-6"/></svg>connect@abyanhammad.com</div></div>
+ <div style="position:absolute;right:56px;top:56px;display:flex;gap:9px"><i style="width:9px;height:9px;border-radius:50%;background:#536471"></i><i style="width:9px;height:9px;border-radius:50%;background:#536471"></i><i style="width:9px;height:9px;border-radius:50%;background:#536471"></i></div>
+ <div id="twb" style="position:absolute;left:56px;right:56px;top:232px"><div id="tl1" style="font-size:46px;font-weight:700;color:#6D28D9;min-height:56px;line-height:1.2"></div><div id="tl2" style="font-size:40px;color:#0F1419;margin-top:14px;min-height:50px;line-height:1.2"></div><div id="tl3" style="font-size:40px;color:#0F1419;margin-top:10px;min-height:50px;line-height:1.2"></div></div>
+ <div id="twf" style="position:absolute;left:56px;right:56px;bottom:0;height:96px;border-top:2px solid #EFF3F4;display:flex;align-items:center;justify-content:space-between;padding:0 30px">${ic('<path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.4A8 8 0 1 1 21 12z"/>')}${ic('<path d="M17 3l4 4-4 4M3 11V9a2 2 0 0 1 2-2h16M7 21l-4-4 4-4M21 13v2a2 2 0 0 1-2 2H3"/>')}${ic('<path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>')}${ic('<path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')}</div></div>`);
+tw.style.transformOrigin='50% 50%';
+/* ---------- status meeting ---------- */
+const sync=mk(S.s8,`<div id="syncp" class="glass row" style="padding:12px 22px 12px 12px;border-radius:50px;gap:16px;font-size:36px;font-weight:500;white-space:nowrap"><span id="vid" style="width:62px;height:62px;border-radius:50%;background:#12c46f;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:28px">&#9654;</span>Status meeting<span class="row" style="gap:0"><span class="av" style="width:36px;height:36px;border:2px solid #fff">${PEOPLE.ava(36)}</span><span class="av" style="width:36px;height:36px;border:2px solid #fff;margin-left:-10px">${PEOPLE.zoe(36)}</span><span class="av" style="width:36px;height:36px;border:2px solid #fff;margin-left:-10px">${PEOPLE.ben(36)}</span></span></div>`);
+const cancel=mk(S.s8,`<div id="cp" style="width:300px;height:78px;border-radius:40px;background:linear-gradient(90deg,#2a1a63,#d6204a);position:relative;box-shadow:0 14px 34px rgba(60,20,120,.4);overflow:hidden"><div id="ck" style="position:absolute;right:6px;top:6px;width:66px;height:66px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:#d6204a;font-size:30px;font-weight:700">&#9742;</div><div id="ct" style="position:absolute;left:30px;top:0;bottom:0;display:flex;align-items:center;color:#fff;font-size:26px;font-weight:500">Cancelled</div></div>`);
+
+$('cur')._w=38;$('cur')._h=38;
+document.fonts.ready.then(()=>{window.READY=true});
+$('cur')._w=38;$('cur')._h=38;
+const CK=[[0.2,1000,650],[1.5,520,400],[2.3,560,420],[2.9,560,420],
+ [4.6,900,560],[5.8,640,520],[6.4,610,350],[7.1,690,430],[7.7,640,470],
+ [9.2,640,560],[10.2,640,420],[10.8,330,350],
+ [14.3,600,520],[18.2,640,360],
+ [22.3,640,520],[24.5,820,440],
+ [30.8,820,520],[31.9,640,520],[32.4,640,540],
+ [38.7,880,330],[39.0,640,360],[39.4,640,360]];
+const CLICKS=[1.9,10.7,39.0];
+function curPos(t){
+  if(t<CK[0][0])return[CK[0][1],CK[0][2]];
+  for(let i=0;i<CK.length-1;i++){const a=CK[i],b=CK[i+1];if(t>=a[0]&&t<b[0]){const p=eio(prog(t,a[0],b[0]));return[lerp(a[1],b[1],p),lerp(a[2],b[2],p)]}}
+  const l=CK[CK.length-1];return[l[1],l[2]];
+}
+function topo(el,t,ph,sp,op){const dx=70*Math.sin(t*.33*sp+ph),dy=46*Math.cos(t*.27*sp+ph);const r=2.4*Math.sin(t*.19*sp+ph),sc=1.08+.05*Math.sin(t*.23*sp+ph);
+  el.style.transform=`translate(${-210+dx}px,${-140+dy}px) rotate(${r}deg) scale(${sc})`;el.style.opacity=op}
+function render(t){
+ TT=t;
+ const k=t*1.0;
+ $('bg').style.background=`radial-gradient(560px 460px at ${300+320*Math.sin(k)}px ${220+160*Math.cos(k*1.3)}px,rgba(88,98,238,.97),transparent 70%),radial-gradient(600px 480px at ${1000+280*Math.cos(k*.8)}px ${520+170*Math.sin(k)}px,rgba(248,150,210,1),transparent 70%),radial-gradient(520px 420px at ${660+380*Math.sin(k*.6)}px ${600+90*Math.cos(k)}px,rgba(165,145,248,.9),transparent 70%),radial-gradient(420px 360px at ${200+120*Math.cos(k*.9)}px ${600+80*Math.sin(k*.7)}px,rgba(130,190,255,.55),transparent 70%),linear-gradient(120deg,#8392ec,#9f8ce2 50%,#df96cc)`;
+ const wPale=1-eo(prog(t,2.55,3.1));
+ $('pale').style.opacity=wPale;$('pale').style.background=`radial-gradient(600px 400px at ${1100+160*Math.sin(t*1.6)}px ${650+60*Math.cos(t*1.3)}px,rgba(206,196,255,.6),transparent 70%),radial-gradient(500px 360px at ${120+160*Math.cos(t*1.3)}px ${80+60*Math.sin(t*1.1)}px,rgba(255,226,236,.6),transparent 70%),#efedfa`;
+ const wPur=eo(prog(t,2.6,3.1))*(1-eo(prog(t,5.1,5.8)));
+ $('purple').style.opacity=wPur;$('purple').style.background=`radial-gradient(520px 380px at ${240+90*Math.sin(t*1.2)}px 650px,rgba(210,205,255,.8),transparent 70%),radial-gradient(560px 420px at ${1150-80*Math.sin(t)}px 80px,rgba(225,222,255,.85),transparent 70%),linear-gradient(140deg,#6254e0,#6c5ce6 55%,#7d70ea)`;
+ const wEnd=eo(prog(t,40.2,41.2));
+ $('endbg').style.opacity=wEnd;
+ topo($('tw1'),t,0,1,.3*(.5+.5*Math.sin(t*.55))*(1-wEnd));
+ topo($('tw2'),t,2.1,1.3,.3*(.5+.5*Math.cos(t*.55))*(1-wEnd));
+ topo($('tv'),t,4.0,.8,(.12+.3*wPale+.4*wEnd));
+
+ $('dim').style.opacity=.45*eo(prog(t,3.5,3.95))*(1-eo(prog(t,5.4,5.8)));
+ /* ---- S1 ---- */
+ const g1=1-eo(prog(t,2.55,3.05));
+ setScene(S.s1,{o:g1,b:(1-g1)*16});
+ let q=pop(t,.1,.6);P(openT,640,185,{s:q.s,o:q.o});typed($('ot'),'Most status meetings exist for one reason.',prog(t,.3,2.2),true);
+ q=pop(t,.35,.6);P(calC,640,492,{s:q.s*.66,o:q.o});
+ let shown=0;BL.forEach((bb,k)=>{const st=.55+k*.09,p=prog(t,st,st+.3);const e=$('bk'+k);if(p>0)shown++;e.style.opacity=eo(prog(t,st,st+.18));e.style.transform=`scale(${.8+.2*back(p)})`});
+ $('cnt').textContent=shown;
+
+ /* ---- S2 chat ---- */
+ const v2=sceneAB(t,2.6,6.0,.35);setScene(S.s2,{o:v2.o,b:0});
+ const pl=eo(prog(t,2.6,2.9))*(1-eo(prog(t,2.9,3.15)));
+ P(bigPill,640,360,{s:.9+.1*eo(prog(t,2.6,3.1)),o:pl});
+ const blurOut=eo(prog(t,3.6,3.95));
+ bubs.forEach((b,i)=>{const st=2.85+i*.12;const pp=pop(t,st,.4);const x=i==0?740:540;
+   P(b,x+(1-eo(pp.p))*(i==0?60:-60),150+i*98+(i>0?14:0),{s:pp.s,o:pp.o*(1-blurOut*.88),b:pp.b+blurOut*9})});
+ const nbo=eo(prog(t,3.7,4.05))*(1-eo(prog(t,5.4,5.8)));
+ P(nobody,640,360,{o:nbo,b:(1-nbo)*8});
+
+ /* ---- S3 ---- */
+ const v3=sceneAB(t,5.5,8.8,.4);setScene(S.s3,{o:v3.o,b:v3.b});
+ q=pop(t,5.6,.5);P(tbox,640,330,{s:q.s,o:q.o,b:q.b});
+ typed($('tb'),'An AI agent fixes that in 3 parts',prog(t,5.75,7.7),true);
+ [7.1,7.4,7.7].forEach((a,i)=>{chip3[i].style.opacity=eo(prog(t,a,a+.3))});
+ q=pop(t,7.8,.5);P(assign,640,500,{s:q.s,o:q.o,b:q.b});
+ $('spin').style.transform=`rotate(${t*360}deg)`;
+
+ /* ---- S4 part one ---- */
+ const v4=sceneAB(t,8.5,14.2,.4);setScene(S.s4,{o:v4.o,b:v4.b});
+ q=pop(t,8.6,.5);const listOut=1-eo(prog(t,10.3,10.8));
+ P(listC,640,190,{s:q.s,o:q.o*listOut,b:q.b+(1-listOut)*8});
+ listC.querySelectorAll('.lc')[0].style.cssText=`width:20px;height:20px;border-radius:50%;display:inline-block;border:2.5px solid ${t>9.3?'#2db37a':'#cfcaf0'};background:${t>9.3?'#2db37a':'transparent'}`;
+ const ap=[[250,485],[1030,485],[640,485]];
+ const zoom=eio(prog(t,10.4,11.2));
+ agCards.forEach((c,i)=>{const pp=pop(t,8.8+i*.25,.6);
+   let x=ap[i][0]+(1-eo(pp.p))*(i==1?100:-100),y=ap[i][1];let o=pp.o,s=pp.s,b=pp.b;
+   if(i==0){x=lerp(x,640,zoom);y=lerp(y,390,zoom);s=lerp(s,.55,zoom);o=pp.o*(1-eo(prog(t,11.0,11.3)))}
+   else{o=pp.o*(1-eo(prog(t,10.2,10.7)));b=pp.b+(1-o)*8}
+   P(c,x,y,{s:s*.92,o,b})});
+ const cc=eo(prog(t,10.9,11.5));const mv=eio(prog(t,11.4,12.1));
+ P(circ,lerp(640,200,mv),lerp(390,420,mv),{s:cc,o:cc});
+ q=pop(t,11.5,.5);P(jobChip,640,195,{s:q.s,o:q.o,b:q.b});
+ q=pop(t,11.2,.5);P(msgA,690,335,{s:q.s,o:q.o,b:q.b});
+ typed($('ma'),'Every morning, check all open projects and tell me what is stuck.',prog(t,11.4,12.6),true);
+ q=pop(t,12.8,.4);P(msgR,560,490,{s:q.s,o:q.o,b:q.b});
+
+ /* ---- S5 part two ---- */
+ const v5=sceneAB(t,13.5,20.9,.4);setScene(S.s5,{o:v5.o,b:v5.b});
+ q=pop(t,13.6,.5);P(circ5,230,400,{s:q.s,o:q.o,b:q.b});
+ q=pop(t,14.0,.5);P(credC,640,172,{s:q.s,o:q.o});typed($('mt'),'It reads the tools your team uses.',prog(t,15.7,18.0),true);
+ P(readPill,640,-300,{s:1,o:0});
+ [15.9,16.3,16.7,17.1].forEach((a,i)=>{const pp=pop(t,a,.45);P(toolC[i],[430,610,790,960][i],285+(1-eo(pp.p))*-30,{s:pp.s,o:pp.o,b:pp.b})});
+ const bd=pop(t,18.3,.55),ib=pop(t,19.1,.55);
+ P(board,560,455,{s:bd.s,o:bd.o,b:bd.b});P(inbox,930,455,{s:ib.s,o:ib.o,b:ib.b});
+ $('l5').setAttribute('d','M290 400 L 400 420');$('l5').style.opacity=bd.o;$('l5').setAttribute('stroke-dashoffset',-(t*40));
+
+ /* ---- S6 part three ---- */
+ const v6=sceneAB(t,20.5,27.2,.4);setScene(S.s6,{o:v6.o,b:v6.b});
+ q=pop(t,20.7,.5);P(circ6,430,400,{s:q.s,o:q.o,b:q.b});
+ [20.95,22.85,25.1].forEach((a,i)=>{const pp=pop(t,a,.5);const y=[300,400,500][i];
+   P(rules[i],760+(1-eo(pp.p))*40,y,{s:pp.s,o:pp.o,b:pp.b})});
+ const dd2=pop(t,22.6,.45);const dayN=Math.min(3,1+Math.floor(prog(t,22.85,24.6)*3));$('dn').textContent='Day '+dayN;$('dn').style.color=dayN==3?'#d6204a':'#1c1a3a';
+ P(dayP,760,205,{s:dd2.s,o:dd2.o,b:dd2.b});
+
+ /* ---- S7 chat then cards ---- */
+ const v7=sceneAB(t,26.9,33.0,.45);setScene(S.s7,{o:v7.o,b:0});
+ const cOut=1-eo(prog(t,29.6,30.0));
+ q=pop(t,27.3,.45);P(chatQ,520,270,{s:q.s,o:q.o*cOut,b:q.b+(1-cOut)*9});
+ q=pop(t,27.6,.45);P(chatA,640,400,{s:q.s,o:q.o*cOut,b:q.b+(1-cOut)*9});
+ typed($('ca'),'The agent flagged it and sent the reminder.',prog(t,27.7,28.7),true);
+ const c1=pop(t,29.8,.6),c2=pop(t,30.0,.6),c3=pop(t,30.2,.6);
+ const f=eio(prog(t,31.2,31.9));
+ P(cardA,lerp(330,245,f)+(1-eo(c1.p))*90,380,{s:lerp(c1.s,.78,f),o:c1.o*lerp(1,.5,f),b:c1.b+f*4});
+ P(cardB,lerp(660,640,f)+(1-eo(c2.p))*90,lerp(380,370,f),{s:lerp(c2.s,1.14,f),o:c2.o,b:c2.b});
+ P(cardC,lerp(990,1035,f)+(1-eo(c3.p))*90,380,{s:lerp(c3.s,.78,f),o:c3.o*lerp(1,.5,f),b:c3.b+f*4});
+
+ /* ---- S8 tweet, meeting cancel, morph to name card ---- */
+ const inT=eo(prog(t,32.9,33.5));
+ setScene(S.s8,{o:inT,b:(1-inT)*10});
+ const tp=pop(t,33.0,.6);
+ const dim=eo(prog(t,38.4,38.8))*(1-eo(prog(t,40.0,40.3)));
+ const mph=eio(prog(t,40.3,41.2));
+ const bodyO=1-eo(prog(t,40.1,40.6));
+ const th=lerp(520,372,mph);
+ const cy=lerp(380,360,mph);
+ const twc=$('twc');
+ twc.style.height=th+'px';
+ tw.style.transform=`translate(${640-430}px,${cy-th/2}px) scale(${(tp.s)*(1+.1*mph)*(1-.04*dim)})`;
+ tw.style.opacity=tp.o*(1-.55*dim);tw.style.filter=(tp.b+dim*7)>.1?`blur(${tp.b+dim*7}px)`:'none';tw.style.visibility='visible';
+ $('twm').style.opacity=eo(prog(t,40.5,41.0));
+ $('twb').style.opacity=bodyO;$('twf').style.opacity=bodyO;
+ typed($('tl1'),'Start with one task.',prog(t,33.6,34.6),prog(t,33.6,34.6)<1);
+ typed($('tl2'),'Check its work for a week.',prog(t,35.3,36.3),prog(t,35.3,36.3)<1&&t>35.3);
+ typed($('tl3'),'Then give it more.',prog(t,37.0,37.8),prog(t,37.0,37.8)<1&&t>37.0);
+ // status meeting pill over dimmed tweet
+ const sp=pop(t,38.5,.5);const toCancel=eio(prog(t,39.3,39.7));
+ P(sync,640,360,{s:sp.s,o:sp.o*(1-toCancel)*(1-eo(prog(t,40.0,40.2))),b:sp.b+toCancel*10});
+ const cp=eo(prog(t,39.4,39.8));const shrink=eio(prog(t,40.0,40.3));
+ P(cancel,640,360,{s:cp*(1-.8*shrink),o:cp*(1-eo(prog(t,40.0,40.25))),b:(1-cp)*10});
+ $('ct').style.opacity=1-eo(prog(t,39.9,40.1));
+
+ [[S.s1,0,3],[S.s2,2.6,5.8],[S.s3,5.5,8.8],[S.s4,8.5,13.9],[S.s5,13.5,20.9],[S.s6,20.5,27.2],[S.s7,26.9,33]].forEach(z=>{z[0].style.transform=`scale(${1+.05*prog(t,z[1],z[2])})`});
+ const [cx,cy2]=curPos(t);
+ const cO=(t>.3&&t<2.95)||(t>5.9&&t<8)||(t>9&&t<11.2)||(t>14&&t<19)||(t>22.2&&t<25)||(t>30.4&&t<33)||(t>38.7&&t<40.0)?1:0;
+ P($('cur'),cx+14,cy2+14,{o:cO});
+ let ro=0,rs=1;CLICKS.forEach(c=>{const p=prog(t,c,c+.5);if(p>0&&p<1){ro=1-p;rs=.4+p*1.3;}});
+ P($('rip'),cx,cy2,{o:ro,s:rs});
+}
+</script>
