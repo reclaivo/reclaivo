@@ -121,7 +121,7 @@ Name every PDF and PNG descriptively and appropriately, for example Post07_<Shor
 
 ## Research rules for NEW posts
 Search the web for a real current statistic from a named reputable source (government, regulator, big survey, peer reviewed study). Verify the exact number and wording through WebSearch results (see ACCURACY and NEVER WAIT FOR APPROVAL). The topic must be AI automation or AI agents for small business operations (rules 000, 00 and TOPIC MIX). Do not repeat a topic listed as used in rule 0000. Texts of earlier posts are in brand-posts/_texts for tone reference.
-Next new post: 21 (lime), then continue the colour rotation. Schedule built posts 19 and 20 first.
+Next new post: 22 (violet), then continue the colour rotation. Schedule built posts 19 and 20 first.
 
 ## Report to Abyan
 Start with "Abyan!", short, mobile friendly, no em dashes, end with a separate "Your next task" section. List each draft: post number, topic, time proposed, whether it is saved in Buffer. Never ask him to check things repeatedly.
@@ -197,3 +197,10 @@ J. EVERY FIX KEEPS THE AI DOING THE JOB (standing, 10 Dec 2026, Abyan: "my chann
 K. UPLOAD RULE (10 Dec 2026): raw.githubusercontent.com caches files for several minutes, so after any rebuild upload to Buffer from a commit pinned URL (https://raw.githubusercontent.com/reclaivo/reclaivo/<commit sha>/brand-posts/...), then confirm the Buffer asset size equals the local file size before editing or creating a post.
 
 L. NO CODING OR DEVELOPER JARGON ANYWHERE (standing, 10 Dec 2026, Abyan: "the stuff about coding is not relevant to me, make sure this mistake does not happen again, save this rule"). The audience is small business owners, not developers. Posts, slides, X text, captions and SOURCES notes must never say or imply: code, in code, coding, script, API, prompt, prompt injection, database, backend, JSON, endpoint, token, hard coded, deploy, model weights, or similar. Write fixes in plain business words: settings, fixed rules, limits, your price list, minimum price, approval rules, testing, checks, alerts. Check by script before scheduling and by reading every slide: search all slide text, caption, X text and SOURCES.md for these words and fix any hit. Only the final reply to Abyan may say "coding" when describing this rule.
+
+NEWEST RULES ADDENDUM (Abyan, 12 Dec 2026, APPROVED, standing):
+- CONTENT MIX: about 1 in 6 posts is an AI market or trend post (stock concentration, market cap of the AI industry, AI search interest worldwide, AI spending). Occasionally (not every batch) a post on AGI and ASI, hooked on Elon Musk's recent tweet. For AGI and ASI check the latest news first so nothing is outdated; Abyan approved all angles: what AGI and ASI mean in plain English, what Musk said versus what is proven, and what it means for a small business today. Every figure needs 2 confirmations as usual.
+- Every market or trend post links back to the small business point: the tools reach you next, test one repeat task this week with an AI agent, with the usual caveat. Always write numbers as digits on the slides, for example 10 not ten.
+- Charts, when used, stay in the tweet card look (rule U, inside the same white card).
+- VIDEOS are NEVER automated. Abyan tells me when to post one. Then I schedule it in that slot and move any carousel already scheduled there one day forward. Template is in brand-posts/video-template, not in use until he says.
+- Post 21 (lime, market concentration, approved example) is built and waits in the repo for the normal top-up run to schedule.
