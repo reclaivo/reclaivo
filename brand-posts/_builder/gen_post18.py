@@ -31,7 +31,7 @@ I would give it my price list and returns rules, because shoppers need correct f
 What do your customers ask before buying?"""
 os.makedirs('post18',exist_ok=True)
 pdf=f"post18/{NAME}_Carousel.pdf"
-build(pdf,TITLE,S,'lime')
+build(pdf,TITLE,S,'violet')
 subprocess.run(['pdftoppm','-png','-r','72',pdf,f"post18/{NAME}_Slide"],check=True)
 open('_texts/Post_18_LinkedIn_Caption.txt','w').write(LI)
 open('_texts/Post_18_X_Single_Post.txt','w').write(X)
