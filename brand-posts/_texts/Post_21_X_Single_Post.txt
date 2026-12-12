@@ -4,4 +4,4 @@ Money is clearly going into AI.
 
 I would test one repeat task with an AI agent this week, because a small test costs little.
 
-Which task would you hand over first?
+Comment the task you would hand over first.

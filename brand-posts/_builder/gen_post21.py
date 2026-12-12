@@ -13,7 +13,7 @@ S=[[h("10 companies now hold 41% of the S&P 500."),p("Most are big tech names ti
  [h("This week, pick one repeat task."),p("Choose a job you do every week, such as chasing late invoices. Test an AI agent on it for 7 days."),p("Market size does not prove a tool will suit your business."),p("Comment the task you would hand over."),(EM,32,True)]]
 li=f"""Where the stock market puts its money tells you where business tools are heading.
 
-The 10 largest US stocks now make up a record 41% of the S&P 500, according to The Kobeissi Letter in May 2026. Nvidia alone is about 8% of the index.
+The 10 largest US stocks now make up a record 41% of the S&P 500. Nvidia alone is about 8% of the index.
 
 For a small business that does not mean you should buy shares. It means AI tools are getting a lot of investment, and the ones for booking, invoicing and follow ups will keep improving.
 
@@ -30,7 +30,7 @@ Money is clearly going into AI.
 
 I would test one repeat task with an AI agent this week, because a small test costs little.
 
-Which task would you hand over first?"""
+Comment the task you would hand over first."""
 os.makedirs(f'post{n}',exist_ok=True)
 pdf=f"post{n}/{name}_Carousel.pdf"
 build(pdf,"Top 10 companies hold 41% of the S&P 500",S,"violet")
