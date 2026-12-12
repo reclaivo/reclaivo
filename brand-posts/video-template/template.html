@@ -14,11 +14,6 @@ body{width:1280px;height:720px;overflow:hidden;background:#000;font-family:Poppi
 .tweet::before,.tweet::after{display:none!important}
 .tweet [style*="5d5a80"]{color:#536471!important}
 .tweet .row[style*="font-weight:600"]{font-weight:700!important;color:#0F1419}
-.card,.glass,.pill{font-family:'Liberation Sans',Arial,sans-serif!important;background:#fff!important;box-shadow:0 22px 52px rgba(60,40,140,.28),inset 0 0 0 2px #E1E8ED!important;border-radius:26px}
-.card::before,.card::after,.glass::before,.glass::after{display:none!important}
-.card .mut,.glass .mut,.pill .mut{color:#536471!important}
-.card b,.card [style*="font-weight:600"],.pill [style*="font-weight:600"]{font-weight:700}
-.pill{border-radius:30px}
 .row{display:flex;align-items:center;gap:12px}
 .av{border-radius:50%;flex:none;overflow:hidden;position:relative}
 .photo{background:url(me.png) center/cover no-repeat #111}
@@ -97,7 +92,10 @@ const openT=mk(S.s1,`<div class="card tweet" style="width:860px;height:215px;pad
 /* ---------- S2 chat ---------- */
 const chatData=[['abyan','Abyan Hammad','9:00 AM','Where is this up to?'],['maya','Maya','9:02 AM','Almost there.'],['zoe','Zoe','9:00 AM','No blockers. Still in progress.'],['ava','Ava','9:00 AM','Same as last week.'],['ben','Ben','9:04 AM','Waiting on review.']];
 const avA=(k,s)=>k=='abyan'?`<div class="av photo" style="width:${s}px;height:${s}px"></div>`:avCircle(k,s);
-const bubs=chatData.map((d,i)=>mk(S.s2,i==0?`<div class="card tweet row" style="width:560px;height:104px;padding:10px 18px;gap:14px;border-radius:18px;box-shadow:0 14px 34px rgba(40,30,120,.25),inset 0 0 0 2px #b9a8ff"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,15,12,false)}<div class="bt" style="font-size:21px;font-weight:500;margin-top:4px">${d[3]}</div></div></div>`:`<div class="card row" style="width:520px;height:78px;padding:10px 18px;gap:14px;border-radius:18px;box-shadow:0 14px 34px rgba(40,30,120,.25),inset 0 0 0 2px #e6e1ff">${avA(d[0],46)}<div><div style="font-size:14px;font-weight:600">${d[1]} <span class="mut" style="font-weight:400;font-size:12px">${d[2]}</span></div><div class="bt" style="font-size:20px;font-weight:500">${d[3]}</div></div></div>`));
+const _fi=(d)=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#536471" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const TFOOT=`<div style="display:flex;justify-content:space-between;margin-top:12px;padding:12px 18px 0;border-top:2px solid #EFF3F4">${_fi('<path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.4A8 8 0 1 1 21 12z"/>')}${_fi('<path d="M17 3l4 4-4 4M3 11V9a2 2 0 0 1 2-2h16M7 21l-4-4 4-4M21 13v2a2 2 0 0 1-2 2H3"/>')}${_fi('<path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>')}${_fi('<path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')}</div>`;
+const TW=(w,text,fs,foot)=>`<div class="card tweet" style="width:${w}px;padding:18px 26px 16px;border-radius:28px;font-family:'Liberation Sans',Arial,sans-serif">${NAMEH(48,18,12,true)}<div style="font-size:${fs||28}px;font-weight:500;color:#0F1419;margin-top:12px;line-height:1.25">${text}</div>${foot?TFOOT:''}</div>`;
+const bubs=['Where is this up to?','Almost there.','No blockers. Still in progress.','Same as last week.'].map(x=>mk(S.s2,TW(560,x,26,false)));
 const bigPill=mk(S.s2,`<div style="width:860px;height:170px;border-radius:70px;background:linear-gradient(135deg,rgba(255,255,255,.5),rgba(255,255,255,.22));box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center"><div style="width:700px;height:112px;border-radius:50px;background:#f7f7fb;display:flex;align-items:center;justify-content:center"><div style="width:12px;height:12px;border-radius:50%;background:#5b4de0"></div></div></div>`);
 const nobody=mk(S.s2,`<div id="nb" style="font-size:58px;font-weight:500;color:#fff;white-space:nowrap;text-shadow:0 4px 30px rgba(40,20,120,.5)">Nobody can see what is stuck.</div>`);
 /* ---------- S3 typing box + assigning ---------- */
@@ -109,16 +107,16 @@ const assign=mk(S.s3,`<div class="card row" style="padding:10px 22px;border-radi
 /* ---------- S4 part one ---------- */
 const listC=mk(S.s4,`<div class="card" style="width:330px;height:210px;padding:20px 24px;border-radius:20px"><div class="row" style="font-size:17px;font-weight:600;margin-bottom:14px"><span style="color:#7a45d6">&#10022;</span>Assigning agents</div>${['Job','Access','Rules'].map((x,i)=>`<div class="row" style="margin:12px 0;font-size:17px;font-weight:500;gap:10px"><span class="lc" style="width:20px;height:20px;border-radius:50%;border:2.5px solid #cfcaf0;display:inline-block"></span>${x}</div>`).join('')}</div>`);
 const agDefs=[['Task Checker','Reads every task','ava'],['Blocker Finder','Flags what is stuck','zoe'],['Reminder Sender','Pushes it forward','maya']];
-const agCards=agDefs.map(d=>mk(S.s4,`<div class="card" style="width:250px;height:284px;padding:10px;border-radius:20px"><div style="border-radius:14px;overflow:hidden;height:178px"><div style="margin-top:-26px">${PEOPLE[d[2]](230)}</div></div><div style="font-size:19px;font-weight:600;margin:12px 6px 0">${d[0]}</div><div class="mut" style="font-size:14px;font-weight:500;margin:2px 6px">${d[1]}</div></div>`));
+const agCards=agDefs.map(d=>mk(S.s4,TW(390,`<b>${d[0]}</b><br><span style="font-size:22px;color:#536471">${d[1]}</span>`,28,true)));
 const circ=mk(S.s4,`<div class="av" style="width:150px;height:150px;box-shadow:0 18px 44px rgba(80,50,170,.4),0 0 0 6px #fff">${AGENT(150)}</div>`);
 const jobChip=mk(S.s4,`<div class="pill glass" style="font-size:22px;padding:9px 20px"><span class="chip" style="background:#efe6ff;color:#7a45d6">1 Job</span>One task, plain English</div>`);
 const msgA=mk(S.s4,`<div class="card tweet row" style="width:640px;padding:16px 22px;gap:16px;align-items:flex-start;border-radius:20px"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,16,12,false)}<div id="ma" style="font-size:23px;font-weight:500;margin-top:4px;line-height:1.3;min-height:60px"></div></div></div>`);
-const msgR=mk(S.s4,`<div class="card row" style="width:330px;padding:12px 20px;gap:14px;border-radius:20px">${avCircle('ava',40)}<div><div style="font-size:14px;font-weight:600">Agent</div><div style="font-size:20px;font-weight:500">Got it.</div></div></div>`);
+const msgR=mk(S.s4,TW(390,'Got it.',28,false));
 /* ---------- S5 (part two) ---------- */
 const circ5=mk(S.s5,`<div class="av" style="width:112px;height:112px;box-shadow:0 14px 34px rgba(80,50,170,.4),0 0 0 5px #fff">${AGENT(112)}</div>`);
 const readPill=mk(S.s5,`<div class="pill glass"><span class="chip" style="background:#dbe7ff;color:#3563d6">2 Access</span>Read the tools your team uses</div>`);
-const board=mk(S.s5,`<div class="card" style="width:320px;height:230px;padding:22px 26px"><div style="font-size:22px;font-weight:600;margin-bottom:10px">Task board</div>${['Website quote','Supplier order','Photo shoot'].map((x,i)=>`<div class="row" style="margin:11px 0;font-size:18px;font-weight:500"><div style="width:20px;height:20px;border-radius:6px;background:${['#7ac7a0','#f2a65a','#d6204a'][i]}"></div>${x}</div>`).join('')}</div>`);
-const inbox=mk(S.s5,`<div class="card" style="width:320px;height:230px;padding:22px 26px"><div style="font-size:22px;font-weight:600;margin-bottom:10px">Shared inbox</div>${['Quote request','Late delivery','Invoice query'].map(x=>`<div class="row" style="margin:11px 0;font-size:18px;font-weight:500"><div style="width:20px;height:14px;border-radius:3px;border:3px solid #5b4de0"></div>${x}</div>`).join('')}</div>`);
+const board=mk(S.s5,TW(390,'<b>Task board</b><br><span style="font-size:22px;color:#536471">Website quote<br>Supplier order<br>Photo shoot</span>',28,true));
+const inbox=mk(S.s5,TW(390,'<b>Shared inbox</b><br><span style="font-size:22px;color:#536471">Quote request<br>Late delivery<br>Invoice query</span>',28,true));
 const toolDefs=[['Calendar','#7a45d6','&#9783;'],['Email','#3563d6','&#9993;'],['Sheets','#1f8f6b','&#9638;'],['Chat','#c2306a','&#9993;']];
 const toolC=toolDefs.map(d=>mk(S.s5,`<div class="pill glass" style="font-size:21px;padding:10px 20px;border-radius:16px"><span style="width:30px;height:30px;border-radius:9px;background:${d[1]}22;color:${d[1]};display:inline-flex;align-items:center;justify-content:center;font-size:17px">${d[2]}</span>${d[0]}</div>`));
 const credC=mk(S.s5,`<div class="card tweet" style="width:800px;height:150px;padding:18px 32px;border-radius:30px">${NAMEH(56,22,16,true)}<div id="mt" style="font-size:34px;font-weight:500;color:#0F1419;margin-top:12px;min-height:42px;font-family:'Liberation Sans',Arial,sans-serif"></div></div>`);
@@ -126,16 +124,16 @@ const link5=mk(S.s5,`<svg width="1280" height="720"><path id="l5" d="" stroke="r
 /* ---------- S6 (part three): rule pills ---------- */
 const circ6=mk(S.s6,`<div class="av" style="width:84px;height:84px;box-shadow:0 12px 30px rgba(80,50,170,.4),0 0 0 4px #fff">${AGENT(84)}</div>`);
 const dayP=mk(S.s6,`<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#fff0d6;color:#c77a14">Idle</span><span id="dn" style="display:inline-block;min-width:92px">Day 1</span></div>`);
-const rules=[`<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#dbe7ff;color:#3563d6">3 Rules</span>If no progress for 3 days</div>`,
- `<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#ffe0ea;color:#c2306a">Flag</span>it as<span class="chip" style="background:#d6204a;color:#fff;font-size:18px">Stuck</span></div>`,
- `<div class="pill glass" style="font-size:24px"><span class="chip" style="background:#dff5e9;color:#1f8f6b">Send</span>the reminder</div>`].map(h=>mk(S.s6,h));
+const rules=[TW(560,'If a task has not moved in 3 days,',28,false),
+TW(560,'flag it as <b style="color:#d6204a">stuck</b>.',28,false),
+TW(560,'Send the reminder.',28,false)].map(h=>mk(S.s6,h));
 /* ---------- S7 report ---------- */
-const chatQ=mk(S.s7,`<div class="card row" style="width:560px;padding:14px 22px;gap:16px;border-radius:22px">${avCircle('ava',48)}<div><div style="font-size:14px;font-weight:600">Ava <span class="mut" style="font-weight:400;font-size:12px">9:10 AM</span></div><div style="font-size:22px;font-weight:500">Where are we on the launch checklist?</div></div></div>`);
+const chatQ=mk(S.s7,TW(580,'Where are we on the launch checklist?',26,false));
 const chatA=mk(S.s7,`<div class="card tweet row" style="width:660px;padding:14px 22px;gap:16px;border-radius:22px;align-items:flex-start"><div class="av photo" style="width:54px;height:54px"></div><div>${NAMEH(0,16,12,false)}<div id="ca" style="font-size:22px;font-weight:500;margin-top:2px;min-height:30px"></div></div></div>`);
 function rc(title,col,big,sub,badge,rows,w,h){return `<div class="card" style="width:${w}px;height:${h}px;padding:12px;border-radius:22px"><div style="border-radius:16px;height:${h*.4}px;background:linear-gradient(145deg,${col}22,${col}55);display:flex;align-items:center;justify-content:center;font-size:84px;font-weight:600;color:${col}">${big}</div>${badge?`<div style="position:absolute;left:22px;top:22px;background:#12c46f;color:#fff;font-size:15px;font-weight:600;padding:6px 14px;border-radius:10px">${badge}</div>`:''}<div class="row" style="margin:16px 8px 6px;font-size:22px;font-weight:600"><span style="width:12px;height:12px;border-radius:50%;background:${col}"></span>${title}</div><div class="mut" style="margin:0 8px 8px;font-size:15px;font-weight:500">${sub}</div>${rows.map(r=>`<div class="row" style="margin:7px 8px;font-size:17px;font-weight:500;justify-content:space-between"><span class="mut">${r[0]}</span><span style="font-weight:600">${r[1]}</span></div>`).join('')}<div class="mut" style="position:absolute;left:22px;bottom:12px;font-size:12px;font-weight:500">Example data</div></div>`}
-const cardA=mk(S.s7,rc('Moved','#2db37a','5','Website quote, supplier order, client invoice',null,[['Status','On track'],['Owner','Team']],300,400));
-const cardB=mk(S.s7,rc('Not moved','#d6204a','2','Launch checklist, venue booking','Needs you',[['Idle for','3 days'],['Action','Reminder sent']],300,400));
-const cardC=mk(S.s7,rc('Reminders sent','#5b4de0','2','Sent to the task owners',null,[['Sent','Today'],['Reply','Waiting']],300,400));
+const cardA=mk(S.s7,TW(390,'<b style="color:#2db37a">5 moved</b><br><span style="font-size:22px;color:#536471">Website quote, supplier order, client invoice</span>',30,true));
+const cardB=mk(S.s7,TW(390,'<b style="color:#d6204a">2 not moved</b><br><span style="font-size:22px;color:#536471">Launch checklist, venue booking. Needs you.</span>',30,true));
+const cardC=mk(S.s7,TW(390,'<b style="color:#5b4de0">2 reminders sent</b><br><span style="font-size:22px;color:#536471">Sent to the task owners</span>',30,true));
 /* ---------- S8 tweet ---------- */
 const BADGE=document.createElementNS('http://www.w3.org/2000/svg','svg');
 const logoLI='<svg width="30" height="30" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#0A66C2"/><circle cx="7" cy="7.6" r="2.1" fill="#fff"/><rect x="5.2" y="11.4" width="3.6" height="10.4" fill="#fff"/><rect x="11.2" y="11.4" width="3.4" height="10.4" fill="#fff"/><path d="M13 15.4C14.6 11 21.5 11 21.5 16V21.8" stroke="#fff" stroke-width="3.4" fill="none"/></svg>';
@@ -204,7 +202,7 @@ function render(t){
  P(bigPill,640,360,{s:.9+.1*eo(prog(t,2.6,3.1)),o:pl});
  const blurOut=eo(prog(t,3.6,3.95));
  bubs.forEach((b,i)=>{const st=2.85+i*.12;const pp=pop(t,st,.4);const x=i==0?740:540;
-   P(b,x+(1-eo(pp.p))*(i==0?60:-60),150+i*98+(i>0?14:0),{s:pp.s,o:pp.o*(1-blurOut*.88),b:pp.b+blurOut*9})});
+   P(b,x+(1-eo(pp.p))*(i==0?60:-60),140+i*136+(i>0?6:0),{s:pp.s,o:pp.o*(1-blurOut*.88),b:pp.b+blurOut*9})});
  const nbo=eo(prog(t,3.7,4.05))*(1-eo(prog(t,5.4,5.8)));
  P(nobody,640,360,{o:nbo,b:(1-nbo)*8});
 
@@ -221,10 +219,10 @@ function render(t){
  q=pop(t,8.6,.5);const listOut=1-eo(prog(t,10.3,10.8));
  P(listC,640,190,{s:q.s,o:q.o*listOut,b:q.b+(1-listOut)*8});
  listC.querySelectorAll('.lc')[0].style.cssText=`width:20px;height:20px;border-radius:50%;display:inline-block;border:2.5px solid ${t>9.3?'#2db37a':'#cfcaf0'};background:${t>9.3?'#2db37a':'transparent'}`;
- const ap=[[250,485],[1030,485],[640,485]];
+ const ap=[[262,485],[1018,485],[640,485]];
  const zoom=eio(prog(t,10.4,11.2));
  agCards.forEach((c,i)=>{const pp=pop(t,8.8+i*.25,.6);
-   let x=ap[i][0]+(1-eo(pp.p))*(i==1?100:-100),y=ap[i][1];let o=pp.o,s=pp.s,b=pp.b;
+   let x=ap[i][0]+(1-eo(pp.p))*(i==1?45:-45),y=ap[i][1];let o=pp.o,s=pp.s,b=pp.b;
    if(i==0){x=lerp(x,640,zoom);y=lerp(y,390,zoom);s=lerp(s,.55,zoom);o=pp.o*(1-eo(prog(t,11.0,11.3)))}
    else{o=pp.o*(1-eo(prog(t,10.2,10.7)));b=pp.b+(1-o)*8}
    P(c,x,y,{s:s*.92,o,b})});
@@ -242,16 +240,16 @@ function render(t){
  P(readPill,640,-300,{s:1,o:0});
  [15.9,16.3,16.7,17.1].forEach((a,i)=>{const pp=pop(t,a,.45);P(toolC[i],[430,610,790,960][i],285+(1-eo(pp.p))*-30,{s:pp.s,o:pp.o,b:pp.b})});
  const bd=pop(t,18.3,.55),ib=pop(t,19.1,.55);
- P(board,560,455,{s:bd.s,o:bd.o,b:bd.b});P(inbox,930,455,{s:ib.s,o:ib.o,b:ib.b});
- $('l5').setAttribute('d','M290 400 L 400 420');$('l5').style.opacity=bd.o;$('l5').setAttribute('stroke-dashoffset',-(t*40));
+ P(board,505,455,{s:bd.s,o:bd.o,b:bd.b});P(inbox,905,455,{s:ib.s,o:ib.o,b:ib.b});
+ $('l5').setAttribute('d','M290 400 L 315 420');$('l5').style.opacity=bd.o;$('l5').setAttribute('stroke-dashoffset',-(t*40));
 
  /* ---- S6 part three ---- */
  const v6=sceneAB(t,20.5,27.2,.4);setScene(S.s6,{o:v6.o,b:v6.b});
  q=pop(t,20.7,.5);P(circ6,430,400,{s:q.s,o:q.o,b:q.b});
- [20.95,22.85,25.1].forEach((a,i)=>{const pp=pop(t,a,.5);const y=[300,400,500][i];
+ [20.95,22.85,25.1].forEach((a,i)=>{const pp=pop(t,a,.5);const y=[272,416,560][i];
    P(rules[i],760+(1-eo(pp.p))*40,y,{s:pp.s,o:pp.o,b:pp.b})});
  const dd2=pop(t,22.6,.45);const dayN=Math.min(3,1+Math.floor(prog(t,22.85,24.6)*3));$('dn').textContent='Day '+dayN;$('dn').style.color=dayN==3?'#d6204a':'#1c1a3a';
- P(dayP,760,205,{s:dd2.s,o:dd2.o,b:dd2.b});
+ P(dayP,760,150,{s:dd2.s,o:dd2.o,b:dd2.b});
 
  /* ---- S7 chat then cards ---- */
  const v7=sceneAB(t,26.9,33.0,.45);setScene(S.s7,{o:v7.o,b:0});
@@ -261,9 +259,9 @@ function render(t){
  typed($('ca'),'The agent flagged it and sent the reminder.',prog(t,27.7,28.7),true);
  const c1=pop(t,29.8,.6),c2=pop(t,30.0,.6),c3=pop(t,30.2,.6);
  const f=eio(prog(t,31.2,31.9));
- P(cardA,lerp(330,245,f)+(1-eo(c1.p))*90,380,{s:lerp(c1.s,.78,f),o:c1.o*lerp(1,.5,f),b:c1.b+f*4});
- P(cardB,lerp(660,640,f)+(1-eo(c2.p))*90,lerp(380,370,f),{s:lerp(c2.s,1.14,f),o:c2.o,b:c2.b});
- P(cardC,lerp(990,1035,f)+(1-eo(c3.p))*90,380,{s:lerp(c3.s,.78,f),o:c3.o*lerp(1,.5,f),b:c3.b+f*4});
+ P(cardA,lerp(265,245,f)+(1-eo(c1.p))*45,380,{s:lerp(c1.s*.84,.74,f),o:c1.o*lerp(1,.5,f),b:c1.b+f*4});
+ P(cardB,640+(1-eo(c2.p))*45,lerp(380,370,f),{s:lerp(c2.s*.84,1.0,f),o:c2.o,b:c2.b});
+ P(cardC,lerp(1015,1035,f)+(1-eo(c3.p))*45,380,{s:lerp(c3.s*.84,.74,f),o:c3.o*lerp(1,.5,f),b:c3.b+f*4});
 
  /* ---- S8 tweet, meeting cancel, morph to name card ---- */
  const inT=eo(prog(t,32.9,33.5));
