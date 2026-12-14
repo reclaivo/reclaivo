@@ -18,7 +18,8 @@ PALS={"violet":dict(base=(240,235,250),line=(130,105,205),acc="#6D28D9",pg="#4B3
       "lime":dict(base=(243,249,224),line=(120,165,45),acc="#4D7C0F",pg="#4F6B1C"),
       "rose":dict(base=(253,236,242),line=(215,95,140),acc="#BE185D",pg="#9D2A5C"),
       "teal":dict(base=(225,245,243),line=(50,150,140),acc="#0F766E",pg="#2A6B66"),
-      "amber":dict(base=(254,243,224),line=(225,150,40),acc="#B45309",pg="#8A5A1E")}
+      "amber":dict(base=(254,243,224),line=(225,150,40),acc="#B45309",pg="#8A5A1E"),
+      "mono":dict(base=(238,238,238),line=(150,150,150),acc="#0A0A0A",pg="#555555")}
 INK=HexColor("#0F1419"); SUB=HexColor("#536471"); EDGE=HexColor("#E1E8ED"); DIV=HexColor("#EFF3F4")
 CX,CW,PAD=70,940,52; TW=CW-2*PAD
 MAXCH=1190  # card must stay fully inside the 1080x1350 frame with margin
@@ -198,4 +199,27 @@ def build(out,title,slides,palette):
     while scale>0.84 and max(card_h(sl,scale)[0] for sl in slides)>TARGET_CH: scale=round(scale-0.02,2)
     ch=max(TARGET_CH,max(card_h(sl,scale)[0] for sl in slides))
     for i,paras in enumerate(slides,1): tweet(c,i==1,bgs[i-1],p,i,n,paras,scale,ch)
+    c.showPage(); c.save()
+
+
+def quote_card(out,title,text,size=78,x0=90):
+    """Approved quote card (Abyan, 14 Dec 2026): TEXT ONLY on the mono (black and gray) topo background.
+    No white card, no name, no logos, no icons, no page counter. Use **bold** for the key phrase (black bold);
+    the rest is slate gray regular. Single page, 1080x1350. Start from the next batch only (rule BB)."""
+    p=PALS["mono"]; maxw=W-2*x0; lh=1.28
+    sp=pdfmetrics.stringWidth(" ","R",size); lines=[[]]; cur=0
+    for w,hi,sb in tokenize(text):
+        ww=pdfmetrics.stringWidth(w,"B" if hi else "R",size); add=ww+(sp if (sb and lines[-1]) else 0)
+        if lines[-1] and cur+add>maxw: lines.append([]); cur=0; add=ww; sb=False
+        cur+=add; lines[-1].append((w,hi,sb))
+    c=canvas.Canvas(out,pagesize=(W,H)); c.setTitle(title); c.setAuthor("Abyan Hammad")
+    c.drawImage(ImageReader(topo(p["base"],p["line"],seed=11)),0,0,W,H)
+    y=H/2+len(lines)*size*lh/2
+    for ln in lines:
+        x=x0
+        for k,(w,hi,sb) in enumerate(ln):
+            if k>0 and sb: x+=sp
+            f="B" if hi else "R"; c.setFont(f,size); c.setFillColor(HexColor(p["acc"]) if hi else HexColor("#4A5560"))
+            c.drawString(x,y-size*0.9,w); x+=pdfmetrics.stringWidth(w,f,size)
+        y-=size*lh
     c.showPage(); c.save()
