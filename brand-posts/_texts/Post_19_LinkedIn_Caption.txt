@@ -2,7 +2,7 @@ A customer asks a support bot about their plan and is told about a device limit.
 
 In April 2025 users of the software firm Cursor received that answer from an AI support bot. A company founder said there was no such policy, apologised and said AI email replies are now labelled.
 
-Bots are still worth using, because they answer the same questions all day and save you hours. Give the bot one policy page as its only source and have it quote the line it relies on.
+AI automation is still worth using, because a bot answers the same questions all day and saves a small business hours. Give the bot one policy page as its only source and have it quote the line it relies on.
 
 I would test it with questions my page does not cover, because that is where a made up answer can slip in.
 

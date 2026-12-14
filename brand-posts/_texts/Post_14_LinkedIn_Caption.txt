@@ -1,8 +1,8 @@
 A hiring week can disappear into first interviews that all ask the same questions.
 
-Applicants whose first interview was run by an AI voice agent received 12% more job offers, and job starts were 18% higher. Researchers Brian Jabarian and Luca Henkel randomly gave 70,000 applicants for customer service jobs an AI agent, a recruiter or a choice of the two. Recruiters still made every hiring decision.
+Applicants whose first interview was run by an AI voice agent received 12% more job offers, and job starts were 18% higher. Researchers Brian Jabarian and Luca Henkel randomly gave 70,000 applicants for customer service jobs an AI agent, a recruiter or a choice of the two.
 
-So a voice agent can take that repeat first round while a person keeps the decision.
+So an AI voice agent can take that repeat first round for a small business while a person keeps the decision.
 
 I would give the agent fixed questions and clear marking points, because every applicant then gets the same chance to answer.
 

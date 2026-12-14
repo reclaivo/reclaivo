@@ -1,12 +1,12 @@
 A buyer in Mexico opens your listing, cannot read the title and scrolls on. You never find out.
 
-That is the quiet cost of a poor translation. After eBay brought in better AI translation of product titles, exports from the US to Latin America rose by 10.9% in one large study.
+That is the quiet cost of a poor translation for a small business selling online. After eBay brought in better AI translation of product titles, exports from the US to Latin America rose by 10.9% in one large study.
 
-Translating every title by hand is slow, so a tool that does it as you list saves the same hours again and again.
+Translating every title by hand is slow, so AI automation that does it as you list saves the same hours again and again.
 
 I would start with my best sellers, because a buyer reads the title before anything else, and I would give the tool a fixed word list for brand names and sizes, because those must never change.
 
-The catch is that this was one huge marketplace, so a small shop may see a different result.
+The catch is that this was one huge marketplace, so a small shop may see less.
 
 Which language would you add first?
 
