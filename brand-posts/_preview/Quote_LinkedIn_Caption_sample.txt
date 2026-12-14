@@ -1,0 +1,9 @@
+A job that repeats every week and follows the same steps is usually safe to automate. A job that needs judgement, such as pricing a difficult quote or replying to an upset customer, is better kept with a person.
+
+I would start with the first kind, because it is easy to test and easy to check. Invoice reminders, booking confirmations and follow up messages are common examples. Once one of them runs well, add the next.
+
+This is a rule of thumb, not a guarantee, so check the first few results by hand.
+
+Which repeat job in your business would you hand over first?
+
+#AIAutomation #SmallBusiness #AIAgents
