@@ -1,11 +1,13 @@
-I would give an AI agent the advert wording first, because that is where it helped most in testing.
+People working with an AI agent made 50% more ads each and wrote better text, but their images scored lower.
 
-Researchers Harang Ju and Sinan Aral had 2,234 people make ads with an AI agent or with another person. Those with the agent made 50% more ads each and wrote better text.
+Researchers Harang Ju and Sinan Aral had 2,234 people make ads with an AI agent or with another person. In live tests neither type of team came out ahead overall.
 
-Their images scored lower. In live tests neither type of team came out ahead overall.
+Advert wording is a repeat job that eats hours, so I would hand the agent the first draft, because that is where it helped most.
 
-So let the agent draft from your own offers and price list, then test the picture separately.
+Let it draft from your own offers and price list, then test the picture separately.
 
-Comment the product you would write an advert for first.
+This was one study, so check each ad before it goes out.
+
+What product would you write an advert for first?
 
 #AIAutomation #AIAgents #SmallBusiness

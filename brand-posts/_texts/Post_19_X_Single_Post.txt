@@ -1,7 +1,5 @@
-A support bot told customers about a device limit that did not exist.
+A support bot told customers about a device limit that did not exist, and the firm had to apologise.
 
-The software firm had to apologise.
-
-I would have my bot quote the policy page for every rule, because a guess can sound official.
+Bots still save hours on repeat questions, so I would make mine quote the policy page, because a guess can sound official.
 
 Which rule must your bot get right?

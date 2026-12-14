@@ -1,7 +1,7 @@
-In a test with 70,000 applicants, an AI voice agent ran first job interviews.
+An AI voice agent ran first job interviews for 70,000 applicants.
 
-Offers rose 12% and job starts 18%. Recruiters still made the final call.
+Offers rose 12% and job starts 18%, and recruiters still made the final call.
 
-I would give it fixed questions, because answers are then easy to compare.
+First rounds repeat, so I would give it fixed questions, because answers compare easily.
 
 Would you let an AI run a first interview?

@@ -1,7 +1,5 @@
-Stanford researchers asked 1,500 workers about 844 tasks.
+Stanford researchers asked 1,500 workers about 844 tasks. For 46.1%, workers were positive about an AI agent doing the job.
 
-For 46.1% of them, workers were positive about an AI agent doing the job.
-
-I would ask my team which task to hand over first, because they know which one drags.
+Jobs that drag are worth automating first, because that time comes back, so I would ask my team which to hand over.
 
 Which task would your team pick?

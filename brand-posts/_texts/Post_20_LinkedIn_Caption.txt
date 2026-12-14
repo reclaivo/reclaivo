@@ -1,13 +1,13 @@
-Ask your team before you pick a job for an AI agent.
+Almost half the tasks workers were asked about were ones they wanted an AI agent to take over.
 
-Stanford University researchers asked 1,500 workers about 844 tasks. For 46.1% of them, workers were positive about an AI agent doing the work.
+Stanford University researchers asked 1,500 workers about 844 tasks. For 46.1% of them, workers were positive about an AI agent doing the work. The study also checked what AI can do. Tasks that are both wanted and doable get a green light, and tasks that are doable but not wanted get a red light.
 
-The study also checked what AI can do. Tasks that are both wanted and doable get a green light. Tasks that are doable but not wanted get a red light.
+The jobs that drag are the ones worth automating first, because that time comes straight back to you.
 
 I would start with one green light task, because people are more likely to use a helper they asked for.
 
 These are opinions and expert ratings from 2025, not measured savings.
 
-Comment the task your team would happily hand over.
+Which task would your team happily hand over?
 
 #AIAutomation #AIAgents #SmallBusiness

@@ -1,0 +1,13 @@
+You do not need to phone customers to remind them of a booking, because a plain text works about as well.
+
+A Cochrane review of 8 randomised trials found that text reminders raised attendance compared with no reminder, and had a similar effect to phone call reminders. Two of the studies also found a text cost less per attendance than a call.
+
+That is why I would automate it. A tool sends the reminder on time while you are on a job, and an empty slot is an hour you cannot resell.
+
+I would start with one text the day before, with a way to rearrange, and check the first 10 by hand.
+
+The trials were healthcare appointments, so a salon or trades business may see a different gap.
+
+Which booking would you remind first?
+
+#AIAutomation #SmallBusiness #AIAgents

@@ -1,15 +1,5 @@
-The jobs where an AI assistant saves the most time are the repeated office tasks like drafting, summarising and updating records, so start there. The UK Government Digital Service tested this at scale in a trial that ran from 30 September to 31 December 2024.
+Civil servants reported saving 26 minutes a day with an AI assistant, but a later evaluation put it nearer 19.
 
-The trial involved 20,000 government employees across 12 organisations, using an AI assistant built into everyday office software. They saved an average of 26 minutes a day, which the government described as nearly 2 weeks a year. The tasks included drafting documents, summarising long emails, updating records and preparing reports. Civil servants spend around 30 minutes daily on emails, and the government said AI could cut that effort by over 70%.
+That is still about 95 minutes a week, so I would time four of my own jobs first, because my numbers may differ.
 
-For your own business you can copy the method. For one week write down how long you spend on four jobs: writing emails, finding information, summarising meetings or documents, and updating records. Then trial an AI assistant on the slowest of the four and time it again.
-
-However, the figure is based on what staff reported in surveys and not on a stopwatch, and the people taking part were government office staff. A later evaluation of one department, the Department for Work and Pensions, estimated 19 minutes a day. So expect a figure somewhere in that range and measure your own.
-
-I would time my own four jobs for a week before changing anything, because 26 minutes is an average and my own jobs may save far more or far less, and I would rather know that before paying for a tool.
-
-Comment which of the four jobs eats most of your week.
-
-Sources: UK Government Digital Service, cross government AI assistant experiment findings report (2 June 2025). UK Government press release, Landmark government trial shows AI could save civil servants nearly 2 weeks a year (June 2025). Department for Work and Pensions, evaluation of its AI assistant trial (29 January 2026).
-
-#AIAutomation #AIAgents #SmallBusiness #Productivity #Automation
+Would you trust self reported savings?
