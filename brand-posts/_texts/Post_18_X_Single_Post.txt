@@ -1,5 +1,1 @@
-An AI chatbot that answers shoppers before the sale lifted sales 16.3%, but only against no live help.
-
-Shoppers ask the same questions daily, so I would give it my price list and returns rules, because it needs correct facts.
-
-What do your customers ask before buying?
+A shopper has a question late at night and nobody answers. An AI chatbot answering shoppers before the sale lifted sales 16.3%, but only against no live help. I would give it my price list and returns rules, because it needs correct facts. What do your customers ask first?

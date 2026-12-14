@@ -1,10 +1,10 @@
-People working with an AI agent made 50% more ads each and wrote better text, but their images scored lower.
+People working with an AI agent made 50% more ads each. The writing got better, then the pictures let them down.
 
-Researchers Harang Ju and Sinan Aral had 2,234 people make ads with an AI agent or with another person. In live tests neither type of team came out ahead overall.
+Researchers Harang Ju and Sinan Aral had 2,234 people make ads with an AI agent or with another person. Text scored higher with the agent, images scored lower, and in live tests neither type of team came out ahead overall.
 
 Advert wording is a repeat job that eats hours, so I would hand the agent the first draft, because that is where it helped most.
 
-Let it draft from your own offers and price list, then test the picture separately.
+Let it draft from your own offers and price list, then test the picture separately, because the picture is where it fell short.
 
 This was one study, so check each ad before it goes out.
 

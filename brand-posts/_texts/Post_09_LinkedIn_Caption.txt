@@ -1,10 +1,12 @@
-The 26 minutes a day that UK civil servants reported saving with an AI assistant comes from staff surveys, and a later evaluation put it nearer 19.
+Staff said an AI assistant saved them 26 minutes a day. Then a later evaluation checked, and the figure was nearer 19.
 
-The UK Government Digital Service ran a trial from 30 September to 31 December 2024 with 20,000 employees across 12 organisations. A later Department for Work and Pensions evaluation estimated 19 minutes.
+The UK Government Digital Service ran a trial from 30 September to 31 December 2024 with 20,000 employees across 12 organisations. The 26 minutes came from staff surveys, and a Department for Work and Pensions evaluation estimated 19.
 
 Even 19 minutes is about 95 minutes a week for one person, which is why repeat admin is worth handing to a tool.
 
 I would time four of my own jobs for a week first, because an average may be far off for my work.
+
+The catch is that these were government staff, so a small business may see different savings.
 
 Which job eats most of your week?
 

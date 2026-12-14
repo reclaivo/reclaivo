@@ -1,4 +1,4 @@
-A support bot invented a rule, and customers were told their plan only allowed one device at a time.
+A customer asks a support bot about their plan and is told about a device limit. No such rule exists.
 
 In April 2025 users of the software firm Cursor received that answer from an AI support bot. A company founder said there was no such policy, apologised and said AI email replies are now labelled.
 

@@ -1,6 +1,6 @@
-The AI chatbot lifted sales by 16.3%, but only against shoppers who had no live help at all.
+A shopper has a question late at night and nobody is there to answer. They leave.
 
-Researchers tested it on a large online retail platform. It answered shoppers at any hour, and the share who went on to buy rose 21.7%.
+An AI chatbot that answered shoppers before the sale lifted sales by 16.3%, but only against shoppers who had no live help at all. Researchers tested it on a large online retail platform. It answered at any hour, and the share who went on to buy rose 21.7%.
 
 Shoppers ask the same few questions all day, so a bot saves you answering them again and again. Expect less if you already reply quickly.
 
