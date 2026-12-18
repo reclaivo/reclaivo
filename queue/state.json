@@ -1,5 +1,68 @@
 {
- "done": {},
- "assets": {},
- "log": []
+ "done": {
+  "post21-tue22|threads": "6b25c1d72b6ec5ec4947111a",
+  "quote02-wed23|threads": "6b25c1d96bf2cf66f5de890b"
+ },
+ "assets": {
+  "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
+   "id": "6b25c1d5cf44dece5f73130a",
+   "type": "image"
+  },
+  "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-2.png": {
+   "id": "6b25c1d609752f4b1864e688",
+   "type": "image"
+  },
+  "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-3.png": {
+   "id": "6b25c1d60a3d3e0af4cffe69",
+   "type": "image"
+  },
+  "brand-posts/quotes/Quote_02_Free_Up_Time.png": {
+   "id": "6b25c1d886cf4fd81a337a76",
+   "type": "image"
+  },
+  "brand-posts/videos/video_1.mp4": {
+   "id": "6b25c1d905f8bdce2159b7f1",
+   "type": "video"
+  },
+  "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-1.png": {
+   "id": "6b25c1dacf44dece5f73130f",
+   "type": "image"
+  },
+  "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-2.png": {
+   "id": "6b25c1db364feb373b04dea7",
+   "type": "image"
+  },
+  "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-3.png": {
+   "id": "6b25c1db72b33eb6d6a094f9",
+   "type": "image"
+  },
+  "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-1.png": {
+   "id": "6b25c1dc7ff063488b05e9e0",
+   "type": "image"
+  },
+  "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-2.png": {
+   "id": "6b25c1ddcf44dece5f731312",
+   "type": "image"
+  },
+  "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-3.png": {
+   "id": "6b25c1dd09752f4b1864e692",
+   "type": "image"
+  },
+  "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-1.png": {
+   "id": "6b25c1de0a3d3e0af4cffe72",
+   "type": "image"
+  },
+  "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-2.png": {
+   "id": "6b25c1df0a3d3e0af4cffe73",
+   "type": "image"
+  },
+  "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-3.png": {
+   "id": "6b25c1df86cf4fd81a337a7d",
+   "type": "image"
+  }
+ },
+ "log": [
+  "2026-12-18T23:29:27.909331+00:00 posted post21-tue22 threads",
+  "2026-12-18T23:29:29.187135+00:00 posted quote02-wed23 threads"
+ ]
 }

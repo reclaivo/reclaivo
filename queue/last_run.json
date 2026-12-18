@@ -1,0 +1,29 @@
+{
+ "problems": [],
+ "notes": [
+  "post21-tue22 twitter: Buffer limit reached, will retry next run",
+  "quote02-wed23 twitter: Buffer limit reached, will retry next run",
+  "video1-thu24 twitter: Buffer limit reached, will retry next run",
+  "video1-thu24 threads: Buffer limit reached, will retry next run",
+  "post22-fri25 twitter: Buffer limit reached, will retry next run",
+  "post22-fri25 threads: Buffer limit reached, will retry next run",
+  "post23-sat26 twitter: Buffer limit reached, will retry next run",
+  "post23-sat26 threads: Buffer limit reached, will retry next run",
+  "post18-sun27 twitter: Buffer limit reached, will retry next run",
+  "post18-sun27 threads: Buffer limit reached, will retry next run"
+ ],
+ "still_waiting": [
+  "post21-tue22|twitter",
+  "quote02-wed23|twitter",
+  "video1-thu24|twitter",
+  "video1-thu24|threads",
+  "post22-fri25|twitter",
+  "post22-fri25|threads",
+  "post23-sat26|twitter",
+  "post23-sat26|threads",
+  "post18-sun27|twitter",
+  "post18-sun27|threads",
+  "video3-tue29|twitter",
+  "video3-tue29|threads"
+ ]
+}
