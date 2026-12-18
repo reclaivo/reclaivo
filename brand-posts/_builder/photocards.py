@@ -82,13 +82,10 @@ def build_photo(out,title,slides,pal,photo):
     global PAL; PAL=PALS[pal]
     bg=photo_bg(photo); lines=lines_layer()
     c=canvas.Canvas(out,pagesize=(W,H)); c.setTitle(title); n=len(slides)
-    scale=1.0
-    while scale>0.84 and max(card_h(sl,scale)[0] for sl in slides)>TARGET_CH: scale=round(scale-0.02,2)
+    # one text size for every slide of the post: the largest that lets the tallest slide fill the card
+    scale=1.5
+    while scale>0.7 and max(card_h(sl,scale)[0] for sl in slides)>1130: scale=round(scale-0.01,2)
     ch=max(TARGET_CH,max(card_h(sl,scale)[0] for sl in slides))
     for i,paras in enumerate(slides,1):
-        sc=scale
-        if i==1:  # opening slide: biggest text that still fits the card, so the title never looks small
-            for k in (1.5,1.4,1.3,1.2,1.1):
-                if card_h(paras,scale*k)[0]<=ch-40: sc=scale*k; break
-        tweet_glass(c,i==1,bg,lines,i,n,paras,sc,ch)
+        tweet_glass(c,i==1,bg,lines,i,n,paras,scale,ch)
     c.showPage(); c.save()

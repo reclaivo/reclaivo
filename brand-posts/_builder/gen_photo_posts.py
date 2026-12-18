@@ -5,8 +5,8 @@ import photocards as PC
 EM="For enquiries: connect@abyanhammad.com"
 def h(t): return ("**"+t+"**",50,False)
 def p(t): return (t,44,False)
-def h1(t): return ("**"+t+"**",68,False)
-def p1(t): return (t,48,False)
+def h1(t): return ("**"+t+"**",50,False)
+def p1(t): return (t,44,False)
 def ref(t): return (t,32,"i")
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS={
