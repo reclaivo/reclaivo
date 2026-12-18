@@ -207,8 +207,9 @@ ENGINE = r'''
 const S={s8:$('s8')};
 const PALS=[{m:'#6D28D9',l:'#8b5cf6',a:'#a48af5',t:'#efe9ff',d:'#5a21c4',h:'#8f63ee',b:'#b9a2ff',r:'109,40,217',ln:'#6D28D9'},
 {m:'#5f9c0a',l:'#84cc16',a:'#a3d94a',t:'#eef9d6',d:'#4a7d08',h:'#7ab81a',b:'#bfe27a',r:'95,156,10',ln:'#79b80f'},
-{m:'#2563eb',l:'#3b82f6',a:'#7fa8f6',t:'#e6efff',d:'#1d4fc4',h:'#4f8bf0',b:'#a9c4fa',r:'37,99,235',ln:'#2f6cf0'}];
-const PI=bi=>(bi+(SPEC.vid||1)-1)%3;
+{m:'#2563eb',l:'#3b82f6',a:'#7fa8f6',t:'#e6efff',d:'#1d4fc4',h:'#4f8bf0',b:'#a9c4fa',r:'37,99,235',ln:'#2f6cf0'},
+{m:'#15171f',l:'#3a3f4d',a:'#7b8090',t:'#eceef2',d:'#0b0d14',h:'#2b303c',b:'#a4a8b5',r:'21,23,31',ln:'#1d1f29'}];
+const PI=bi=>(bi+(SPEC.vid||1)-1)%4;
 function recol(h,P){return h.split('#6D28D9').join(P.m).split('#8b5cf6').join(P.l).split('#a48af5').join(P.a).split('#efe9ff').join(P.t).split('#5a21c4').join(P.d).split('#8f63ee').join(P.h).split('#b9a2ff').join(P.b).split('109,40,217').join(P.r)}
 let CP=PALS[0];
 %TWEET%
@@ -332,15 +333,15 @@ function render(t){
  let ci=0;SPEC.beats.forEach((bt,bi)=>{if(t>=bt.a-.05)ci=bi});
  const bA=SPEC.beats[ci],pcol=PALS[PI(ci)],ppr=PALS[PI(Math.max(0,ci-1))],pnx=PALS[PI(ci+1)];
  const mixc=(h1,h2,k)=>{const f=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=f(h1),B=f(h2);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')'};
- const kk=eo(prog(t,bA.a,bA.a+.9));
+ const kk=eo(prog(t,bA.a,bA.a+.4));
  const c1=ci==0?pcol.ln:mixc(ppr.ln,pcol.ln,kk);
  $('tv').style.background=c1;$('tw1').style.display='none';
- $('tw2').style.display='block';$('tw2').style.background=pnx.ln;
+ $('tw2').style.display='none';
  const wEnd=eo(prog(t,END.t0,END.t0+.9));
  $('endbg').style.opacity=wEnd;
  const wEnd2=wEnd;
  topo($('tv'),t,4.0,.8,.8);
- topo($('tw2'),t,2.1,1.3,.45);
+
 
  SPH.forEach((o,i)=>{const dx=40*Math.sin(t*.5+o.ph),dy=34*Math.cos(t*.42+o.ph*1.3),sc=1+.08*Math.sin(t*.7+o.ph);
    o.d.style.transform=`translate(${o.x-o.z/2+dx}px,${o.y-o.z/2+dy}px) scale(${sc})`;o.d.style.opacity=(.85*(1-wEnd)*eo(prog(t,2.7,3.4)))});
