@@ -4,9 +4,9 @@ Approved: every quote card is a niche MINDSET quote (AI automation for small bus
 
 Used:
 - 01 (Thu 17 Dec): You do not need more hours, **you need fewer repeat jobs.**
+- 02 (Wed 23 Dec, built 18 Dec): You will not find more time, **you can only free it up.**
 
 Unused, in order:
-- 02: You will not find more time, **you can only free it up.**
 - 03: **Write the process down first.** You cannot automate what you cannot explain.
 - 04: **Automate the job you dread,** because that is the one you delay.
 - 05: **A tool that never forgets** beats a memory that sometimes does.

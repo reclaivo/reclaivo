@@ -2,3 +2,5 @@
 photo_122.jpg
 photo_146.jpg
 photo_278.jpg
+photo_248.jpg
+photo_026.jpg
