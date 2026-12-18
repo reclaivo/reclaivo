@@ -16,3 +16,8 @@
 - All captions follow his caption rules (human, hook, Lesson learned?, no dashes, no apostrophes, LinkedIn SEO with 5 hashtags).
 - X and Threads posts always include images or the video. Threads topic "AI Threads".
 - Report to him short: what was scheduled, what is stored in GitHub, what needs his approval.
+
+## Buffer room rule (Abyan, 18 Dec 2026)
+- Buffer cap is 10 scheduled posts per channel. Never fill it. Always leave at least 3 free slots per channel so the GitHub queue has room.
+- GitHub (post-queue.yml) tries to post the stored items first. Only if it fails (issue opened or problems in queue/last_run.json) does Abyan come back to Claude. Claude does not fill Buffer to cover for it.
+- Quote 03 for Mon 28 is not made now. The Saturday task decides it as part of the top-up.
