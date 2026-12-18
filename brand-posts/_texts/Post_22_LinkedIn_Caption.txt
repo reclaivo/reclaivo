@@ -2,9 +2,9 @@ A caller rings your business, nobody answers, and most of them do not leave a me
 
 A 2025 US survey by CallRail found 58% of consumers did not leave a voicemail, and a 2026 UK YouGov poll found only 6% would leave one rather than wait. For a small business, AI automation can send an instant text reply to every missed call, so the customer is not left with silence.
 
-That matters because every missed call is a possible job, and you cannot answer the phone while you are on site or with another customer.
+Every missed call is a possible job, and you cannot always answer while you are with another customer.
 
-I would set up an instant text reply to every missed call, because it costs little, and I would read the first replies myself to check the wording.
+I would set up an instant text reply to every missed call, because it costs little, and I would check the first replies myself.
 
 These are surveys of what people say, in two countries, so your own callers may behave differently.
 

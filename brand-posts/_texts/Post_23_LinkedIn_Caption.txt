@@ -1,10 +1,10 @@
 Small business owners say admin takes between 7 and 11 hours of their working week.
 
-American Express and Small Business Saturday UK surveyed 1,000 owners and found an estimate of 11 hours a week on administrative or finance tasks. NerdWallet UK found 7.3 hours on admin and operational tasks. For a small business, AI automation can take over repeat jobs such as invoice reminders and booking confirmations.
+American Express and Small Business Saturday UK surveyed 1,000 owners, who estimated 11 hours a week on admin and finance tasks. NerdWallet UK found 7.3 hours on admin and operational tasks. For a small business, AI automation can take over repeat jobs such as invoice reminders and booking confirmations.
 
-Those hours come back every week, so even one automated job adds up over a year. At 11 hours a week, that is about 572 hours a year.
+Those hours come back every week. At 11 hours a week, that is about 572 hours a year.
 
-I would start with the admin job that has the clearest steps, because it is the easiest to hand to a tool, and I would check its work for the first few weeks.
+I would start with the admin job that has the clearest steps, because it is easiest to hand to a tool, and I would check its work at first.
 
 These are estimates from owners, and the 2 surveys count admin differently.
 
