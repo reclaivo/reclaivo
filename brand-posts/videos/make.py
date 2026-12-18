@@ -73,7 +73,7 @@ BEATS[1] = [
          AG('Listing Agent', '@listingagent', lead('3 new listings translated', '<br><span style="font-size:28px;color:#536471">Title, description, tags</span>'), y=485, s=5, w=620)]),
  (6, 6, [C(lead('1', 'Start with your best sellers'), y=235, s=6, fs=40),
          C(lead('2', 'Fixed word list for brand names and sizes'), y=485, s=6, fs=40, dx=1.6)]),
- (7, 7, [C(lead('The catch:', 'one huge marketplace. A small shop may see less.'), y=360, fs=40)]),
+ (7, 7, [C(lead('The catch:', 'one huge marketplace. A small shop may see less.'), x=408, y=360, w=640, fs=34)]),
 ]
 BEATS[2] = [
  (0, 0, [C('A chatbot lifted online sales by 16.3%. Before the sale, not after.', y=330, w=900, fs=48, k='hook', dx=-1.5)]),
@@ -84,18 +84,18 @@ BEATS[2] = [
          AG('Chatbot Agent', '@chatbotagent', lead('Question answered', '<br><span style="font-size:28px;color:#536471">Any hour, around the clock</span>'), y=485, s=5, w=620)]),
  (6, 6, [C(lead('1', 'Its only source: your product details'), y=235, s=6, fs=38),
          C(lead('2', 'You check its first answers'), y=485, s=6, fs=38, dx=1.7)]),
- (7, 7, [C(lead('The catch:', 'the tests ran on one big platform.'), y=360, fs=42)]),
+ (7, 7, [C(lead('The catch:', 'the tests ran on one big platform.'), x=408, y=360, w=640, fs=38)]),
 ]
 BEATS[3] = [
  (0, 0, [C('AI voice interviews led to 12% more job offers.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
  (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 28), x=408, y=360, w=640)]),
- (2, 2, [C('Randomly given one of three:<br>' + lead('1', 'An AI voice agent', 36) + '<br>' + lead('2', 'A human recruiter', 36) + '<br>' + lead('3', 'A choice', 36), y=360, fs=34, w=760)]),
+ (2, 2, [C('Randomly given one of three:<br>' + lead('1', 'An AI voice agent', 36) + '<br>' + lead('2', 'A human recruiter', 36) + '<br>' + lead('3', 'A choice', 36), x=408, y=360, fs=32, w=640)]),
  (3, 3, [C(big('18%', 'more likely to start the job'), y=232, w=640, fs=34),
          C('Recruiters still made the hiring decisions.', y=520, w=760, fs=34, dx=3.6)]),
  (4, 4, [AG('Interview Agent', '@interviewagent', lead('First conversation done', '<br><span style="font-size:28px;color:#536471">Any time of day</span>'), y=360, w=700)]),
  (5, 5, [C(lead('1', 'One simple, repeatable role'), y=235, fs=40),
          C(lead('2', 'Read the transcripts yourself'), y=485, fs=40, dx=1.5)]),
- (6, 6, [C(lead('The catch:', 'high volume, entry level work.'), y=360, fs=42)]),
+ (6, 6, [C(lead('The catch:', 'high volume, entry level work.'), x=408, y=360, w=640, fs=38)]),
 ]
 BEATS[4] = [
  (0, 0, [C('Workers paired with an AI agent made 50% more ads.', y=330, w=880, fs=50, k='hook', dx=-1.5)]),
@@ -114,8 +114,8 @@ BEATS[5] = [
  (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=415, y=360, fs=36, w=610)]),
  (2, 2, [C('A visitor told it to agree with everything.', y=235, fs=38),
          AG('Dealer Chatbot', '@dealerchatbot', lead('Agreed.', '<span style="font-size:30px">A new Tahoe for $1.</span>'), y=485, w=640, dx=2.4)]),
- (3, 3, [C(lead('Never honoured.', 'No car was sold.'), y=360, fs=44)]),
- (4, 4, [C('A message from the customer overruled the rules the bot was given.', y=360, fs=40, w=840)]),
+ (3, 3, [C(lead('Never honoured.', 'No car was sold.'), x=408, y=360, w=620, fs=40)]),
+ (4, 4, [C('A message from the customer overruled the rules the bot was given.', x=408, y=360, fs=36, w=620)]),
  (5, 6, [C(lead('Keep the chatbot.', 'Set limits.'), y=235, s=5, fs=38),
          C(lead('1', 'Quote only from your price list', 32) + '<br>' + lead('2', 'Your system enforces a minimum price', 32), y=485, s=6, fs=32, w=880)]),
  (7, 7, [C(lead('Test it:', 'try to trick it before customers do.'), y=360, fs=42, w=820)]),
@@ -130,6 +130,12 @@ GFX[2][1] = [dict(type='chat', x=985, y=360, d=0.5)]
 GFX[3][1] = [dict(type='dots', x=985, y=360, d=0.9, n=70)]
 GFX[4][3] = [dict(type='bars', x=985, y=360, d=0.5, v=0, a='AI agent pairs', b='Human pairs', mode='equal')]
 GFX[5][1] = [dict(type='dealer', x=985, y=360, d=0.6)]
+GFX[5][3] = [dict(type='stamp', x=985, y=360, d=0.5)]
+GFX[5][4] = [dict(type='override', x=985, y=360, d=0.5)]
+GFX[1][5] = [dict(type='scale', x=985, y=360, d=0.5, a='One huge marketplace', b='Small shop')]
+GFX[2][5] = [dict(type='scale', x=985, y=360, d=0.5, a='One big platform', b='Your shop')]
+GFX[3][6] = [dict(type='scale', x=985, y=360, d=0.5, a='High volume jobs', b='Small team')]
+GFX[3][2] = [dict(type='donut', x=985, y=360, d=0.8)]
 
 def speech_boundaries(vid):
     """sentence start times, speech end"""
@@ -220,7 +226,7 @@ function plainOf(h){const d=document.createElement('div');d.innerHTML=h;return d
 
 /* ---------- extra motion graphics ---------- */
 const FX=document.createElement('div');FX.className='abs';FX.style.cssText='left:0;top:0;width:1280px;height:720px';
-document.getElementById('stage').insertBefore(FX,$('s1'));
+document.getElementById('stage').insertBefore(FX,$('s1'));FX.style.display='none';
 const SPH=[[110,130,190,0],[1170,170,150,1.7],[1130,600,210,3.1],[150,610,130,4.4],[640,60,90,2.2],[760,670,110,5.3]].map(([x,y,z,ph])=>{
   const d=document.createElement('div');d.className='abs';
   d.style.cssText=`width:${z}px;height:${z}px;border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.75),rgba(190,175,255,.22) 48%,rgba(109,40,217,.16) 100%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55),inset -8px -12px 26px rgba(109,40,217,.22),0 18px 40px rgba(70,50,160,.18)`;
@@ -235,10 +241,10 @@ SPEC.beats.forEach((bt,bi)=>{
   const o=document.createElement('div');o.className='abs';o.style.cssText='left:0;top:0;width:1280px;height:720px;perspective:1100px;pointer-events:none';
   const sz=[720,620,820,660,760][bi%5];
   o.innerHTML=`<div class="orb" style="position:absolute;left:${640-sz/2}px;top:${360-sz/2}px;width:${sz}px;height:${sz}px;transform-style:preserve-3d">${OTX(sz)}</div><div class="orb2" style="position:absolute;left:${640-sz*.4}px;top:${360-sz*.4}px;width:${sz*.8}px;height:${sz*.8}px;transform-style:preserve-3d">${OTX(sz*.8)}</div>`;
-  bt.sc.insertBefore(o,bt.sc.firstChild);bt.orb=o;
+
   // catch ripples
   const c0=bt.cards[0];
-  if(c0&&/The catch/.test(c0.text)){
+  if(false){
     bt.rip=[0,1].map(()=>{const r=document.createElement('div');r.className='abs';r.style.cssText='border:3px solid rgba(255,255,255,.8);border-radius:34px;box-shadow:0 0 30px rgba(255,255,255,.4)';bt.sc.insertBefore(r,bt.sc.firstChild);return r});
   }
   // gfx cards
@@ -259,6 +265,24 @@ SPEC.beats.forEach((bt,bi)=>{
       h=`<div ${base}width:380px;height:360px;padding:30px"><div style="display:flex;gap:12px;align-items:flex-start"><div style="width:44px;height:44px;border-radius:50%;background:#d7d4e6;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:#536471;font-size:22px">S</div><div class="q" style="background:#efe9ff;border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:34px;font-weight:700;color:#6D28D9">?</div></div>
       <div class="wt" style="margin-top:46px;margin-left:56px;display:inline-flex;gap:9px;background:#f1f0f7;border-radius:22px;padding:16px 20px"><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i></div>
       <div class="lv" style="position:absolute;left:30px;right:30px;bottom:34px;text-align:center;font-size:26px;font-weight:700;color:#536471;opacity:0">Shopper leaves</div></div>`;
+    }else if(g.type=='listing'){
+      h=`<div ${base}width:380px;height:360px;padding:28px"><div style="display:flex;gap:10px;align-items:center"><span style="background:#efe9ff;color:#6D28D9;font-weight:700;font-size:22px;padding:6px 14px;border-radius:10px">EN</span><svg width="40" height="20" viewBox="0 0 40 20"><path d="M2 10h32M26 3l8 7-8 7" fill="none" stroke="#6D28D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ls" style="background:#6D28D9;color:#fff;font-weight:700;font-size:22px;padding:6px 14px;border-radius:10px">ES</span></div>
+      <div style="height:120px;border-radius:14px;background:linear-gradient(135deg,#d7d4e6,#efe9ff);margin-top:22px"></div>
+      <div class="t1" style="height:16px;width:90%;border-radius:8px;background:#d7d4e6;margin-top:22px"></div><div class="t2" style="height:16px;width:60%;border-radius:8px;background:#e6e3f1;margin-top:12px"></div>
+      <div style="position:absolute;left:28px;right:28px;bottom:26px;height:14px;border-radius:7px;background:#ece9f6;overflow:hidden"><div class="pb" style="height:100%;width:0;background:linear-gradient(90deg,#8b5cf6,#6D28D9)"></div></div></div>`;
+    }else if(g.type=='scale'){
+      let a='',b='';for(let i=0;i<56;i++)a+='<i class="sa" style="display:block;width:16px;height:16px;border-radius:4px;background:#d7d4e6"></i>';for(let i=0;i<4;i++)b+='<i class="sb" style="display:block;width:16px;height:16px;border-radius:4px;background:#d7d4e6"></i>';
+      h=`<div ${base}width:380px;height:360px;padding:26px 26px"><div style="display:flex;gap:26px;align-items:flex-start;justify-content:center"><div style="width:190px"><div style="display:grid;grid-template-columns:repeat(7,16px);gap:6px">${a}</div><div style="margin-top:16px;text-align:center;font-size:20px;font-weight:600;color:#536471">${g.a}</div></div><div style="width:100px"><div style="display:grid;grid-template-columns:repeat(2,16px);gap:6px;justify-content:center">${b}</div><div style="margin-top:16px;text-align:center;font-size:20px;font-weight:700;color:#6D28D9">${g.b}</div></div></div></div>`;
+    }else if(g.type=='donut'){
+      h=`<div ${base}width:380px;height:360px"><svg width="380" height="270" viewBox="0 0 380 270" style="position:absolute;left:0;top:0"><g transform="translate(190 128) rotate(-90)"><circle class="d1" r="84" fill="none" stroke="#6D28D9" stroke-width="40" stroke-dasharray="0 600"/><circle class="d2" r="84" fill="none" stroke="#a48af5" stroke-width="40" stroke-dasharray="0 600"/><circle class="d3" r="84" fill="none" stroke="#c9c6e0" stroke-width="40" stroke-dasharray="0 600"/></g></svg>
+      <div style="position:absolute;left:0;right:0;bottom:24px;display:flex;justify-content:center;gap:10px;font-size:19px;font-weight:700"><span style="background:#6D28D9;color:#fff;border-radius:9px;padding:5px 11px">AI agent</span><span style="background:#a48af5;color:#fff;border-radius:9px;padding:5px 11px">Human</span><span style="background:#c9c6e0;color:#3b3858;border-radius:9px;padding:5px 11px">Choice</span></div></div>`;
+    }else if(g.type=='stamp'){
+      h=`<div ${base}width:380px;height:360px"><div style="position:absolute;left:0;right:0;top:36px;text-align:center;font-size:150px;font-weight:700;color:#0F1419;letter-spacing:-4px;line-height:1">$1</div><div style="position:absolute;left:0;right:0;top:206px;text-align:center;font-size:24px;font-weight:600;color:#536471">New Chevrolet Tahoe</div>
+      <div class="sp" style="position:absolute;left:34px;right:34px;top:250px;border:5px solid #6D28D9;border-radius:14px;text-align:center;font-size:34px;font-weight:800;color:#6D28D9;padding:8px 0;letter-spacing:2px;opacity:0">NOT HONOURED</div></div>`;
+    }else if(g.type=='override'){
+      h=`<div ${base}width:380px;height:360px;padding:30px"><div style="font-size:20px;font-weight:700;color:#536471;margin-bottom:10px">Bot rules</div><div class="ob" style="height:70px;border-radius:16px;background:linear-gradient(135deg,#d7d4e6,#b4b0cc);display:flex;align-items:center;padding:0 20px"><div style="flex:1"><div style="height:10px;width:80%;border-radius:5px;background:rgba(255,255,255,.8)"></div><div style="height:10px;width:55%;border-radius:5px;background:rgba(255,255,255,.8);margin-top:10px"></div></div></div>
+      <div style="position:relative;height:70px;margin-top:30px"><div class="om" style="position:absolute;left:0;top:0;right:0;height:70px;border-radius:16px;background:linear-gradient(135deg,#8b5cf6,#6D28D9);box-shadow:0 0 26px rgba(109,40,217,.5);display:flex;align-items:center;padding:0 20px;color:#fff;font-size:24px;font-weight:700">Customer message</div></div>
+      <div class="ov" style="margin-top:26px;text-align:center;font-size:26px;font-weight:800;color:#6D28D9;opacity:0">Overrules the rules</div></div>`;
     }else if(g.type=='dealer'){
       h=`<div ${base}width:380px;height:360px;padding:0;overflow:hidden"><div style="height:44px;background:#efecf8;display:flex;align-items:center;gap:8px;padding:0 16px"><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><div style="flex:1;height:18px;border-radius:9px;background:#fff;margin-left:10px"></div></div>
       <div style="padding:22px"><div style="height:120px;border-radius:14px;background:linear-gradient(135deg,#d7d4e6,#efe9ff)"></div><div style="height:14px;width:70%;border-radius:7px;background:#d7d4e6;margin-top:22px"></div><div style="height:14px;width:48%;border-radius:7px;background:#e6e3f1;margin-top:12px"></div></div>
@@ -267,7 +291,7 @@ SPEC.beats.forEach((bt,bi)=>{
     const el=mk(bt.sc,h);el._g=g;return el;
   });
   // agent flow line
-  if(bt.cards.length==2&&bt.cards.some(c=>c.k=='ag')){
+  if(false){
     const l=document.createElement('div');l.className='abs';l.style.cssText='width:6px;height:0;border-radius:3px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.95) 0 10px,transparent 10px 20px);box-shadow:0 0 14px rgba(255,255,255,.7)';
     const p=document.createElement('div');p.className='abs';p.style.cssText='width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#b9a2ff 60%,#6D28D9);box-shadow:0 0 22px rgba(109,40,217,.9)';
     bt.sc.appendChild(l);bt.sc.appendChild(p);bt.flow=[l,p];
@@ -352,6 +376,11 @@ function render(t){
      if(g.type=='dots'){const ds=el.querySelectorAll('.dt');ds.forEach((d,i)=>{const on=lt>.3+i*.035;d.style.background=on?'linear-gradient(145deg,#8f63ee,#6D28D9)':'#d7d4e6';d.style.boxShadow=on?'0 0 10px rgba(109,40,217,.5)':'none'})}
      if(g.type=='chat'){const dd=el.querySelectorAll('.wt i');dd.forEach((d,i)=>{d.style.transform=`translateY(${-6*Math.max(0,Math.sin(lt*7-i*.9))}px)`});
        const leave=eo(prog(lt,3.2,4.0));el.querySelector('.wt').style.opacity=1-leave;el.querySelector('.lv').style.opacity=leave}
+     if(g.type=='listing'){const p=eo(prog(lt,.5,2.2));el.querySelector('.pb').style.width=(p*100)+'%';el.querySelector('.ls').style.transform=`scale(${1+.12*Math.sin(Math.PI*prog(lt,2.2,2.8))})`;el.querySelector('.t1').style.background=p>.98?'linear-gradient(90deg,#8b5cf6,#6D28D9)':'#d7d4e6';el.querySelector('.t2').style.background=p>.98?'#a48af5':'#e6e3f1'}
+     if(g.type=='scale'){el.querySelectorAll('.sa').forEach((d,i)=>{const on=lt>.3+i*.03;d.style.background=on?'#9a96b8':'#d7d4e6'});el.querySelectorAll('.sb').forEach((d,i)=>{const on=lt>1.2+i*.1;d.style.background=on?'#6D28D9':'#d7d4e6'})}
+     if(g.type=='donut'){const p=eo(prog(lt,.3,1.8));const C=2*Math.PI*84;const seg=C/3;const ds=[el.querySelector('.d1'),el.querySelector('.d2'),el.querySelector('.d3')];ds.forEach((d,i)=>{const q=Math.max(0,Math.min(1,p*3-i));d.setAttribute('stroke-dasharray',`${Math.max(0,seg*q-3)} ${C}`);d.setAttribute('stroke-dashoffset',`${-seg*i}`)})}
+     if(g.type=='stamp'){const q=eo(prog(lt,1.0,1.35));const s2=el.querySelector('.sp');s2.style.opacity=q;s2.style.transform=`rotate(-6deg) scale(${1.6-.6*q})`}
+     if(g.type=='override'){const q=eo(prog(lt,.5,1.4));el.querySelector('.om').style.transform=`translateY(${-100*q}px)`;el.querySelector('.ob').style.opacity=1-.55*q;el.querySelector('.ov').style.opacity=eo(prog(lt,1.4,1.9))}
      if(g.type=='dealer'){const pl=(lt*1.2)%1;el.querySelector('.chb').style.boxShadow=`0 0 0 ${pl*26}px rgba(109,40,217,${.5*(1-pl)})`}
    });
    if(bt.flow){const e0=bt.els[0],e1=bt.els[1];const y0=e0._c.y+e0._h/2*0+e0._h/2,y1=e1._c.y-e1._h/2;
