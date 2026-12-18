@@ -64,7 +64,7 @@ I made a short explainer on the study, the fix and the catch. Which first conver
 
 ### X and Threads (characters see below)
 
-Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson learned? The agent holds the first conversation, a person makes the call. I made a short explainer. Which first conversation takes your time?
+Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson learned? The agent holds the first conversation, a person decides. I made a short explainer. Which first conversation takes your time?
 
 ## Video 4
 
