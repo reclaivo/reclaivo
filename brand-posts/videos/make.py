@@ -114,7 +114,7 @@ BEATS[5] = [
  (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=415, y=360, fs=36, w=610)]),
  (2, 2, [C('A visitor told it to agree with everything.', y=235, fs=38),
          AG('Dealer Chatbot', '@dealerchatbot', lead('Agreed.', '<span style="font-size:30px">A new Tahoe for $1.</span>'), y=485, w=640, dx=2.4)]),
- (3, 3, [C(lead('Never honoured.', 'No car was sold.'), x=408, y=360, w=620, fs=40)]),
+ (3, 3, [C(lead('Never honoured.', 'No car was sold.'), x=640, y=360, w=760, fs=44)]),
  (4, 4, [C('A message from the customer overruled the rules the bot was given.', x=408, y=360, fs=36, w=620)]),
  (5, 6, [C(lead('Keep the chatbot.', 'Set limits.'), y=235, s=5, fs=38),
          C(lead('1', 'Quote only from your price list', 32) + '<br>' + lead('2', 'Your system enforces a minimum price', 32), y=485, s=6, fs=32, w=880)]),
@@ -130,7 +130,6 @@ GFX[2][1] = [dict(type='chat', x=985, y=360, d=0.5)]
 GFX[3][1] = [dict(type='dots', x=985, y=360, d=0.9, n=70)]
 GFX[4][3] = [dict(type='bars', x=985, y=360, d=0.5, v=0, a='AI agent pairs', b='Human pairs', mode='equal')]
 GFX[5][1] = [dict(type='dealer', x=985, y=360, d=0.6)]
-GFX[5][3] = [dict(type='stamp', x=985, y=360, d=0.5)]
 GFX[5][4] = [dict(type='override', x=985, y=360, d=0.5)]
 GFX[1][5] = [dict(type='scale', x=985, y=360, d=0.5, a='One huge marketplace', b='Small shop')]
 GFX[2][5] = [dict(type='scale', x=985, y=360, d=0.5, a='One big platform', b='Your shop')]
@@ -206,6 +205,12 @@ TOPO = open('/tmp/vid/parts_topo.js').read()
 
 ENGINE = r'''
 const S={s8:$('s8')};
+const PALS=[{m:'#6D28D9',l:'#8b5cf6',a:'#a48af5',t:'#efe9ff',d:'#5a21c4',h:'#8f63ee',b:'#b9a2ff',r:'109,40,217',ln:'#6D28D9'},
+{m:'#5f9c0a',l:'#84cc16',a:'#a3d94a',t:'#eef9d6',d:'#4a7d08',h:'#7ab81a',b:'#bfe27a',r:'95,156,10',ln:'#79b80f'},
+{m:'#2563eb',l:'#3b82f6',a:'#7fa8f6',t:'#e6efff',d:'#1d4fc4',h:'#4f8bf0',b:'#a9c4fa',r:'37,99,235',ln:'#2f6cf0'}];
+const PI=bi=>(bi+(SPEC.vid||1)-1)%3;
+function recol(h,P){return h.split('#6D28D9').join(P.m).split('#8b5cf6').join(P.l).split('#a48af5').join(P.a).split('#efe9ff').join(P.t).split('#5a21c4').join(P.d).split('#8f63ee').join(P.h).split('#b9a2ff').join(P.b).split('109,40,217').join(P.r)}
+let CP=PALS[0];
 %TWEET%
 %ENDC%
 %TOPO%
@@ -219,6 +224,7 @@ SPEC.beats.forEach((bt,bi)=>{
     const txt=c.typed?`<span class="ta"></span><span class="tb" style="opacity:0">${c.text}</span>`:c.text;
     if(c.k=='ag')html=TWA(c.w,c.name,c.handle,txt,c.fs,true);
     else html=TW(c.w,txt,c.fs,true);
+    bt.P=PALS[PI(bi)];html=recol(html,bt.P);
     const el=mk(sc,html);el._c=c;return el;
   });
 });
@@ -288,6 +294,7 @@ SPEC.beats.forEach((bt,bi)=>{
       <div style="padding:22px"><div style="height:120px;border-radius:14px;background:linear-gradient(135deg,#d7d4e6,#efe9ff)"></div><div style="height:14px;width:70%;border-radius:7px;background:#d7d4e6;margin-top:22px"></div><div style="height:14px;width:48%;border-radius:7px;background:#e6e3f1;margin-top:12px"></div></div>
       <div class="chb" style="position:absolute;right:20px;bottom:20px;width:68px;height:68px;border-radius:50%;background:linear-gradient(145deg,#8f63ee,#5a21c4);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(109,40,217,.5)"><svg width="38" height="38" viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="17" rx="6" fill="#fff"/><circle cx="11.5" cy="16" r="2.6" fill="#5a21c4"/><circle cx="20.5" cy="16" r="2.6" fill="#5a21c4"/></svg></div></div>`;
     }
+    h=recol(h,bt.P);
     const el=mk(bt.sc,h);el._g=g;return el;
   });
   // agent flow line
@@ -301,7 +308,7 @@ SPEC.beats.forEach((bt,bi)=>{
   bt.cards.forEach((c,ci)=>{
     if(/^<b style="color:#6D28D9">[12]<\/b>/.test(c.text)||/^Agent:|^Person:/.test(plainOf(c.text))){
       const b=document.createElement('div');b.className='abs';
-      b.style.cssText='width:56px;height:56px;border-radius:50%;background:linear-gradient(145deg,#8f63ee,#5a21c4);box-shadow:0 0 24px rgba(109,40,217,.55),inset 0 0 0 2px rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center';
+      b.style.cssText=recol('width:56px;height:56px;border-radius:50%;background:linear-gradient(145deg,#8f63ee,#5a21c4);box-shadow:0 0 24px rgba(109,40,217,.55),inset 0 0 0 2px rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center',bt.P);
       b.innerHTML='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
       bt.sc.appendChild(b);bt.chk.push([b,ci]);
     }
@@ -319,16 +326,21 @@ document.fonts.ready.then(()=>{window.READY=true});
 function render(t){
  TT=t;const D=SPEC.D;
  const k=t*1.0;
- $('bg').style.background=`radial-gradient(560px 460px at ${300+320*Math.sin(k)}px ${220+160*Math.cos(k*1.3)}px,rgba(88,98,238,.97),transparent 70%),radial-gradient(600px 480px at ${1000+280*Math.cos(k*.8)}px ${520+170*Math.sin(k)}px,rgba(248,150,210,1),transparent 70%),radial-gradient(520px 420px at ${660+380*Math.sin(k*.6)}px ${600+90*Math.cos(k)}px,rgba(165,145,248,.9),transparent 70%),radial-gradient(420px 360px at ${200+120*Math.cos(k*.9)}px ${600+80*Math.sin(k*.7)}px,rgba(130,190,255,.55),transparent 70%),linear-gradient(120deg,#8392ec,#9f8ce2 50%,#df96cc)`;
- const wPale=1-eo(prog(t,2.55,3.1));
- $('pale').style.opacity=wPale;$('pale').style.background=`radial-gradient(600px 400px at ${1100+160*Math.sin(t*1.6)}px ${650+60*Math.cos(t*1.3)}px,rgba(206,196,255,.6),transparent 70%),radial-gradient(500px 360px at ${120+160*Math.cos(t*1.3)}px ${80+60*Math.sin(t*1.1)}px,rgba(255,226,236,.6),transparent 70%),#efedfa`;
- const wPur=eo(prog(t,2.6,3.1))*(1-eo(prog(t,5.1,5.8)));
- $('purple').style.opacity=wPur;$('purple').style.background=`radial-gradient(520px 380px at ${240+90*Math.sin(t*1.2)}px 650px,rgba(210,205,255,.8),transparent 70%),radial-gradient(560px 420px at ${1150-80*Math.sin(t)}px 80px,rgba(225,222,255,.85),transparent 70%),linear-gradient(140deg,#6254e0,#6c5ce6 55%,#7d70ea)`;
+ const wPale=0;
+ $('bg').style.display='none';$('purple').style.display='none';$('endbg').style.display='none';$('tw1').style.display='none';$('tw2').style.display='none';
+ $('pale').style.background='#fbfbfe';$('pale').style.opacity=1;
+ let ci=0;SPEC.beats.forEach((bt,bi)=>{if(t>=bt.a-.05)ci=bi});
+ const bA=SPEC.beats[ci],pcol=PALS[PI(ci)],ppr=PALS[PI(Math.max(0,ci-1))],pnx=PALS[PI(ci+1)];
+ const mixc=(h1,h2,k)=>{const f=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=f(h1),B=f(h2);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')'};
+ const kk=eo(prog(t,bA.a,bA.a+.9));
+ const c1=ci==0?pcol.ln:mixc(ppr.ln,pcol.ln,kk);
+ $('tv').style.background=c1;$('tw1').style.display='none';
+ $('tw2').style.display='block';$('tw2').style.background=pnx.ln;
  const wEnd=eo(prog(t,END.t0,END.t0+.9));
  $('endbg').style.opacity=wEnd;
- topo($('tw1'),t,0,1,.3*(.5+.5*Math.sin(t*.55))*(1-wEnd));
- topo($('tw2'),t,2.1,1.3,.3*(.5+.5*Math.cos(t*.55))*(1-wEnd));
- topo($('tv'),t,4.0,.8,(.12+.3*wPale+.4*wEnd));
+ const wEnd2=wEnd;
+ topo($('tv'),t,4.0,.8,.8);
+ topo($('tw2'),t,2.1,1.3,.45);
 
  SPH.forEach((o,i)=>{const dx=40*Math.sin(t*.5+o.ph),dy=34*Math.cos(t*.42+o.ph*1.3),sc=1+.08*Math.sin(t*.7+o.ph);
    o.d.style.transform=`translate(${o.x-o.z/2+dx}px,${o.y-o.z/2+dy}px) scale(${sc})`;o.d.style.opacity=(.85*(1-wEnd)*eo(prog(t,2.7,3.4)))});
@@ -336,7 +348,7 @@ function render(t){
  $('dim').style.opacity=0;
  const nb=SPEC.beats.length;
  SPEC.beats.forEach((bt,bi)=>{
-   const f=.35;
+   const f=.35;CP=bt.P;
    const inn=bi==0?1:eo(prog(t,bt.a-.05,bt.a+f));
    const out=eo(prog(t,bt.b-f,bt.b));
    const o=inn*(1-out);
@@ -373,15 +385,15 @@ function render(t){
      if(g.type=='bars'){const p=eo(prog(lt,.3,1.5));const eq=g.mode=='equal';const hA=190,hB=eq?190:190*(1+g.v/100);
        el.querySelector('.b1').style.height=(hA*p)+'px';el.querySelector('.b2').style.height=(hB*p)+'px';
        if(!eq)el.querySelector('.bv').textContent='+'+(g.v*p).toFixed(1)+'%'}
-     if(g.type=='dots'){const ds=el.querySelectorAll('.dt');ds.forEach((d,i)=>{const on=lt>.3+i*.035;d.style.background=on?'linear-gradient(145deg,#8f63ee,#6D28D9)':'#d7d4e6';d.style.boxShadow=on?'0 0 10px rgba(109,40,217,.5)':'none'})}
+     if(g.type=='dots'){const ds=el.querySelectorAll('.dt');ds.forEach((d,i)=>{const on=lt>.3+i*.035;d.style.background=on?`linear-gradient(145deg,${CP.h},${CP.m})`:'#d7d4e6';d.style.boxShadow=on?`0 0 10px rgba(${CP.r},.5)`:'none'})}
      if(g.type=='chat'){const dd=el.querySelectorAll('.wt i');dd.forEach((d,i)=>{d.style.transform=`translateY(${-6*Math.max(0,Math.sin(lt*7-i*.9))}px)`});
        const leave=eo(prog(lt,3.2,4.0));el.querySelector('.wt').style.opacity=1-leave;el.querySelector('.lv').style.opacity=leave}
      if(g.type=='listing'){const p=eo(prog(lt,.5,2.2));el.querySelector('.pb').style.width=(p*100)+'%';el.querySelector('.ls').style.transform=`scale(${1+.12*Math.sin(Math.PI*prog(lt,2.2,2.8))})`;el.querySelector('.t1').style.background=p>.98?'linear-gradient(90deg,#8b5cf6,#6D28D9)':'#d7d4e6';el.querySelector('.t2').style.background=p>.98?'#a48af5':'#e6e3f1'}
-     if(g.type=='scale'){el.querySelectorAll('.sa').forEach((d,i)=>{const on=lt>.3+i*.03;d.style.background=on?'#9a96b8':'#d7d4e6'});el.querySelectorAll('.sb').forEach((d,i)=>{const on=lt>1.2+i*.1;d.style.background=on?'#6D28D9':'#d7d4e6'})}
+     if(g.type=='scale'){el.querySelectorAll('.sa').forEach((d,i)=>{const on=lt>.3+i*.03;d.style.background=on?'#9a96b8':'#d7d4e6'});el.querySelectorAll('.sb').forEach((d,i)=>{const on=lt>1.2+i*.1;d.style.background=on?CP.m:'#d7d4e6'})}
      if(g.type=='donut'){const p=eo(prog(lt,.3,1.8));const C=2*Math.PI*84;const seg=C/3;const ds=[el.querySelector('.d1'),el.querySelector('.d2'),el.querySelector('.d3')];ds.forEach((d,i)=>{const q=Math.max(0,Math.min(1,p*3-i));d.setAttribute('stroke-dasharray',`${Math.max(0,seg*q-3)} ${C}`);d.setAttribute('stroke-dashoffset',`${-seg*i}`)})}
      if(g.type=='stamp'){const q=eo(prog(lt,1.0,1.35));const s2=el.querySelector('.sp');s2.style.opacity=q;s2.style.transform=`rotate(-6deg) scale(${1.6-.6*q})`}
      if(g.type=='override'){const q=eo(prog(lt,.5,1.4));el.querySelector('.om').style.transform=`translateY(${-100*q}px)`;el.querySelector('.ob').style.opacity=1-.55*q;el.querySelector('.ov').style.opacity=eo(prog(lt,1.4,1.9))}
-     if(g.type=='dealer'){const pl=(lt*1.2)%1;el.querySelector('.chb').style.boxShadow=`0 0 0 ${pl*26}px rgba(109,40,217,${.5*(1-pl)})`}
+     if(g.type=='dealer'){const pl=(lt*1.2)%1;el.querySelector('.chb').style.boxShadow=`0 0 0 ${pl*26}px rgba(${CP.r},${.5*(1-pl)})`}
    });
    if(bt.flow){const e0=bt.els[0],e1=bt.els[1];const y0=e0._c.y+e0._h/2*0+e0._h/2,y1=e1._c.y-e1._h/2;
      const top=y0,bot=y1;if(bot-top>8){const lp=eo(prog(t,bt.a+.9,bt.a+1.6));
@@ -415,7 +427,7 @@ def write_html(spec, path):
 
 if __name__ == '__main__':
     vid = int(sys.argv[1])
-    spec = build_spec(vid)
+    spec = build_spec(vid); spec['vid'] = vid
     os.makedirs(f'{W}/v{vid}', exist_ok=True)
     json.dump(spec, open(f'{W}/v{vid}/spec.json', 'w'))
     write_html(spec, f'{W}/v{vid}.html')
