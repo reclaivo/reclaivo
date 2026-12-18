@@ -1,0 +1,2 @@
+function topo(el,t,ph,sp,op){const dx=70*Math.sin(t*.33*sp+ph),dy=46*Math.cos(t*.27*sp+ph);const r=2.4*Math.sin(t*.19*sp+ph),sc=1.08+.05*Math.sin(t*.23*sp+ph);
+  el.style.transform=`translate(${-210+dx}px,${-140+dy}px) rotate(${r}deg) scale(${sc})`;el.style.opacity=op}

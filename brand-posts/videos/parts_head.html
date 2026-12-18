@@ -1,0 +1,79 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1280px;height:720px;overflow:hidden;background:#000;font-family:Poppins,Inter,sans-serif;color:#1c1a3a}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden}
+.abs{position:absolute;left:0;top:0;transform-origin:50% 50%}
+.scene{position:absolute;left:0;top:0;width:1280px;height:720px}
+.card{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(255,255,255,.86));border-radius:20px;box-shadow:0 22px 50px rgba(70,50,160,.24),inset 0 0 0 1.5px rgba(255,255,255,.95),inset 3px 3px 9px rgba(255,255,255,.95),inset -4px -7px 16px rgba(140,120,255,.16),inset 2px 0 4px rgba(120,160,255,.18),inset -2px 0 4px rgba(255,150,210,.18)}
+.card::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.65) 0%,rgba(255,255,255,0) 36%),radial-gradient(110% 55% at 18% -8%,rgba(255,255,255,.75),transparent 55%)}
+.card::after{content:'';position:absolute;left:10%;width:34%;top:2px;height:3px;border-radius:3px;background:rgba(255,255,255,.95);filter:blur(1px);pointer-events:none}
+.glass{position:relative;background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.50));border-radius:22px;box-shadow:0 22px 56px rgba(70,50,160,.28),inset 0 0 0 1.5px rgba(255,255,255,.95),inset 3px 3px 9px rgba(255,255,255,.9),inset -4px -6px 14px rgba(150,130,255,.2),inset 2px 0 4px rgba(120,160,255,.28),inset -2px 0 4px rgba(255,150,210,.28)}
+.glass::after{content:'';position:absolute;left:12%;width:30%;top:2px;height:3px;border-radius:3px;background:rgba(255,255,255,.95);filter:blur(1px);pointer-events:none}
+.tweet{font-family:'Liberation Sans',Arial,sans-serif!important;border-radius:28px!important}
+.card>*{position:relative;z-index:1}
+.tweet::before{background:linear-gradient(118deg,rgba(255,255,255,.75) 0%,rgba(255,255,255,0) 38%),radial-gradient(110% 55% at 18% -8%,rgba(255,255,255,.9),transparent 55%),linear-gradient(300deg,rgba(150,130,255,.14),transparent 40%)!important}
+.tweet [style*="5d5a80"]{color:#536471!important}
+.tweet .row[style*="font-weight:600"]{font-weight:700!important;color:#0F1419}
+.row{display:flex;align-items:center;gap:12px}
+.av{border-radius:50%;flex:none;overflow:hidden;position:relative}
+.photo{background:url(me.png) center/cover no-repeat #111}
+.chip{display:inline-flex;align-items:center;padding:5px 13px;border-radius:9px;font-size:17px;font-weight:600;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:12px;padding:14px 24px;border-radius:18px;font-size:26px;font-weight:500;white-space:nowrap}
+.mut{color:#7a7799}
+b,.b{font-weight:600}
+</style>
+<div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="hb5" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur id="hb5s" stdDeviation="0 0"/></filter>
+<filter id="hb6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur id="hb6s" stdDeviation="0 0"/></filter>
+<filter id="hbb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="70 6"/></filter>
+</defs></svg>
+<div id="bg" class="abs" style="width:1280px;height:720px"></div>
+<div id="pale" class="abs" style="width:1280px;height:720px;opacity:1"></div>
+<div id="purple" class="abs" style="width:1280px;height:720px;opacity:0"></div>
+<div id="endbg" class="abs" style="width:1280px;height:720px;opacity:0;background:linear-gradient(160deg,#f1ecfb,#e6defa)"></div>
+<div id="tw1" class="abs" style="width:1700px;height:1000px;background:url(topoW1.png);opacity:0"></div>
+<div id="tw2" class="abs" style="width:1700px;height:1000px;background:url(topoW2.png);opacity:0"></div>
+<div id="tv" class="abs" style="width:1700px;height:1000px;background:url(topoV.png);opacity:0"></div>
+<div id="dim" class="abs" style="width:1280px;height:720px;background:#19104f;opacity:0"></div><div id="s1" class="scene"></div><div id="s2" class="scene"></div><div id="s3" class="scene"></div><div id="s4" class="scene"></div>
+<div id="s5" class="scene"></div><div id="s6" class="scene"></div><div id="s7" class="scene"></div><div id="s8" class="scene"></div>
+<svg id="cur" class="abs" width="38" height="38" viewBox="0 0 24 24" style="filter:drop-shadow(0 3px 5px rgba(0,0,0,.35))"><path d="M4 2l15 9-6.5 1.8L9.5 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+<div id="rip" class="abs" style="width:60px;height:60px;border-radius:50%;border:4px solid rgba(255,255,255,.9);opacity:0"></div>
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const $=id=>document.getElementById(id);
+let TT=0,CNT=0;
+function mk(parent,html,style){const d=document.createElement('div');d.className='abs';d._fl=(++CNT)*1.37;d.innerHTML=html;if(style)d.style.cssText+=style;parent.appendChild(d);d._w=null;return d}
+function P(el,x,y,o={}){
+  if(el._w==null){el._w=el.offsetWidth;el._h=el.offsetHeight}
+  const s=o.s==null?1:o.s,op=o.o==null?1:o.o,b=o.b||0,r=o.r||0;
+  const fy=(el._fl!=null&&op>.01)?Math.sin(TT*1.5+el._fl)*4.5:0;
+  el.style.transform=`translate(${x-el._w/2}px,${y-el._h/2+fy}px) scale(${s}) rotate(${r}deg)`;
+  el.style.opacity=op;
+}
+function typed(el,str,p,caret){const n=Math.floor(clamp(p)*str.length);el.textContent=str.slice(0,n)+(caret&&p<1&&p>0?'▏':'')}
+function pop(t,a,dur=.55){const p=prog(t,a,a+dur);return {s:.84+.16*back(p),o:eo(prog(t,a,a+.3)),b:(1-eo(p))*10,p}}
+function sceneAB(t,a,b,f=.4){const i=eo(prog(t,a,a+f)),o=eo(prog(t,b-f,b));return {o:i*(1-o),b:(1-i)*12+o*12}}
+function setScene(el,v,extra){el.style.opacity=v.o;el.style.visibility=v.o<=0.003?'hidden':'visible';el.style.filter=extra||(v.b>0.1?`blur(${v.b}px)`:'none')}
+
+/* flat illustrated avatars */
+function mono(ch,c1,c2,s){return `<div style="width:${s}px;height:${s}px;background:linear-gradient(145deg,${c1},${c2});display:flex;align-items:center;justify-content:center;font-weight:600;font-size:${s*.44}px;line-height:1;color:#fff"><span style="display:block;line-height:1;transform:translateY(${s*.0}px)">${ch}</span></div>`}
+const PEOPLE={ava:s=>mono('A','#ff9a6b','#f0578f',s),zoe:s=>mono('Z','#4fb6ff','#4a6df0',s),maya:s=>mono('M','#ffc24f','#f07a4a',s),ben:s=>mono('B','#3fd6a0','#1f9a8f',s),sam:s=>mono('S','#a58bff','#6a4de0',s)};
+const AGENT=s=>`<div style="width:${s}px;height:${s}px;background:linear-gradient(145deg,#8b7bff,#6D28D9);display:flex;align-items:center;justify-content:center"><svg width="${s*.56}" height="${s*.56}" viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z" fill="#fff"/><path d="M19 15l.9 2.4 2.4.9-2.4.9L19 21.6l-.9-2.4-2.4-.9 2.4-.9z" fill="#fff" opacity=".85"/></svg></div>`;
+function avCircle(k,s){return `<div class="av" style="width:${s}px;height:${s}px">${PEOPLE[k](s)}</div>`}
+const NAMES={ava:'Ava',zoe:'Zoe',maya:'Maya',ben:'Ben',sam:'Sam'};
+
+
+const LI=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#0A66C2"/><circle cx="7" cy="7.6" r="2.1" fill="#fff"/><rect x="5.2" y="11.4" width="3.6" height="10.4" fill="#fff"/><rect x="11.2" y="11.4" width="3.4" height="10.4" fill="#fff"/><path d="M13 15.4C14.6 11 21.5 11 21.5 16V21.8" stroke="#fff" stroke-width="3.4" fill="none"/></svg>`;
+const XL=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 28 28" style="flex:none"><rect width="28" height="28" rx="6" fill="#000"/><path d="M6.7 6.2L21.3 21.8" stroke="#fff" stroke-width="3.6"/><path d="M6.7 21.8L21.3 6.2" stroke="#fff" stroke-width="2"/></svg>`;
+const TH=(z)=>`<svg width="${z}" height="${z}" viewBox="0 0 1 1" style="flex:none"><rect width="1" height="1" rx=".22" fill="#000"/><g fill="none" stroke="#fff" stroke-width=".092" stroke-linecap="round" stroke-linejoin="round"><path d="M.745 .455C.74 .20 .60 .16 .50 .16C.32 .16 .21 .31 .21 .50C.21 .70 .31 .84 .50 .84C.66 .84 .77 .75 .795 .645"/><path d="M.745 .455C.70 .38 .43 .38 .40 .58C.38 .72 .56 .74 .64 .67C.71 .61 .745 .54 .745 .455Z"/></g></svg>`;
+const _bp=[...Array(16).keys()].map(k=>{const r=k%2==0?1:.8;return (r*Math.cos(Math.PI*k/8)).toFixed(3)+','+(r*Math.sin(Math.PI*k/8)).toFixed(3)}).join(' ');
+const VB=(z)=>`<svg width="${z}" height="${z}" viewBox="-1 -1 2 2" style="flex:none"><polygon fill="#1D9BF0" points="${_bp}"/><path d="M-.45 0L-.12 .33L.5 -.4" stroke="#fff" stroke-width=".22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const NAMEH=(ps,f1,f2,photo)=>`<div class="row" style="gap:12px;align-items:center">${photo?`<div class="av photo" style="width:${ps}px;height:${ps}px;flex:none"></div>`:''}<div><div class="row" style="gap:6px;font-size:${f1}px;font-weight:600;line-height:1.2;white-space:nowrap">Abyan Hammad ${VB(f1+3)}</div><div class="row" style="gap:5px;font-size:${f2}px;font-weight:500;color:#5d5a80;margin-top:2px;white-space:nowrap">${LI(f2+4)}abyanhammad<span style="width:6px"></span>${XL(f2+4)}${TH(f2+4)}abyanhammad_</div></div></div>`;
