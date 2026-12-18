@@ -1,0 +1,103 @@
+{
+ "items": [
+  {
+   "id": "post21-tue22",
+   "due": "2026-12-22T13:00:00+00:00",
+   "text": "10 companies now hold 41% of the S&P 500, and Nvidia alone is about 8%.\n\nMoney is clearly going into AI.\n\nI would test one repeat task with an AI agent, because a small test costs little.\n\nWhich task would you hand over first?",
+   "media": [
+    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png",
+    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-2.png",
+    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "quote02-wed23",
+   "due": "2026-12-23T13:00:00+00:00",
+   "text": "You will not find more time, you can only free it up. Hand over the repeat jobs, because they interrupt the work only you can do. Which repeat job would you free up first?",
+   "media": [
+    "brand-posts/quotes/Quote_02_Free_Up_Time.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "video1-thu24",
+   "due": "2026-12-24T13:00:00+00:00",
+   "text": "Better translated titles lifted eBay exports by 10.9%. A shopper in Mexico cannot read your title, so they scroll on and you never know. Lesson learned? In another language, the translation is part of the product. I made a short explainer. Which language would you add first?",
+   "media": [
+    "brand-posts/videos/video_1.mp4"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "post22-fri25",
+   "due": "2026-12-25T13:00:00+00:00",
+   "text": "Most callers do not leave a voicemail. A 2025 US survey found 58% did not, and a 2026 UK YouGov poll found only 6% would leave one rather than wait. I would text back every missed call, because most callers leave nothing. Which calls do you miss most?",
+   "media": [
+    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-1.png",
+    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-2.png",
+    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "post23-sat26",
+   "due": "2026-12-26T13:00:00+00:00",
+   "text": "UK small business owners say admin takes 7 to 11 hours a week. At 11 hours, that is about 572 hours a year. I would automate the admin job with the clearest steps first, because those hours come back every week. Which admin job would you hand over first?",
+   "media": [
+    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-1.png",
+    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-2.png",
+    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "post18-sun27",
+   "due": "2026-12-27T13:00:00+00:00",
+   "text": "A shopper has a question late at night and nobody answers. An AI chatbot answering shoppers before the sale lifted sales 16.3%, but only against no live help. I would give it my price list and returns rules, because it needs correct facts. What do your customers ask first?",
+   "media": [
+    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-1.png",
+    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-2.png",
+    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "video3-tue29",
+   "due": "2026-12-29T13:00:00+00:00",
+   "text": "Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson learned? The agent holds the first conversation, a person decides. I made a short explainer. Which first conversation takes your time?",
+   "media": [
+    "brand-posts/videos/video_3.mp4"
+   ],
+   "channels": [
+    "twitter",
+    "threads"
+   ],
+   "threads_topic": "AI Threads"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Posts the items in queue/queue.json to Buffer (X and Threads) as scheduled posts.
+Safe to run any number of times: finished items are recorded in queue/state.json and never posted twice.
+Python standard library only. Exit code 1 if anything needs attention (the workflow then opens a GitHub issue)."""
+import base64, json, os, sys, time, urllib.request, urllib.error, datetime as dt, mimetypes
+
+API = os.environ.get('BUFFER_API_URL', 'https://api.buffer.com')
+UPLOAD = os.environ.get('BUFFER_UPLOAD_URL', 'https://uploads.buffer.com')
+KEY = os.environ.get('BUFFER_API_KEY', '')
+ORG = '6b171d3190b1909f40092dbd'
+CH = {'twitter': '6b171d525ead0a865d4b8992', 'threads': '6b1b45745ead0a865d8c9573'}
+WINDOW_DAYS = int(os.environ.get('WINDOW_DAYS', '10'))   # only post items due within this many days
+MAXLEN = {'twitter': 280, 'threads': 500}
+Q, S = 'queue/queue.json', 'queue/state.json'
+DRY = '--dry-run' in sys.argv
+problems, notes = [], []
+
+def now(): return dt.datetime.now(dt.timezone.utc)
+def parse(s): return dt.datetime.fromisoformat(s)
+def load(p): return json.load(open(p))
+def save(p, d): json.dump(d, open(p, 'w'), indent=1)
+
+def http(method, url, headers=None, data=None, tries=4):
+    err = None
+    for n in range(tries):
+        req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return r.status, r.read().decode()
+        except urllib.error.HTTPError as e:
+            body = e.read().decode(errors='replace')
+            if e.code in (429, 500, 502, 503, 504) and n < tries - 1:
+                time.sleep(min(60, 5 * 2 ** n)); err = (e.code, body); continue
+            return e.code, body
+        except Exception as e:
+            err = (0, str(e))
+            if n < tries - 1: time.sleep(5 * 2 ** n); continue
+    return err
+
+def gql(query, variables=None):
+    st, body = http('POST', API, {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + KEY},
+                    json.dumps({'query': query, 'variables': variables or {}}).encode())
+    try: return json.loads(body)
+    except Exception: return {'errors': [{'message': f'HTTP {st}: {body[:300]}'}]}
+
+def upload(path, state):
+    if path in state['assets']: return state['assets'][path]
+    data = open(path, 'rb').read()
+    if len(data) > 100 * 1024 * 1024: raise RuntimeError(f'{path} is over 100 MB')
+    md = ','.join(f'{k} {base64.b64encode(v.encode()).decode()}' for k, v in
+                  (('filename', os.path.basename(path)), ('organizationId', ORG)))
+    st, body = http('POST', UPLOAD + '/uploads', {
+        'Authorization': 'Bearer ' + KEY, 'Tus-Resumable': '1.0.0',
+        'Content-Type': 'application/offset+octet-stream', 'Upload-Length': str(len(data)),
+        'Upload-Metadata': md}, data)
+    if st not in (200, 201): raise RuntimeError(f'upload of {path} failed: HTTP {st} {body[:200]}')
+    a = json.loads(body)
+    aid, kind = a['id'], a.get('type', 'image')
+    for wait in (0, 5, 10, 20, 40, 60):
+        if a.get('status', 'ready') == 'ready': break
+        time.sleep(wait)
+        r = gql('query($i:AssetsInput!){assets(input:$i){edges{node{id status type}}}}', {'i': {'organizationId': ORG, 'ids': [aid]}})
+        try: a = r['data']['assets']['edges'][0]['node']
+        except Exception: pass
+    if a.get('status', 'ready') != 'ready': raise RuntimeError(f'asset {aid} not ready: {a.get("status")}')
+    state['assets'][path] = {'id': aid, 'type': kind}
+    return state['assets'][path]
+
+CREATE = '''mutation($i: CreatePostInput!){createPost(input:$i){__typename
+ ... on PostActionSuccess{post{id status dueAt}} ... on MutationError{message}}}'''
+
+def create(item, ch, assets, with_topic):
+    inp = {'channelId': CH[ch], 'text': item['text'], 'schedulingType': 'automatic', 'mode': 'customScheduled',
+           'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
+           'assets': [{('video' if a['type'] == 'video' else 'image'): {'id': a['id']}} for a in assets]}
+    if ch == 'threads' and with_topic:
+        inp['metadata'] = {'threads': {'type': 'post', 'topic': item.get('threads_topic', 'AI Threads')}}
+    return gql(CREATE, {'i': inp})
+
+def check(items):
+    ok = True
+    for it in items:
+        for ch in it['channels']:
+            if len(it['text']) > MAXLEN[ch]: problems.append(f"{it['id']}: text too long for {ch} ({len(it['text'])})"); ok = False
+        for m in it['media']:
+            if not os.path.exists(m): problems.append(f"{it['id']}: missing file {m}"); ok = False
+    return ok
+
+def main():
+    q, state = load(Q), load(S)
+    items = q['items']
+    check(items)
+    if DRY:
+        print('items:', len(items), 'problems:', problems or 'none'); return 1 if problems else 0
+    if not KEY: print('BUFFER_API_KEY is not set'); return 1
+    for it in items:
+        due = parse(it['due'])
+        pending = [c for c in it['channels'] if f"{it['id']}|{c}" not in state['done']]
+        if not pending: continue
+        if due <= now() + dt.timedelta(minutes=5):
+            problems.append(f"{it['id']}: due time {it['due']} has passed and it was never posted (post it by hand or move the date)"); continue
+        if due > now() + dt.timedelta(days=WINDOW_DAYS): continue
+        try:
+            assets = [upload(m, state) for m in it['media']]
+        except Exception as e:
+            problems.append(f"{it['id']}: {e}"); save(S, state); continue
+        for ch in pending:
+            r = create(it, ch, assets, True)
+            res = (r.get('data') or {}).get('createPost') or {}
+            if res.get('__typename') == 'PostActionSuccess':
+                state['done'][f"{it['id']}|{ch}"] = res['post']['id']; state['log'].append(f"{now().isoformat()} posted {it['id']} {ch}")
+            else:
+                msg = res.get('message') or json.dumps(r.get('errors') or r)[:300]
+                if ch == 'threads' and 'topic' in msg.lower():
+                    r = create(it, ch, assets, False); res = (r.get('data') or {}).get('createPost') or {}
+                    if res.get('__typename') == 'PostActionSuccess':
+                        state['done'][f"{it['id']}|{ch}"] = res['post']['id']
+                        notes.append(f"{it['id']} on Threads was scheduled WITHOUT the AI Threads topic ({msg})"); continue
+                if 'limit' in msg.lower():
+                    notes.append(f"{it['id']} {ch}: Buffer limit reached, will retry next run")
+                else:
+                    problems.append(f"{it['id']} {ch}: {msg}")
+            save(S, state)
+    state['log'] = state['log'][-50:]
+    save(S, state)
+    left = [f"{i['id']}|{c}" for i in items for c in i['channels'] if f"{i['id']}|{c}" not in state['done']]
+    summary = {'problems': problems, 'notes': notes, 'still_waiting': left}
+    json.dump(summary, open('queue/last_run.json', 'w'), indent=1)
+    print(json.dumps(summary, indent=1))
+    return 1 if problems else 0
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -1,0 +1,43 @@
+name: Post queue to Buffer
+on:
+  schedule:
+    - cron: '30 6 * * *'
+    - cron: '30 18 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: post-queue
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the queue files
+        run: python3 tools/post_queue.py --dry-run
+      - name: Post what is due
+        id: run
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 tools/post_queue.py
+        continue-on-error: true
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "queue-bot"
+          git config user.email "queue-bot@users.noreply.github.com"
+          git add queue/state.json queue/last_run.json || true
+          git diff --cached --quiet || (git commit -m "Queue state update" && git pull --rebase -q && git push -q)
+      - name: Tell Abyan if something needs attention
+        if: steps.run.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          body="The post queue needs attention. Details:\n\n$(cat queue/last_run.json 2>/dev/null || echo 'The run crashed before writing a report, open the run log.')\n\nRun: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          gh issue create --title "Post queue needs attention ($(date -u +%F))" --body "$(printf "$body")" || true
+      - name: Fail the run if needed
+        if: steps.run.outcome == 'failure'
+        run: exit 1
