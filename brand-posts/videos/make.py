@@ -52,7 +52,7 @@ SENT[5] = ["A chatbot agreed to sell a new Chevrolet Tahoe for 1 dollar.",
 
 VIOLET = '#6D28D9'
 def big(num, rest, fs=34):
-    return f'<b style="color:{VIOLET};font-size:104px;line-height:1.05;letter-spacing:-2px">{num}</b><br><span style="font-size:{fs}px;color:#0F1419">{rest}</span>'
+    return f'<b class="cnt" data-t="{num}" style="color:{VIOLET};font-size:104px;line-height:1.05;letter-spacing:-2px">{num}</b><br><span style="font-size:{fs}px;color:#0F1419">{rest}</span>'
 def lead(a, b, fs=38):
     return f'<b style="color:{VIOLET}">{a}</b> <span style="font-size:{fs}px">{b}</span>'
 
@@ -68,7 +68,7 @@ BEATS[1] = [
  (0, 0, [C('Better translated titles lifted eBay exports by 10.9%.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
  (1, 2, [C('A shopper in Mexico cannot read the title.', y=235, s=1),
          C('They scroll on. The seller never finds out.', y=485, s=2)]),
- (3, 3, [C(big('10.9%', 'more US exports to Latin America'), y=360, w=760, fs=36)]),
+ (3, 3, [C(big('10.9%', 'more US exports to Latin America'), x=400, y=360, w=640, fs=34)]),
  (4, 5, [C('The words are part of the product.', y=230, s=4),
          AG('Listing Agent', '@listingagent', lead('3 new listings translated', '<br><span style="font-size:28px;color:#536471">Title, description, tags</span>'), y=485, s=5, w=620)]),
  (6, 6, [C(lead('1', 'Start with your best sellers'), y=235, s=6, fs=40),
@@ -77,7 +77,7 @@ BEATS[1] = [
 ]
 BEATS[2] = [
  (0, 0, [C('A chatbot lifted online sales by 16.3%. Before the sale, not after.', y=330, w=900, fs=48, k='hook', dx=-1.5)]),
- (1, 1, [C('A shopper has one question. Nobody answers. They leave.', y=360, fs=42)]),
+ (1, 1, [C('A shopper has one question. Nobody answers. They leave.', x=370, y=360, w=600, fs=40)]),
  (2, 3, [C(lead('Field experiments', '2023 and 2024, one large online retail platform'), y=200, s=2, fs=34),
          C(big('21.7%', 'more shoppers bought'), y=490, s=3, w=640, fs=34)]),
  (4, 5, [C('The comparison group had no live support.', y=225, s=4),
@@ -88,7 +88,7 @@ BEATS[2] = [
 ]
 BEATS[3] = [
  (0, 0, [C('AI voice interviews led to 12% more job offers.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
- (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 30), y=360, w=800)]),
+ (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 28), x=385, y=360, w=640)]),
  (2, 2, [C('Randomly given one of three:<br>' + lead('1', 'An AI voice agent', 36) + '<br>' + lead('2', 'A human recruiter', 36) + '<br>' + lead('3', 'A choice', 36), y=360, fs=34, w=760)]),
  (3, 3, [C(big('18%', 'more likely to start the job'), y=232, w=640, fs=34),
          C('Recruiters still made the hiring decisions.', y=520, w=760, fs=34, dx=3.6)]),
@@ -103,7 +103,7 @@ BEATS[4] = [
          AG('Ad Agent', '@adagent', lead('3 versions drafted', '<br><span style="font-size:28px;color:#536471">For a person to check</span>'), y=485, w=600, dx=1.2)]),
  (2, 2, [C(lead('Text quality:', 'higher with the AI agent'), y=235, fs=38, s=2),
          C(lead('Images:', 'better from human pairs'), y=485, fs=38, s=2, dx=2.6)]),
- (3, 3, [C(lead('Live ad tests:', 'overall results similar'), y=360, fs=42)]),
+ (3, 3, [C(lead('Live ad tests:', 'overall results similar'), x=385, y=360, w=620, fs=38)]),
  (4, 4, [AG('Ad Agent', '@adagent', lead('Headlines drafted', '<br><span style="font-size:28px;color:#536471">You check them before they go out</span>'), y=360, w=700)]),
  (5, 5, [C(lead('Agent:', 'first versions of the text'), y=235, fs=40),
          C(lead('Person:', 'the images'), y=485, fs=40, dx=1.8)]),
@@ -111,7 +111,7 @@ BEATS[4] = [
 ]
 BEATS[5] = [
  (0, 0, [C('A chatbot agreed to sell a new Tahoe for $1.', y=330, w=860, fs=52, k='hook', dx=-1.5)]),
- (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), y=360, fs=38, w=820)]),
+ (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=385, y=360, fs=36, w=640)]),
  (2, 2, [C('A visitor told it to agree with everything.', y=235, fs=38),
          AG('Dealer Chatbot', '@dealerchatbot', lead('Agreed.', '<span style="font-size:30px">A new Tahoe for $1.</span>'), y=485, w=640, dx=2.4)]),
  (3, 3, [C(lead('Never honoured.', 'No car was sold.'), y=360, fs=44)]),
@@ -122,6 +122,14 @@ BEATS[5] = [
  (8, 8, [C(lead('The catch:', 'a prank on one bot.'), y=360, fs=44)]),
 ]
 
+
+# extra motion graphics per video: beat index -> list of dict(type, x, y, d)
+GFX = {1: {}, 2: {}, 3: {}, 4: {}, 5: {}}
+GFX[1][2] = [dict(type='bars', x=985, y=360, d=0.6, v=10.9, a='Before', b='Better titles')]
+GFX[2][1] = [dict(type='chat', x=985, y=360, d=0.5)]
+GFX[3][1] = [dict(type='dots', x=985, y=360, d=0.9, n=70)]
+GFX[4][3] = [dict(type='bars', x=985, y=360, d=0.5, v=0, a='AI agent pairs', b='Human pairs', mode='equal')]
+GFX[5][1] = [dict(type='dealer', x=985, y=360, d=0.6)]
 
 def speech_boundaries(vid):
     """sentence start times, speech end"""
@@ -181,6 +189,7 @@ def build_spec(vid):
         beats.append(dict(a=a, b=min(b, B[n - 1] - 0.05), cards=cs))
     end = dict(q=SENT[vid][-1], a=B[n - 1] - 0.15, t0=max(B[n - 1] + 1.4, last - 1.0), t1=last - 0.1)
     D = last
+    for bi, g in GFX[vid].items(): beats[bi]['gfx'] = g
     spec = dict(vid=vid, D=D, dur=D + 2.4, beats=beats, end=end, B=B)
     return spec
 
@@ -208,6 +217,73 @@ SPEC.beats.forEach((bt,bi)=>{
   });
 });
 function plainOf(h){const d=document.createElement('div');d.innerHTML=h;return d.textContent}
+
+/* ---------- extra motion graphics ---------- */
+const FX=document.createElement('div');FX.className='abs';FX.style.cssText='left:0;top:0;width:1280px;height:720px';
+document.getElementById('stage').insertBefore(FX,$('s1'));
+const SPH=[[110,130,190,0],[1170,170,150,1.7],[1130,600,210,3.1],[150,610,130,4.4],[640,60,90,2.2],[760,670,110,5.3]].map(([x,y,z,ph])=>{
+  const d=document.createElement('div');d.className='abs';
+  d.style.cssText=`width:${z}px;height:${z}px;border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.75),rgba(190,175,255,.22) 48%,rgba(109,40,217,.16) 100%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55),inset -8px -12px 26px rgba(109,40,217,.22),0 18px 40px rgba(70,50,160,.18)`;
+  FX.appendChild(d);return {d,x,y,z,ph}});
+const RINGS=[[320,80,520,0.5],[980,640,420,2.1]].map(([x,y,z,ph])=>{
+  const d=document.createElement('div');d.className='abs';
+  d.style.cssText=`width:${z}px;height:${z}px;border-radius:50%;border:2px solid rgba(255,255,255,.55);box-shadow:0 0 30px rgba(255,255,255,.25)`;
+  FX.appendChild(d);return {d,x,y,z,ph}});
+const OTX=(sz,tilt)=>`<div style="position:absolute;left:0;top:0;width:${sz}px;height:${sz}px;border-radius:50%;border:3px solid rgba(255,255,255,.9);box-shadow:0 0 30px rgba(255,255,255,.5),inset 0 0 30px rgba(255,255,255,.25)"><div class="dot" style="position:absolute;left:50%;top:-14px;margin-left:-14px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#b9a2ff 60%,#6D28D9);box-shadow:0 0 18px rgba(109,40,217,.8)"></div><div class="dot" style="position:absolute;left:50%;bottom:-10px;margin-left:-10px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 0 14px rgba(255,255,255,.9)"></div></div>`;
+SPEC.beats.forEach((bt,bi)=>{
+  if(bi==0)return;
+  const o=document.createElement('div');o.className='abs';o.style.cssText='left:0;top:0;width:1280px;height:720px;perspective:1100px;pointer-events:none';
+  const sz=[720,620,820,660,760][bi%5];
+  o.innerHTML=`<div class="orb" style="position:absolute;left:${640-sz/2}px;top:${360-sz/2}px;width:${sz}px;height:${sz}px;transform-style:preserve-3d">${OTX(sz)}</div><div class="orb2" style="position:absolute;left:${640-sz*.4}px;top:${360-sz*.4}px;width:${sz*.8}px;height:${sz*.8}px;transform-style:preserve-3d">${OTX(sz*.8)}</div>`;
+  bt.sc.insertBefore(o,bt.sc.firstChild);bt.orb=o;
+  // catch ripples
+  const c0=bt.cards[0];
+  if(c0&&/The catch/.test(c0.text)){
+    bt.rip=[0,1].map(()=>{const r=document.createElement('div');r.className='abs';r.style.cssText='border:3px solid rgba(255,255,255,.8);border-radius:34px;box-shadow:0 0 30px rgba(255,255,255,.4)';bt.sc.insertBefore(r,bt.sc.firstChild);return r});
+  }
+  // gfx cards
+  bt.gfxEls=(bt.gfx||[]).map(g=>{
+    let h='';
+    const base='class="card" style="border-radius:28px;font-family:\'Liberation Sans\',Arial,sans-serif;';
+    if(g.type=='bars'){
+      const eq=g.mode=='equal';
+      h=`<div ${base}width:380px;height:360px">${eq?'':`<div class="bv" style="position:absolute;left:0;right:0;top:20px;text-align:center;font-size:44px;font-weight:700;color:#6D28D9">+0%</div>`}
+      <div style="position:absolute;left:46px;bottom:62px;width:110px;height:0;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#d7d4e6,#b4b0cc)" class="b1"></div>
+      <div style="position:absolute;right:46px;bottom:62px;width:110px;height:0;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#8b5cf6,#6D28D9);box-shadow:0 0 26px rgba(109,40,217,.5)" class="b2"></div>
+      <div style="position:absolute;left:20px;width:160px;bottom:22px;text-align:center;font-size:20px;font-weight:600;color:#536471">${g.a}</div>
+      <div style="position:absolute;right:20px;width:160px;bottom:22px;text-align:center;font-size:20px;font-weight:600;color:#6D28D9">${g.b}</div></div>`;
+    }else if(g.type=='dots'){
+      let d='';for(let i=0;i<g.n;i++)d+=`<div class="dt" style="width:18px;height:18px;border-radius:50%;background:#d7d4e6"></div>`;
+      h=`<div ${base}width:380px;height:360px;padding:34px 30px"><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:9px;justify-items:center">${d}</div><div style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:22px;font-weight:600;color:#536471">1 dot = 1,000 applicants</div></div>`;
+    }else if(g.type=='chat'){
+      h=`<div ${base}width:380px;height:360px;padding:30px"><div style="display:flex;gap:12px;align-items:flex-start"><div style="width:44px;height:44px;border-radius:50%;background:#d7d4e6;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700;color:#536471;font-size:22px">S</div><div class="q" style="background:#efe9ff;border-radius:22px 22px 22px 6px;padding:18px 22px;font-size:34px;font-weight:700;color:#6D28D9">?</div></div>
+      <div class="wt" style="margin-top:46px;margin-left:56px;display:inline-flex;gap:9px;background:#f1f0f7;border-radius:22px;padding:16px 20px"><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#9a96b8;display:block"></i></div>
+      <div class="lv" style="position:absolute;left:30px;right:30px;bottom:34px;text-align:center;font-size:26px;font-weight:700;color:#536471;opacity:0">Shopper leaves</div></div>`;
+    }else if(g.type=='dealer'){
+      h=`<div ${base}width:380px;height:360px;padding:0;overflow:hidden"><div style="height:44px;background:#efecf8;display:flex;align-items:center;gap:8px;padding:0 16px"><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><i style="width:12px;height:12px;border-radius:50%;background:#c9c6e0;display:block"></i><div style="flex:1;height:18px;border-radius:9px;background:#fff;margin-left:10px"></div></div>
+      <div style="padding:22px"><div style="height:120px;border-radius:14px;background:linear-gradient(135deg,#d7d4e6,#efe9ff)"></div><div style="height:14px;width:70%;border-radius:7px;background:#d7d4e6;margin-top:22px"></div><div style="height:14px;width:48%;border-radius:7px;background:#e6e3f1;margin-top:12px"></div></div>
+      <div class="chb" style="position:absolute;right:20px;bottom:20px;width:68px;height:68px;border-radius:50%;background:linear-gradient(145deg,#8f63ee,#5a21c4);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 rgba(109,40,217,.5)"><svg width="38" height="38" viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="17" rx="6" fill="#fff"/><circle cx="11.5" cy="16" r="2.6" fill="#5a21c4"/><circle cx="20.5" cy="16" r="2.6" fill="#5a21c4"/></svg></div></div>`;
+    }
+    const el=mk(bt.sc,h);el._g=g;return el;
+  });
+  // agent flow line
+  if(bt.cards.length==2&&bt.cards.some(c=>c.k=='ag')){
+    const l=document.createElement('div');l.className='abs';l.style.cssText='width:6px;height:0;border-radius:3px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.95) 0 10px,transparent 10px 20px);box-shadow:0 0 14px rgba(255,255,255,.7)';
+    const p=document.createElement('div');p.className='abs';p.style.cssText='width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#b9a2ff 60%,#6D28D9);box-shadow:0 0 22px rgba(109,40,217,.9)';
+    bt.sc.appendChild(l);bt.sc.appendChild(p);bt.flow=[l,p];
+  }
+  // list check badges
+  bt.chk=[];
+  bt.cards.forEach((c,ci)=>{
+    if(/^<b style="color:#6D28D9">[12]<\/b>/.test(c.text)||/^Agent:|^Person:/.test(plainOf(c.text))){
+      const b=document.createElement('div');b.className='abs';
+      b.style.cssText='width:56px;height:56px;border-radius:50%;background:linear-gradient(145deg,#8f63ee,#5a21c4);box-shadow:0 0 24px rgba(109,40,217,.55),inset 0 0 0 2px rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center';
+      b.innerHTML='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+      bt.sc.appendChild(b);bt.chk.push([b,ci]);
+    }
+  });
+});
+const fmtN=(v,dec,comma)=>{let t=v.toFixed(dec);if(comma){const [a,b]=t.split('.');t=a.replace(/\B(?=(\d{3})+(?!\d))/g,',')+(b?'.'+b:'')}return t};
 // end card text
 const tl1=$('tl1'),tl2=$('tl2'),tl3=$('tl3');
 tl1.style.fontSize='46px';tl1.style.lineHeight='1.2';
@@ -229,6 +305,10 @@ function render(t){
  topo($('tw1'),t,0,1,.3*(.5+.5*Math.sin(t*.55))*(1-wEnd));
  topo($('tw2'),t,2.1,1.3,.3*(.5+.5*Math.cos(t*.55))*(1-wEnd));
  topo($('tv'),t,4.0,.8,(.12+.3*wPale+.4*wEnd));
+
+ SPH.forEach((o,i)=>{const dx=40*Math.sin(t*.5+o.ph),dy=34*Math.cos(t*.42+o.ph*1.3),sc=1+.08*Math.sin(t*.7+o.ph);
+   o.d.style.transform=`translate(${o.x-o.z/2+dx}px,${o.y-o.z/2+dy}px) scale(${sc})`;o.d.style.opacity=(.85*(1-wEnd)*eo(prog(t,2.7,3.4)))});
+ RINGS.forEach((o,i)=>{const sp=t*10*(i?-1:1);o.d.style.transform=`translate(${o.x-o.z/2}px,${o.y-o.z/2}px) rotateX(${68+10*Math.sin(t*.4+o.ph)}deg) rotateZ(${sp}deg)`;o.d.style.opacity=.6*(1-wEnd)*eo(prog(t,2.7,3.4))});
  $('dim').style.opacity=0;
  const nb=SPEC.beats.length;
  SPEC.beats.forEach((bt,bi)=>{
@@ -245,6 +325,41 @@ function render(t){
      if(c.typed){const p=prog(t,st+.15,st+Math.max(1.2,SPEC.B[1]-st-.4));const txt=plainOf(c.text);const n=Math.floor(p*txt.length);
        el.querySelector('.ta').textContent=txt.slice(0,n);el.querySelector('.tb').textContent=txt.slice(n);}
    });
+
+   /* tilt + count-up */
+   bt.els.forEach((el,ci)=>{
+     const c=el._c;const st=bt.a+c.d;
+     const ry=9*Math.sin(t*.8+ci*1.9+bi),rx=4.5*Math.cos(t*.65+ci*1.3);
+     el.style.transform+=` perspective(1000px) rotateY(${ry}deg) rotateX(${rx}deg)`;
+     el.querySelectorAll('.cnt').forEach(n=>{
+       if(!n._p){const m=n.dataset.t.match(/^([\d,]*\.?\d+)(.*)$/);n._p={v:parseFloat(m[1].replace(/,/g,'')),dec:(m[1].split('.')[1]||'').length,comma:m[1].includes(','),suf:m[2]}}
+       const p=eo(prog(t,st+.15,st+1.5));n.textContent=fmtN(n._p.v*p,n._p.dec,n._p.comma)+n._p.suf});
+   });
+   if(bt.orb){const sp=t*14;
+     bt.orb.querySelector('.orb').style.transform=`rotateX(72deg) rotateZ(${sp}deg)`;
+     bt.orb.querySelector('.orb2').style.transform=`rotateX(64deg) rotateY(${18}deg) rotateZ(${-sp*1.3}deg)`;
+     bt.orb.style.opacity=.9*eo(prog(t,bt.a,bt.a+.8))}
+   if(bt.rip){bt.rip.forEach((r,ri)=>{const e=bt.els[0];const ph=((t*.7+ri*.5)%1);
+     r.style.width=(e._w)+'px';r.style.height=(e._h)+'px';r.style.borderRadius='34px';
+     P(r,e._c.x,e._c.y,{s:1+.32*ph,o:.7*(1-ph)*eo(prog(t,bt.a+.5,bt.a+1))})})}
+   (bt.gfxEls||[]).forEach(el=>{const g=el._g;const st=bt.a+g.d;const q=pop(t,st,.55);
+     P(el,g.x+(1-eo(q.p))*30,g.y,{s:q.s,o:q.o,b:q.b});
+     el.style.transform+=` perspective(1000px) rotateY(${-9*Math.sin(t*.8+bi)}deg) rotateX(${4*Math.cos(t*.7)}deg)`;
+     const lt=t-st;
+     if(g.type=='bars'){const p=eo(prog(lt,.3,1.5));const eq=g.mode=='equal';const hA=190,hB=eq?190:190*(1+g.v/100);
+       el.querySelector('.b1').style.height=(hA*p)+'px';el.querySelector('.b2').style.height=(hB*p)+'px';
+       if(!eq)el.querySelector('.bv').textContent='+'+(g.v*p).toFixed(1)+'%'}
+     if(g.type=='dots'){const ds=el.querySelectorAll('.dt');ds.forEach((d,i)=>{const on=lt>.3+i*.035;d.style.background=on?'linear-gradient(145deg,#8f63ee,#6D28D9)':'#d7d4e6';d.style.boxShadow=on?'0 0 10px rgba(109,40,217,.5)':'none'})}
+     if(g.type=='chat'){const dd=el.querySelectorAll('.wt i');dd.forEach((d,i)=>{d.style.transform=`translateY(${-6*Math.max(0,Math.sin(lt*7-i*.9))}px)`});
+       const leave=eo(prog(lt,3.2,4.0));el.querySelector('.wt').style.opacity=1-leave;el.querySelector('.lv').style.opacity=leave}
+     if(g.type=='dealer'){const pl=(lt*1.2)%1;el.querySelector('.chb').style.boxShadow=`0 0 0 ${pl*26}px rgba(109,40,217,${.5*(1-pl)})`}
+   });
+   if(bt.flow){const e0=bt.els[0],e1=bt.els[1];const y0=e0._c.y+e0._h/2*0+e0._h/2,y1=e1._c.y-e1._h/2;
+     const top=y0,bot=y1;if(bot-top>8){const lp=eo(prog(t,bt.a+.9,bt.a+1.6));
+       bt.flow[0].style.opacity=lp;P(bt.flow[0],640,(top+bot)/2,{s:1,o:lp});bt.flow[0].style.height=(bot-top)+'px';bt.flow[0]._h=bot-top;
+       const pp=((t*.9)%1);bt.flow[1].style.opacity=lp;P(bt.flow[1],640,top+(bot-top)*pp,{s:1,o:lp*Math.sin(Math.PI*pp)})}}
+   (bt.chk||[]).forEach(([b,ci])=>{const e=bt.els[ci],c=e._c;const q=pop(t,bt.a+c.d+.7,.45);
+     P(b,c.x+e._w/2+46,c.y,{s:q.s,o:q.o,b:0})});
    bt.sc.style.transform=`scale(${1+.04*prog(t,bt.a,bt.b)})`;
  });
  /* ---- end card ---- */
