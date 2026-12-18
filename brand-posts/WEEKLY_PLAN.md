@@ -25,3 +25,6 @@
 ## Never stall on approvals (Abyan, 18 Dec 2026)
 - Runs must be fully automatic. If a research step or connector asks for approval and Abyan does not reply, skip that step and use WebSearch or WebFetch instead. Never wait on an approval prompt.
 - The only thing that waits for Abyan is the Friday video approval, and that never blocks the Saturday top-up.
+
+## Trends step (Abyan, 18 Dec 2026)
+- Every Saturday the task scrapes X, LinkedIn, Threads and Instagram with the Monid connector (spend under $0.05, skip if balance under $0.25), writes brand-posts/TRENDS.md, then writes all new captions around those themes. Verify any statistic with the original source before using it.
