@@ -68,7 +68,7 @@ BEATS[1] = [
  (0, 0, [C('Better translated titles lifted eBay exports by 10.9%.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
  (1, 2, [C('A shopper in Mexico cannot read the title.', y=235, s=1),
          C('They scroll on. The seller never finds out.', y=485, s=2)]),
- (3, 3, [C(big('10.9%', 'more US exports to Latin America'), x=400, y=360, w=640, fs=34)]),
+ (3, 3, [C(big('10.9%', 'more US exports to Latin America'), x=408, y=360, w=640, fs=34)]),
  (4, 5, [C('The words are part of the product.', y=230, s=4),
          AG('Listing Agent', '@listingagent', lead('3 new listings translated', '<br><span style="font-size:28px;color:#536471">Title, description, tags</span>'), y=485, s=5, w=620)]),
  (6, 6, [C(lead('1', 'Start with your best sellers'), y=235, s=6, fs=40),
@@ -77,7 +77,7 @@ BEATS[1] = [
 ]
 BEATS[2] = [
  (0, 0, [C('A chatbot lifted online sales by 16.3%. Before the sale, not after.', y=330, w=900, fs=48, k='hook', dx=-1.5)]),
- (1, 1, [C('A shopper has one question. Nobody answers. They leave.', x=370, y=360, w=600, fs=40)]),
+ (1, 1, [C('A shopper has one question. Nobody answers. They leave.', x=395, y=360, w=600, fs=40)]),
  (2, 3, [C(lead('Field experiments', '2023 and 2024, one large online retail platform'), y=200, s=2, fs=34),
          C(big('21.7%', 'more shoppers bought'), y=490, s=3, w=640, fs=34)]),
  (4, 5, [C('The comparison group had no live support.', y=225, s=4),
@@ -88,7 +88,7 @@ BEATS[2] = [
 ]
 BEATS[3] = [
  (0, 0, [C('AI voice interviews led to 12% more job offers.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
- (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 28), x=385, y=360, w=640)]),
+ (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 28), x=408, y=360, w=640)]),
  (2, 2, [C('Randomly given one of three:<br>' + lead('1', 'An AI voice agent', 36) + '<br>' + lead('2', 'A human recruiter', 36) + '<br>' + lead('3', 'A choice', 36), y=360, fs=34, w=760)]),
  (3, 3, [C(big('18%', 'more likely to start the job'), y=232, w=640, fs=34),
          C('Recruiters still made the hiring decisions.', y=520, w=760, fs=34, dx=3.6)]),
@@ -103,7 +103,7 @@ BEATS[4] = [
          AG('Ad Agent', '@adagent', lead('3 versions drafted', '<br><span style="font-size:28px;color:#536471">For a person to check</span>'), y=485, w=600, dx=1.2)]),
  (2, 2, [C(lead('Text quality:', 'higher with the AI agent'), y=235, fs=38, s=2),
          C(lead('Images:', 'better from human pairs'), y=485, fs=38, s=2, dx=2.6)]),
- (3, 3, [C(lead('Live ad tests:', 'overall results similar'), x=385, y=360, w=620, fs=38)]),
+ (3, 3, [C(lead('Live ad tests:', 'overall results similar'), x=408, y=360, w=620, fs=38)]),
  (4, 4, [AG('Ad Agent', '@adagent', lead('Headlines drafted', '<br><span style="font-size:28px;color:#536471">You check them before they go out</span>'), y=360, w=700)]),
  (5, 5, [C(lead('Agent:', 'first versions of the text'), y=235, fs=40),
          C(lead('Person:', 'the images'), y=485, fs=40, dx=1.8)]),
@@ -111,7 +111,7 @@ BEATS[4] = [
 ]
 BEATS[5] = [
  (0, 0, [C('A chatbot agreed to sell a new Tahoe for $1.', y=330, w=860, fs=52, k='hook', dx=-1.5)]),
- (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=385, y=360, fs=36, w=640)]),
+ (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=415, y=360, fs=36, w=610)]),
  (2, 2, [C('A visitor told it to agree with everything.', y=235, fs=38),
          AG('Dealer Chatbot', '@dealerchatbot', lead('Agreed.', '<span style="font-size:30px">A new Tahoe for $1.</span>'), y=485, w=640, dx=2.4)]),
  (3, 3, [C(lead('Never honoured.', 'No car was sold.'), y=360, fs=44)]),
@@ -329,7 +329,7 @@ function render(t){
    /* tilt + count-up */
    bt.els.forEach((el,ci)=>{
      const c=el._c;const st=bt.a+c.d;
-     const ry=9*Math.sin(t*.8+ci*1.9+bi),rx=4.5*Math.cos(t*.65+ci*1.3);
+     const ry=6*Math.sin(t*.8+ci*1.9+bi),rx=4.5*Math.cos(t*.65+ci*1.3);
      el.style.transform+=` perspective(1000px) rotateY(${ry}deg) rotateX(${rx}deg)`;
      el.querySelectorAll('.cnt').forEach(n=>{
        if(!n._p){const m=n.dataset.t.match(/^([\d,]*\.?\d+)(.*)$/);n._p={v:parseFloat(m[1].replace(/,/g,'')),dec:(m[1].split('.')[1]||'').length,comma:m[1].includes(','),suf:m[2]}}
@@ -344,7 +344,7 @@ function render(t){
      P(r,e._c.x,e._c.y,{s:1+.32*ph,o:.7*(1-ph)*eo(prog(t,bt.a+.5,bt.a+1))})})}
    (bt.gfxEls||[]).forEach(el=>{const g=el._g;const st=bt.a+g.d;const q=pop(t,st,.55);
      P(el,g.x+(1-eo(q.p))*30,g.y,{s:q.s,o:q.o,b:q.b});
-     el.style.transform+=` perspective(1000px) rotateY(${-9*Math.sin(t*.8+bi)}deg) rotateX(${4*Math.cos(t*.7)}deg)`;
+     el.style.transform+=` perspective(1000px) rotateY(${-6*Math.sin(t*.8+bi)}deg) rotateX(${4*Math.cos(t*.7)}deg)`;
      const lt=t-st;
      if(g.type=='bars'){const p=eo(prog(lt,.3,1.5));const eq=g.mode=='equal';const hA=190,hB=eq?190:190*(1+g.v/100);
        el.querySelector('.b1').style.height=(hA*p)+'px';el.querySelector('.b2').style.height=(hB*p)+'px';
