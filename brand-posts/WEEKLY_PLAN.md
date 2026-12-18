@@ -21,3 +21,7 @@
 - Buffer cap is 10 scheduled posts per channel. Never fill it. Always leave at least 3 free slots per channel so the GitHub queue has room.
 - GitHub (post-queue.yml) tries to post the stored items first. Only if it fails (issue opened or problems in queue/last_run.json) does Abyan come back to Claude. Claude does not fill Buffer to cover for it.
 - Quote 03 for Mon 28 is not made now. The Saturday task decides it as part of the top-up.
+
+## Never stall on approvals (Abyan, 18 Dec 2026)
+- Runs must be fully automatic. If a research step or connector asks for approval and Abyan does not reply, skip that step and use WebSearch or WebFetch instead. Never wait on an approval prompt.
+- The only thing that waits for Abyan is the Friday video approval, and that never blocks the Saturday top-up.
