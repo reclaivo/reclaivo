@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Posts the items in queue/queue.json to Buffer (X and Threads) as scheduled posts.
+"""Posts the items in queue/queue.json to Buffer (X, Threads and LinkedIn) as scheduled posts.
 Safe to run any number of times: finished items are recorded in queue/state.json and never posted twice.
 Python standard library only. Exit code 1 if anything needs attention (the workflow then opens a GitHub issue)."""
 import base64, json, os, sys, time, urllib.request, urllib.error, datetime as dt, mimetypes
@@ -8,9 +8,9 @@ API = os.environ.get('BUFFER_API_URL', 'https://api.buffer.com')
 UPLOAD = os.environ.get('BUFFER_UPLOAD_URL', 'https://uploads.buffer.com')
 KEY = os.environ.get('BUFFER_API_KEY', '')
 ORG = '6b171d3190b1909f40092dbd'
-CH = {'twitter': '6b171d525ead0a865d4b8992', 'threads': '6b1b45745ead0a865d8c9573'}
+CH = {'twitter': '6b171d525ead0a865d4b8992', 'threads': '6b1b45745ead0a865d8c9573', 'linkedin': '6b171d745ead0a865d4b8aaf'}
 WINDOW_DAYS = int(os.environ.get('WINDOW_DAYS', '10'))   # only post items due within this many days
-MAXLEN = {'twitter': 280, 'threads': 500}
+MAXLEN = {'twitter': 280, 'threads': 500, 'linkedin': 3000}
 Q, S = 'queue/queue.json', 'queue/state.json'
 DRY = '--dry-run' in sys.argv
 problems, notes = [], []
@@ -63,6 +63,7 @@ def upload(path, state):
         try: a = r['data']['assets']['edges'][0]['node']
         except Exception: pass
     if a.get('status', 'ready') != 'ready': raise RuntimeError(f'asset {aid} not ready: {a.get("status")}')
+    if path.lower().endswith('.pdf'): kind = 'document'
     state['assets'][path] = {'id': aid, 'type': kind}
     return state['assets'][path]
 
@@ -72,7 +73,7 @@ CREATE = '''mutation($i: CreatePostInput!){createPost(input:$i){__typename
 def create(item, ch, assets, with_topic):
     inp = {'channelId': CH[ch], 'text': item['text'], 'schedulingType': 'automatic', 'mode': 'customScheduled',
            'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
-           'assets': [{('video' if a['type'] == 'video' else 'image'): {'id': a['id']}} for a in assets]}
+           'assets': [({'document': {'id': a['id'], 'title': item.get('doc_title', 'Slides')}} if a['type'] == 'document' else {('video' if a['type'] == 'video' else 'image'): {'id': a['id']}}) for a in assets]}
     if ch == 'threads' and with_topic:
         inp['metadata'] = {'threads': {'type': 'post', 'topic': item.get('threads_topic', 'AI Threads')}}
     return gql(CREATE, {'i': inp})

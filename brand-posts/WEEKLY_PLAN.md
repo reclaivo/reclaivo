@@ -28,3 +28,7 @@
 
 ## Trends step (Abyan, 18 Dec 2026)
 - Every Saturday the task scrapes X, LinkedIn, Threads and Instagram with the Monid connector (spend under $0.05, skip if balance under $0.25), writes brand-posts/TRENDS.md, then writes all new captions around those themes. Verify any statistic with the original source before using it.
+
+## LinkedIn in the queue (Abyan, 18 Dec 2026)
+- queue/queue.json items may now use channel "linkedin" (text up to 3000 chars, media can be a PDF carousel, image or video; add "doc_title" for PDFs). The workflow posts them the same way as X and Threads. LinkedIn is not yet verified against the real API, so the first LinkedIn item is a test: check last_run.json.
+- Monid credits can be used fully. Skip scraping only when Monid has no credit left or a run is blocked.
