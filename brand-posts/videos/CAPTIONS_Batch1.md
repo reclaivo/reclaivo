@@ -2,7 +2,7 @@
 
 ## Video 1
 
-### LinkedIn (794 characters)
+### LinkedIn (characters see below)
 
 Better translated product titles lifted eBay exports by 10.9%.
 
@@ -12,19 +12,19 @@ Translating every listing by hand takes hours, so I would use a tool that transl
 
 The catch is that this was one huge marketplace, so a small shop may see less.
 
-Lesson: if you sell in another language, the translation is part of the product, not an extra.
+Lesson learned? If you sell in another language, the translation is part of the product, not an extra.
 
 I made a short explainer on the study, the fix and the catch. Which language would you add first?
 
 #AIAutomation #AIAgents #SmallBusiness
 
-### X and Threads (267 characters)
+### X and Threads (characters see below)
 
-Better translated titles lifted eBay exports by 10.9%. A shopper in Mexico cannot read your title, so they scroll on and you never know. Lesson: in another language, the translation is part of the product. I made a short explainer. Which language would you add first?
+Better translated titles lifted eBay exports by 10.9%. A shopper in Mexico cannot read your title, so they scroll on and you never know. Lesson learned? In another language, the translation is part of the product. I made a short explainer. Which language would you add first?
 
 ## Video 2
 
-### LinkedIn (773 characters)
+### LinkedIn (characters see below)
 
 A chatbot lifted online sales by 16.3%. Not after the sale. Before it.
 
@@ -34,19 +34,19 @@ Answering the same questions all day is slow, so I would let a chatbot do it aro
 
 The catch is that the tests ran on one big platform.
 
-Lesson: the best time to help a customer is before they decide, not after.
+Lesson learned? The best time to help a customer is before they decide, not after.
 
 I made a short explainer on the study, the setup and the catch. Which question do customers ask you most?
 
 #AIAutomation #AIAgents #SmallBusiness
 
-### X and Threads (249 characters)
+### X and Threads (characters see below)
 
-A chatbot lifted online sales by 16.3%. Not after the sale. Before it. A shopper with one unanswered question simply leaves. Lesson: help the customer before they decide, not after. I made a short explainer. Which question do customers ask you most?
+A chatbot lifted online sales by 16.3%. Not after the sale. Before it. A shopper with one unanswered question simply leaves. Lesson learned? Help the customer before they decide, not after. I made a short explainer. Which question do customers ask you most?
 
 ## Video 3
 
-### LinkedIn (780 characters)
+### LinkedIn (characters see below)
 
 Interviews run by an AI voice agent led to 12% more job offers.
 
@@ -56,19 +56,19 @@ First conversations take many hours, so I would let an AI agent hold them, becau
 
 The catch is that this was high volume, entry level work.
 
-Lesson: let the agent hold the first conversation, and keep the final decision with a person.
+Lesson learned? Let the agent hold the first conversation, and keep the final decision with a person.
 
 I made a short explainer on the study, the fix and the catch. Which first conversation takes most of your time?
 
 #AIAutomation #AIAgents #SmallBusiness
 
-### X and Threads (273 characters)
+### X and Threads (characters see below)
 
-Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson: the agent holds the first conversation, a person makes the call. I made a short explainer. Which first conversation takes your time?
+Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson learned? The agent holds the first conversation, a person makes the call. I made a short explainer. Which first conversation takes your time?
 
 ## Video 4
 
-### LinkedIn (812 characters)
+### LinkedIn (characters see below)
 
 Workers paired with an AI agent made 50% more ads.
 
@@ -78,19 +78,19 @@ Writing ad variations is repetitive, so I would let an agent draft them while I 
 
 The catch is that the overall results were similar, so this saves time rather than winning more customers.
 
-Lesson: use an agent to make more drafts, and keep a person on the final call.
+Lesson learned? Use an agent to make more drafts, and keep a person on the final call.
 
 I made a short explainer on the study, the split and the catch. Which ad job do you put off the longest?
 
 #AIAutomation #AIAgents #SmallBusiness
 
-### X and Threads (252 characters)
+### X and Threads (characters see below)
 
-Workers paired with an AI agent made 50% more ads, in a study of 2,234 people. Text was better, human pairs made better images. Lesson: let the agent draft, keep a person on the final call. I made a short explainer. Which ad job do you put off longest?
+Workers paired with an AI agent made 50% more ads, in a study of 2,234 people. Text was better, human pairs made better images. Lesson learned? Let the agent draft, keep a person on the final call. I made a short explainer. Which ad job do you put off longest?
 
 ## Video 5
 
-### LinkedIn (796 characters)
+### LinkedIn (characters see below)
 
 A chatbot agreed to sell a new Chevrolet Tahoe for $1.
 
@@ -100,12 +100,12 @@ A chatbot can still answer questions all day, so I would keep it and set limits,
 
 The catch is that this was a prank on one bot.
 
-Lesson: a customer message should never be able to overrule your rules. Keep the rules in your system, not in the bot.
+Lesson learned? A customer message should never be able to overrule your rules. Keep the rules in your system, not in the bot.
 
 I made a short explainer on the story and the fix. Which rule must your bot never break?
 
 #AIAutomation #AIAgents #SmallBusiness
 
-### X and Threads (260 characters)
+### X and Threads (characters see below)
 
-A chatbot agreed to sell a new Chevrolet Tahoe for $1. A visitor told it to agree with everything, and it did. Lesson: a customer message should never overrule your rules. I made a short explainer on the story and the fix. Which rule must your bot never break?
+A chatbot agreed to sell a new Chevrolet Tahoe for $1. A visitor told it to agree with everything, and it did. Lesson learned? A customer message should never overrule your rules. I made a short explainer on the story and the fix. Which rule must your bot never break?
