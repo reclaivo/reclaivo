@@ -65,7 +65,7 @@ def AG(name, handle, text, x=640, y=360, w=640, fs=34, s=None, **kw):
 
 BEATS = {}
 BEATS[1] = [
- (0, 0, [C('Better translated titles lifted eBay exports by 10.9%.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
+ (0, 0, [C('Your listings are <b style="color:#6D28D9">invisible</b> in other languages.<br><span style="font-size:32px;color:#536471">Here is the AI fix</span>', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
  (1, 2, [C('A shopper in Mexico cannot read the title.', y=235, s=1),
          C('They scroll on. The seller never finds out.', y=485, s=2)]),
  (3, 3, [C(big('10.9%', 'more US exports to Latin America'), x=408, y=360, w=640, fs=34)]),
@@ -76,7 +76,7 @@ BEATS[1] = [
  (7, 7, [C(lead('The catch:', 'one huge marketplace. A small shop may see less.'), x=408, y=360, w=640, fs=34)]),
 ]
 BEATS[2] = [
- (0, 0, [C('A chatbot lifted online sales by 16.3%. Before the sale, not after.', y=330, w=900, fs=48, k='hook', dx=-1.5)]),
+ (0, 0, [C('Your shoppers <b style="color:#6D28D9">leave</b> when nobody answers.<br><span style="font-size:32px;color:#536471">A chatbot fixes that, set up right</span>', y=330, w=880, fs=50, k='hook', dx=-1.5)]),
  (1, 1, [C('A shopper has one question. Nobody answers. They leave.', x=395, y=360, w=600, fs=40)]),
  (2, 3, [C(lead('Field experiments', '2023 and 2024, one large online retail platform'), y=200, s=2, fs=34),
          C(big('21.7%', 'more shoppers bought'), y=490, s=3, w=640, fs=34)]),
@@ -87,7 +87,7 @@ BEATS[2] = [
  (7, 7, [C(lead('The catch:', 'the tests ran on one big platform.'), x=408, y=360, w=640, fs=38)]),
 ]
 BEATS[3] = [
- (0, 0, [C('AI voice interviews led to 12% more job offers.', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
+ (0, 0, [C('Your first interviews <b style="color:#6D28D9">eat</b> your whole week.<br><span style="font-size:32px;color:#536471">An AI agent can hold them for you</span>', y=330, w=860, fs=50, k='hook', dx=-1.5)]),
  (1, 1, [C(big('70,000', 'applicants, customer service jobs, one recruitment firm', 28), x=408, y=360, w=640)]),
  (2, 2, [C('Randomly given one of three:<br>' + lead('1', 'An AI voice agent', 36) + '<br>' + lead('2', 'A human recruiter', 36) + '<br>' + lead('3', 'A choice', 36), x=408, y=360, fs=32, w=640)]),
  (3, 3, [C(big('18%', 'more likely to start the job'), y=232, w=640, fs=34),
@@ -98,7 +98,7 @@ BEATS[3] = [
  (6, 6, [C(lead('The catch:', 'high volume, entry level work.'), x=408, y=360, w=640, fs=38)]),
 ]
 BEATS[4] = [
- (0, 0, [C('Workers paired with an AI agent made 50% more ads.', y=330, w=880, fs=50, k='hook', dx=-1.5)]),
+ (0, 0, [C('Writing ad variations is <b style="color:#6D28D9">slowing you down.</b><br><span style="font-size:32px;color:#536471">Let an AI agent draft them</span>', y=330, w=880, fs=50, k='hook', dx=-1.5)]),
  (1, 1, [C('2,234 people in the study. Two teammates, one ad task.', y=235, fs=38),
          AG('Ad Agent', '@adagent', lead('3 versions drafted', '<br><span style="font-size:28px;color:#536471">For a person to check</span>'), y=485, w=600, dx=1.2)]),
  (2, 2, [C(lead('Text quality:', 'higher with the AI agent'), y=235, fs=38, s=2),
@@ -110,7 +110,7 @@ BEATS[4] = [
  (6, 6, [C(lead('The catch:', 'results were similar overall. It saves time, it does not win more customers.'), y=360, fs=38, w=820)]),
 ]
 BEATS[5] = [
- (0, 0, [C('A chatbot agreed to sell a new Tahoe for $1.', y=330, w=860, fs=52, k='hook', dx=-1.5)]),
+ (0, 0, [C('A chatbot sold a new car for <b style="color:#6D28D9">$1.</b><br><span style="font-size:32px;color:#536471">Test yours before a customer does</span>', y=330, w=860, fs=52, k='hook', dx=-1.5)]),
  (1, 1, [C(lead('December 2023.', 'A car dealership in California. A chatbot on its website.'), x=415, y=360, fs=36, w=610)]),
  (2, 2, [C('A visitor told it to agree with everything.', y=235, fs=38),
          AG('Dealer Chatbot', '@dealerchatbot', lead('Agreed.', '<span style="font-size:30px">A new Tahoe for $1.</span>'), y=485, w=640, dx=2.4)]),
