@@ -10,7 +10,8 @@
   "post23-sat26 twitter: Buffer limit reached, will retry next run",
   "post23-sat26 threads: Buffer limit reached, will retry next run",
   "post18-sun27 twitter: Buffer limit reached, will retry next run",
-  "post18-sun27 threads: Buffer limit reached, will retry next run"
+  "post18-sun27 threads: Buffer limit reached, will retry next run",
+  "2026-12-19 Claude Saturday top-up: Buffer full (LinkedIn 10, X 9, Threads 9), nothing added to Buffer. Queued Dec 30 to Jan 7 (7 carousels, quote 04, quote 05) on all 3 channels. First LinkedIn queue item (quote03-mon28, due 28 Dec) has not run yet, so LinkedIn queue posting is still untested."
  ],
  "still_waiting": [
   "post21-tue22|twitter",
