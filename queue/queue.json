@@ -1,17 +1,16 @@
 {
  "items": [
   {
-   "id": "post21-tue22",
+   "id": "post26-tue22",
    "due": "2026-12-22T13:00:00+00:00",
-   "text": "10 companies now hold 41% of the S&P 500, and Nvidia alone is about 8%.\n\nMoney is clearly going into AI.\n\nI would test one repeat task with an AI agent, because a small test costs little.\n\nWhich task would you hand over first?",
+   "text": "Your AI agent will make a mistake. Find it first.\n\nTest it on 25 questions: 20 real ones and 5 tricky ones.\n\nI would do this before launch because mistakes should show up in the test, not in front of a customer. Which question must your agent never get wrong?",
    "media": [
-    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png",
-    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-2.png",
-    "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-3.png"
+    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-1.png",
+    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-2.png",
+    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-3.png"
    ],
    "channels": [
-    "twitter",
-    "threads"
+    "twitter"
    ],
    "threads_topic": "AI Threads"
   },
@@ -42,13 +41,13 @@
    "threads_topic": "AI Threads"
   },
   {
-   "id": "post22-fri25",
+   "id": "post27-fri25",
    "due": "2026-12-25T13:00:00+00:00",
-   "text": "Most callers do not leave a voicemail. A 2025 US survey found 58% did not, and a 2026 UK YouGov poll found only 6% would leave one rather than wait. I would text back every missed call, because most callers leave nothing. Which calls do you miss most?",
+   "text": "Your AI will send a wrong message one day. Catch it first.\n\nLet it draft, then send the draft to you for one tap.\n\nI would start every automation like this because a few seconds of checking cost less than one wrong message. Which automation stays in approval mode longest?",
    "media": [
-    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-1.png",
-    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-2.png",
-    "brand-posts/post22/Post22_Most_Callers_Do_Not_Leave_A_Voicemail_Slide-3.png"
+    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-1.png",
+    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-2.png",
+    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-3.png"
    ],
    "channels": [
     "twitter",
@@ -57,13 +56,13 @@
    "threads_topic": "AI Threads"
   },
   {
-   "id": "post23-sat26",
+   "id": "post28-sat26",
    "due": "2026-12-26T13:00:00+00:00",
-   "text": "UK small business owners say admin takes 7 to 11 hours a week. At 11 hours, that is about 572 hours a year. I would automate the admin job with the clearest steps first, because those hours come back every week. Which admin job would you hand over first?",
+   "text": "Your AI agent is failing because you gave it 10 jobs.\n\nScope it in 4 lines: one job, its inputs, what a good result looks like, what it must never do.\n\nI would start with one job because a narrow job is easy to test. What is the one job for your agent?",
    "media": [
-    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-1.png",
-    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-2.png",
-    "brand-posts/post23/Post23_Admin_Takes_7_To_11_Hours_A_Week_Slide-3.png"
+    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-1.png",
+    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-2.png",
+    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-3.png"
    ],
    "channels": [
     "twitter",
@@ -72,13 +71,13 @@
    "threads_topic": "AI Threads"
   },
   {
-   "id": "post18-sun27",
+   "id": "post29-sun27",
    "due": "2026-12-27T13:00:00+00:00",
-   "text": "A shopper has a question late at night and nobody answers. An AI chatbot answering shoppers before the sale lifted sales 16.3%, but only against no live help. I would give it my price list and returns rules, because it needs correct facts. What do your customers ask first?",
+   "text": "Why your AI automation suddenly stops working. Check:\n\n1. An expired login\n2. An app that changed\n3. New input\n4. A usage limit\n5. No failure alert\n\nI would add an alert to every automation because the silent breaks cost the most. Which has hit you most?",
    "media": [
-    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-1.png",
-    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-2.png",
-    "brand-posts/post18/Post18_AI_Chatbot_Before_The_Sale_16_3_Percent_Slide-3.png"
+    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-1.png",
+    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-2.png",
+    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-3.png"
    ],
    "channels": [
     "twitter",

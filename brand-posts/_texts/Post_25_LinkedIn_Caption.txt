@@ -1,0 +1,14 @@
+Your AI agent keeps getting it wrong, and the cause is usually one of 4 parts.
+Here is how an AI agent works in plain words, so a small business knows what to check first.
+
+Picture an agent that books meetings. It has a goal, tools to reach your calendar and email, a memory of your rules, and a check that asks you when it is unsure.
+
+Me personally? I would give any new agent one goal and the fewest tools it needs because every extra tool is one more thing that can go wrong.
+
+The catch is that an agent with no check step acts on bad guesses, so decide when it must ask a person.
+
+Lesson learned? Know the 4 parts and you can judge any AI agent in minutes.
+
+Which part do people skip most?
+
+#AIAgents #AIAutomation #SmallBusiness #AITools #Automation

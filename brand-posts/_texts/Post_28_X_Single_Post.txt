@@ -1,0 +1,5 @@
+Your AI agent is failing because you gave it 10 jobs.
+
+Scope it in 4 lines: one job, its inputs, what a good result looks like, what it must never do.
+
+I would start with one job because a narrow job is easy to test. What is the one job for your agent?

@@ -1,0 +1,9 @@
+Why your AI automation suddenly stops working. Check:
+
+1. An expired login
+2. An app that changed
+3. New input
+4. A usage limit
+5. No failure alert
+
+I would add an alert to every automation because the silent breaks cost the most. Which has hit you most?

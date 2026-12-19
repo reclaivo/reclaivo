@@ -1,0 +1,14 @@
+Your AI agent is not failing because it is weak. It is failing because it has too many jobs.
+Here is how to scope an AI agent in 4 lines, so a small business gets reliable results.
+
+Picture an agent asked to answer emails, book meetings, update a spreadsheet and chase payments all at once. Mistakes pile up fast.
+
+Straight answer? I would give a new agent one job, written in one sentence, because a narrow job is easy to test and easy to fix.
+
+The catch is that one job can feel too small, but you add the next job only after the first one works.
+
+Lesson learned? Narrow first, wide later.
+
+What is the one job you would give your AI agent?
+
+#AIAgents #AIAutomation #SmallBusiness #AITools #Automation

@@ -1,0 +1,8 @@
+Why your AI agent keeps getting it wrong. Check these 4 parts:
+
+1. Goal
+2. Tools
+3. Memory
+4. A check that asks a person
+
+I would give a new agent one goal and the fewest tools because every extra tool is one more thing that can break. Which part do people skip most?

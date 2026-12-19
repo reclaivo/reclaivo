@@ -1,0 +1,7 @@
+Do not automate anything until it passes these 3 tests.
+
+1. Does it repeat every week?
+2. Are the steps the same every time?
+3. Is a mistake cheap to fix?
+
+I would start with a task that passes all 3 because that is where automation works first. Which task passes for you?

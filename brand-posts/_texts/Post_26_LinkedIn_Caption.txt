@@ -1,0 +1,14 @@
+Your AI agent will make a mistake. The only question is who finds it first.
+Here is a 4 step test that catches it before your customers do, in one afternoon.
+
+Picture a small business that launches an AI agent on Monday and finds out on Tuesday that it promised a refund nobody offers.
+
+What would I do? Well, I would test it on 25 questions before launch, 20 real ones and 5 tricky ones, because the mistakes should show up in the test and not in front of a customer.
+
+The catch is that a test only covers what you thought to ask, so keep a human check on the tricky topics after launch.
+
+Lesson learned? Testing is cheaper than apologising.
+
+Which question must your AI agent never get wrong?
+
+#AIAgents #AIAutomation #SmallBusiness #AITesting #Automation

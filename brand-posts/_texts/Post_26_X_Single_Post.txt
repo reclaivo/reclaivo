@@ -1,0 +1,5 @@
+Your AI agent will make a mistake. Find it first.
+
+Test it on 25 questions: 20 real ones and 5 tricky ones.
+
+I would do this before launch because mistakes should show up in the test, not in front of a customer. Which question must your agent never get wrong?
