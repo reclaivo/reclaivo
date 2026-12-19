@@ -12,17 +12,14 @@ def photo_bg(photo):
     im=cv2.imread(photo); h,w=im.shape[:2]
     s=max(W/w,H/h); im=cv2.resize(im,(int(w*s)+1,int(h*s)+1),interpolation=cv2.INTER_AREA)
     y0=(im.shape[0]-H)//2; x0=(im.shape[1]-W)//2; im=im[y0:y0+H,x0:x0+W]
-    g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32)/255
-    g=np.clip((g-0.02)*1.0,0,1)**1.3
-    # duotone: deep near-black navy shadows to cool blue highlights (B&W base, blue tint), darkened for text
-    lo=np.array([6,6,6],np.float32); hi=np.array([185,185,185],np.float32)  # BGR
-    out=lo+(hi-lo)*g[...,None]*1.0
-    return np.clip(out,0,255).astype(np.uint8)
+    # COLOUR photo (Abyan 19 Dec 2026: do not make the photos black and white), lightly darkened
+    return np.clip(im.astype(np.float32)*0.92,0,255).astype(np.uint8)
 def lines_layer():
     t=topo((0,0,0),(255,255,255),seed=21)  # PIL RGB; lines are lighter than base
     a=np.asarray(t).astype(np.float32).mean(axis=2)/255
     a=np.clip((a-0.03)*3,0,1)
     return np.clip(a*1.0,0,1)
+CARD_ALPHA=0.90  # card opacity (Abyan 19 Dec 2026: 90%, never below 90)
 def glass_card(bg,lines,x,y_top,w,h,R=40):
     """bg BGR uint8 full frame; returns full-frame bg with a frosted dark glass card composited"""
     out=bg.copy().astype(np.float32)
@@ -42,7 +39,7 @@ def glass_card(bg,lines,x,y_top,w,h,R=40):
     edge=np.exp(-d/18.0)*(0.10+0.22*tl)
     sheen=np.clip(1-(((xx-x)/w*0.75+(yy-y_top)/h*1.0)/0.6),0,1)**2*0.10
     glass=glass+255*(rim[...,None]*0.5+sheen[...,None]*0.6)
-    m=mask[...,None]
+    m=mask[...,None]*CARD_ALPHA
     # soft shadow outside
     sh=cv2.GaussianBlur((1-inside)*0,(0,0),1)
     out=out*(1-m)+np.clip(glass,0,255)*m
