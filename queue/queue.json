@@ -30,7 +30,7 @@
   {
    "id": "video1-thu24",
    "due": "2026-12-24T13:00:00+00:00",
-   "text": "Better translated titles lifted eBay exports by 10.9%. A shopper in Mexico cannot read your title, so they scroll on and you never know. Lesson learned? In another language, the translation is part of the product. I made a short explainer. Which language would you add first?",
+   "text": "Your listings are invisible in other languages. Here is the AI fix.\n\nI would translate as I list because that time comes back every week. I made a short explainer. Which language would you add first?",
    "media": [
     "brand-posts/videos/video_1.mp4"
    ],
@@ -86,9 +86,24 @@
    "threads_topic": "AI Threads"
   },
   {
+   "id": "quote03-mon28",
+   "due": "2026-12-28T13:00:00+00:00",
+   "text": "Stop doing what a tool can repeat.\n\nYour best hours belong to the work only you can do. I would hand over my most repeated job first because a tool does it the same way every time. Which job would you hand over?",
+   "media": [
+    "brand-posts/quotes/Quote_03_Stop_Doing_What_A_Tool_Can_Repeat.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Stop doing what a tool can repeat.\nHere is why your best hours should go to the work only you can do.\n\nPicture a small business owner who spends every morning confirming bookings by hand, then has no energy left for the work that grows the business.\n\nMe personally? I would hand the most repeated job to an automation first because a tool does it the same way every time.\n\nThe catch is that setup takes a little time at the start.\n\nLesson learned? Free the hours, then spend them well.\n\nWhich repeat job would you hand over first?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #Productivity"
+  },
+  {
    "id": "video3-tue29",
    "due": "2026-12-29T13:00:00+00:00",
-   "text": "Interviews run by an AI voice agent led to 12% more job offers, tested on 70,000 applicants. Humans still made the hiring decisions. Lesson learned? The agent holds the first conversation, a person decides. I made a short explainer. Which first conversation takes your time?",
+   "text": "Your first interviews eat your whole week. An AI agent can hold them for you.\n\nI would let it open the conversation because it works at any hour, and I would read every transcript myself. Which first conversation takes most of your time?",
    "media": [
     "brand-posts/videos/video_3.mp4"
    ],

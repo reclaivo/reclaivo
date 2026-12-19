@@ -71,7 +71,7 @@ CREATE = '''mutation($i: CreatePostInput!){createPost(input:$i){__typename
  ... on PostActionSuccess{post{id status dueAt}} ... on MutationError{message}}}'''
 
 def create(item, ch, assets, with_topic):
-    inp = {'channelId': CH[ch], 'text': item['text'], 'schedulingType': 'automatic', 'mode': 'customScheduled',
+    inp = {'channelId': CH[ch], 'text': item.get('text_'+ch, item['text']), 'schedulingType': 'automatic', 'mode': 'customScheduled',
            'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
            'assets': [({'document': {'id': a['id'], 'title': item.get('doc_title', 'Slides')}} if a['type'] == 'document' else {('video' if a['type'] == 'video' else 'image'): {'id': a['id']}}) for a in assets]}
     if ch == 'threads' and with_topic:
@@ -82,7 +82,8 @@ def check(items):
     ok = True
     for it in items:
         for ch in it['channels']:
-            if len(it['text']) > MAXLEN[ch]: problems.append(f"{it['id']}: text too long for {ch} ({len(it['text'])})"); ok = False
+            t=it.get('text_'+ch, it['text'])
+            if len(t) > MAXLEN[ch]: problems.append(f"{it['id']}: text too long for {ch} ({len(t)})"); ok = False
         for m in it['media']:
             if not os.path.exists(m): problems.append(f"{it['id']}: missing file {m}"); ok = False
     return ok
