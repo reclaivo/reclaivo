@@ -1,7 +1,10 @@
 {
  "done": {
   "post21-tue22|threads": "6b25c1d72b6ec5ec4947111a",
-  "quote02-wed23|threads": "6b25c1d96bf2cf66f5de890b"
+  "quote02-wed23|threads": "6b25c1d96bf2cf66f5de890b",
+  "video1-thu24|threads": "6b26f83d425e7504c45fa1aa",
+  "post27-fri25|threads": "6b26f83e425e7504c45fa1ab",
+  "quote03-mon28|linkedin": "6b26f840cdca2b4c2a3d910e"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -111,10 +114,17 @@
   "brand-posts/quotes/Quote_03_Stop_Doing_What_A_Tool_Can_Repeat.png": {
    "id": "6b267b5c443dbef9c09aec67",
    "type": "image"
+  },
+  "brand-posts/videos/video_3.mp4": {
+   "id": "6b26f840437a3cfb8ff83168",
+   "type": "video"
   }
  },
  "log": [
   "2026-12-18T23:29:27.909331+00:00 posted post21-tue22 threads",
-  "2026-12-18T23:29:29.187135+00:00 posted quote02-wed23 threads"
+  "2026-12-18T23:29:29.187135+00:00 posted quote02-wed23 threads",
+  "2026-12-19T21:33:49.792154+00:00 posted video1-thu24 threads",
+  "2026-12-19T21:33:50.576427+00:00 posted post27-fri25 threads",
+  "2026-12-19T21:33:52.100457+00:00 posted quote03-mon28 linkedin"
  ]
 }
