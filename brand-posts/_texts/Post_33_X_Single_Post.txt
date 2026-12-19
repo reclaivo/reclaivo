@@ -1,0 +1,5 @@
+You may not need an AI agent at all.
+
+A chatbot answers. A workflow follows fixed steps. An agent chooses its own steps.
+
+I would pick the simplest level that works because it is easier to test and fix. Which level does your job need?

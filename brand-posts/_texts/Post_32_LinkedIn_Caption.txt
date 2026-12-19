@@ -1,0 +1,14 @@
+Your first AI agent needs instructions, not magic, and the instructions fit on one page.
+Here is how to write them for an AI agent in a small business, because clear steps beat clever wording every time.
+
+Picture an owner who tells an agent to handle the customer messages and nothing more. It guesses the tone, the rules and when to stop, and every guess is a coin flip.
+
+If I had to pick one thing, I would write the note like I was briefing a new intern: the one job, the steps in order, one finished example and a rule to stop and ask when unsure, because the agent can only follow what is written down.
+
+The catch is that a good note still needs testing on real examples before you rely on it.
+
+Lesson learned? Most agent problems start as missing instructions.
+
+Which job would you write the note for first?
+
+#AIAgents #AIAutomation #SmallBusiness #Prompting #Automation

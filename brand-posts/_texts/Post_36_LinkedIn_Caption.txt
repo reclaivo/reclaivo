@@ -1,0 +1,14 @@
+An AI answer you cannot trace is a guess, and you can fix that in 4 steps.
+Here is how to make an AI agent show its source in a small business, because an answer you can check is an answer you can trust.
+
+Picture an agent that tells a customer your opening hours, with no idea where it found them. It might be right, or it might be an old page.
+
+Honestly? I would give the agent my own documents to answer from, ask it to name the document behind every answer, and tell it to say not found when the answer is missing, because then I can check a reply in seconds.
+
+The catch is that a named source does not prove the answer is right, so I would still spot check the important ones.
+
+Lesson learned? Trust the answers you can trace.
+
+Which document would you want your agent to answer from first?
+
+#AIAgents #AIAutomation #SmallBusiness #AITrust #Automation

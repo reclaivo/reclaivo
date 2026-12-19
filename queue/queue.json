@@ -112,6 +112,155 @@
     "threads"
    ],
    "threads_topic": "AI Threads"
+  },
+  {
+   "id": "post30-2026-12-30",
+   "due": "2026-12-30T13:00:00+00:00",
+   "text": "Most people learn AI agents in the wrong order.\n\nGo in 4 steps: prompts, one tool, a short workflow, then a check that asks a person.\n\nI would do it this way because I can see what broke at each step. Which step are you on?",
+   "media": [
+    "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-1.png",
+    "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-2.png",
+    "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Most people learn AI agents in the wrong order, and that is why it feels so confusing.\nHere is the order that keeps AI agents simple for a small business, because each step builds on one you already trust.\n\nPicture a small business owner who jumps straight to an agent with five tools connected, then cannot tell which part broke when it sends the wrong reply.\n\nHonestly? I would learn it in 4 steps: prompts first, then one tool, then a short workflow, then a check that asks a person, because I could see exactly what changed at each step.\n\nThe catch is that every tool has its own quirks, so keep each step small and test it before the next.\n\nLesson learned? Skipping steps makes mistakes harder to find.\n\nWhich step are you on right now?\n\n#AIAgents #AIAutomation #SmallBusiness #LearnAI #AgenticAI"
+  },
+  {
+   "id": "post31-2026-12-31",
+   "due": "2026-12-31T13:00:00+00:00",
+   "text": "Your AI agent can break whatever it can touch.\n\nGive it only the apps its one job needs, start read only, and use its own login.\n\nI would do this because a smaller reach means a smaller mistake. Which app would you keep out of reach first?",
+   "media": [
+    "brand-posts/post31/Post31_Your_AI_Agent_Can_Break_Whatever_It_Can_Touch_Slide-1.png",
+    "brand-posts/post31/Post31_Your_AI_Agent_Can_Break_Whatever_It_Can_Touch_Slide-2.png",
+    "brand-posts/post31/Post31_Your_AI_Agent_Can_Break_Whatever_It_Can_Touch_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI agent can break whatever it can touch, so the safest fix is to limit its access first.\nHere are 4 access rules that keep an AI agent safe for a small business, because a smaller reach means a smaller mistake.\n\nPicture an agent that was given your whole inbox and your files just to tidy one folder. One wrong step and it moves or deletes things you needed.\n\nStraight answer? I would give an agent only the apps its one job needs, start it on read only, and give it its own login, because I could switch it off without locking myself out.\n\nThe catch is that some jobs do need write access, so I would add an approval step for those.\n\nLesson learned? Access is easier to add later than to take back.\n\nWhich app would you keep out of reach first?\n\n#AIAgents #AIAutomation #SmallBusiness #AISafety #Automation"
+  },
+  {
+   "id": "post32-2027-01-01",
+   "due": "2027-01-01T13:00:00+00:00",
+   "text": "Your first AI agent needs instructions, not magic.\n\nWrite them like a note for a new intern: one job, the steps, one finished example, and when to stop and ask.\n\nI would do this because an agent can only follow what is written down. Which job first?",
+   "media": [
+    "brand-posts/post32/Post32_Your_First_AI_Agent_Needs_Instructions_Not_Magic_Slide-1.png",
+    "brand-posts/post32/Post32_Your_First_AI_Agent_Needs_Instructions_Not_Magic_Slide-2.png",
+    "brand-posts/post32/Post32_Your_First_AI_Agent_Needs_Instructions_Not_Magic_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your first AI agent needs instructions, not magic, and the instructions fit on one page.\nHere is how to write them for an AI agent in a small business, because clear steps beat clever wording every time.\n\nPicture an owner who tells an agent to handle the customer messages and nothing more. It guesses the tone, the rules and when to stop, and every guess is a coin flip.\n\nIf I had to pick one thing, I would write the note like I was briefing a new intern: the one job, the steps in order, one finished example and a rule to stop and ask when unsure, because the agent can only follow what is written down.\n\nThe catch is that a good note still needs testing on real examples before you rely on it.\n\nLesson learned? Most agent problems start as missing instructions.\n\nWhich job would you write the note for first?\n\n#AIAgents #AIAutomation #SmallBusiness #Prompting #Automation"
+  },
+  {
+   "id": "quote04-2027-01-02",
+   "due": "2027-01-02T13:00:00+00:00",
+   "text": "Do not wait for the perfect plan.\n\nAutomate one small job and learn from it. I would start with the simplest job because real results show me what to fix. Which small job would you automate first?",
+   "media": [
+    "brand-posts/quotes/Quote_04_Do_Not_Wait_For_The_Perfect_Plan.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Do not wait for the perfect plan.\nHere is why one small AI automation teaches a small business owner more than a big plan, because you learn from real results.\n\nPicture an owner who spends a month planning a full AI agent setup and never starts, while a simple reminder automation built in an afternoon would already be running.\n\nStraight answer? I would pick one small job, build the simplest automation for it and test it on a few real examples, because a working version shows me what to fix.\n\nThe catch is that a small start will not cover everything, so expect to improve it step by step.\n\nLesson learned? Progress beats planning.\n\nWhich small job would you automate first?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #Productivity"
+  },
+  {
+   "id": "post33-2027-01-03",
+   "due": "2027-01-03T13:00:00+00:00",
+   "text": "You may not need an AI agent at all.\n\nA chatbot answers. A workflow follows fixed steps. An agent chooses its own steps.\n\nI would pick the simplest level that works because it is easier to test and fix. Which level does your job need?",
+   "media": [
+    "brand-posts/post33/Post33_You_May_Not_Need_An_AI_Agent_At_All_Slide-1.png",
+    "brand-posts/post33/Post33_You_May_Not_Need_An_AI_Agent_At_All_Slide-2.png",
+    "brand-posts/post33/Post33_You_May_Not_Need_An_AI_Agent_At_All_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "You may not need an AI agent at all, and picking the simplest tool saves you a lot of trouble.\nHere are the 3 levels of AI automation for a small business, because the simplest one that works is the easiest to test and fix.\n\nPicture someone who builds a full AI agent to send the same reminder every Monday. A fixed workflow would have done it in minutes, with nothing to go wrong.\n\nMe personally? I would start with a workflow, use a chatbot when people only need answers, and move to an AI agent only when the steps change from case to case, because every extra level adds more to test.\n\nThe catch is that agents can handle messy jobs that fixed steps cannot, so do not avoid them forever.\n\nLesson learned? Pick the simplest level that does the job.\n\nWhich level does your job need?\n\n#AIAgents #AIAutomation #SmallBusiness #Workflows #Chatbots"
+  },
+  {
+   "id": "post34-2027-01-04",
+   "due": "2027-01-04T13:00:00+00:00",
+   "text": "Your AI agent will guess. Teach it to stop.\n\nGive it rules: missing facts, money, promises and angry messages go to a person.\n\nI would do this because a quick question costs less than a confident wrong answer. What must your agent hand over?",
+   "media": [
+    "brand-posts/post34/Post34_Your_AI_Agent_Will_Guess_Teach_It_To_Stop_Slide-1.png",
+    "brand-posts/post34/Post34_Your_AI_Agent_Will_Guess_Teach_It_To_Stop_Slide-2.png",
+    "brand-posts/post34/Post34_Your_AI_Agent_Will_Guess_Teach_It_To_Stop_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI agent will guess when it should stop, so teach it to stop and ask a person.\nHere are 4 stop rules that keep an AI agent safe for a small business, because a quick question costs far less than a confident wrong answer.\n\nPicture an agent that does not know the refund rule, so it invents one and sends it with total confidence.\n\nWhat would I do? Well, I would write a short list of cases where the agent must stop and pass the chat to a person, such as missing facts, money, promises and angry messages, because I want a silent mistake to become a quick question.\n\nThe catch is that the list only covers cases you thought of, so I would read the handoffs every week and add what is missing.\n\nLesson learned? An agent that knows when to stop is safer than one that always answers.\n\nWhat must your agent always hand to a person?\n\n#AIAgents #AIAutomation #SmallBusiness #AISafety #Automation"
+  },
+  {
+   "id": "post35-2027-01-05",
+   "due": "2027-01-05T13:00:00+00:00",
+   "text": "If your AI agent has no log, you cannot fix it.\n\nRecord 3 things: what came in, what it did, what went out.\n\nMy move is this because a wrong answer then becomes a trail I can follow. What would you check first?",
+   "media": [
+    "brand-posts/post35/Post35_If_Your_AI_Agent_Has_No_Log_You_Cannot_Fix_It_Slide-1.png",
+    "brand-posts/post35/Post35_If_Your_AI_Agent_Has_No_Log_You_Cannot_Fix_It_Slide-2.png",
+    "brand-posts/post35/Post35_If_Your_AI_Agent_Has_No_Log_You_Cannot_Fix_It_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "If your AI agent has no log, you cannot fix it, because you cannot see what it did.\nHere is the 3 line log that makes an AI agent easy to fix for a small business, and it takes minutes to set up.\n\nPicture an agent that sent a strange reply on Tuesday. With no record, nobody knows what it received, which step went wrong or what it actually sent.\n\nMy move? I would record 3 things for every run: what came in, what the agent did, and what went out, because then a wrong answer becomes a clear trail I can follow instead of a mystery.\n\nThe catch is that logs can hold private details, so I would limit who can read them and delete old ones.\n\nLesson learned? You cannot improve what you cannot see.\n\nWhat would you check in the log first?\n\n#AIAgents #AIAutomation #SmallBusiness #Monitoring #Automation"
+  },
+  {
+   "id": "post36-2027-01-06",
+   "due": "2027-01-06T13:00:00+00:00",
+   "text": "An AI answer you cannot trace is a guess.\n\nGive your agent your own documents, make it name the one behind each answer, and let it say not found.\n\nI would do this because I can check a reply in seconds. Which document first?",
+   "media": [
+    "brand-posts/post36/Post36_An_AI_Answer_You_Cannot_Trace_Is_A_Guess_Slide-1.png",
+    "brand-posts/post36/Post36_An_AI_Answer_You_Cannot_Trace_Is_A_Guess_Slide-2.png",
+    "brand-posts/post36/Post36_An_AI_Answer_You_Cannot_Trace_Is_A_Guess_Slide-3.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "An AI answer you cannot trace is a guess, and you can fix that in 4 steps.\nHere is how to make an AI agent show its source in a small business, because an answer you can check is an answer you can trust.\n\nPicture an agent that tells a customer your opening hours, with no idea where it found them. It might be right, or it might be an old page.\n\nHonestly? I would give the agent my own documents to answer from, ask it to name the document behind every answer, and tell it to say not found when the answer is missing, because then I can check a reply in seconds.\n\nThe catch is that a named source does not prove the answer is right, so I would still spot check the important ones.\n\nLesson learned? Trust the answers you can trace.\n\nWhich document would you want your agent to answer from first?\n\n#AIAgents #AIAutomation #SmallBusiness #AITrust #Automation"
+  },
+  {
+   "id": "quote05-2027-01-07",
+   "due": "2027-01-07T13:00:00+00:00",
+   "text": "One working automation beats ten ideas.\n\nStart small and let it grow. I would build one and run it before planning more because a working one shows me what to improve. Which idea on your list comes first?",
+   "media": [
+    "brand-posts/quotes/Quote_05_One_Working_Automation.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "One working automation beats ten ideas.\nHere is why starting small wins in AI automation for a small business, because a working automation gives you proof and a base to build on.\n\nPicture an owner with a notebook of ten automation ideas and nothing running. One simple automation would already be saving time and teaching what to fix.\n\nIf I had to pick one thing, I would build the one idea I understand best and run it for a few days, because real results beat a long list of plans.\n\nThe catch is that your first automation may feel small, and that is fine.\n\nLesson learned? A running automation teaches more than a list of ideas.\n\nWhich idea on your list should come first?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #StartSmall"
   }
  ]
 }

@@ -1,0 +1,5 @@
+Your AI agent will guess. Teach it to stop.
+
+Give it rules: missing facts, money, promises and angry messages go to a person.
+
+I would do this because a quick question costs less than a confident wrong answer. What must your agent hand over?

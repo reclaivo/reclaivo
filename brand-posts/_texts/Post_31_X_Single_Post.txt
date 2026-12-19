@@ -1,0 +1,5 @@
+Your AI agent can break whatever it can touch.
+
+Give it only the apps its one job needs, start read only, and use its own login.
+
+I would do this because a smaller reach means a smaller mistake. Which app would you keep out of reach first?

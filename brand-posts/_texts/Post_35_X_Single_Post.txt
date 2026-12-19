@@ -1,0 +1,5 @@
+If your AI agent has no log, you cannot fix it.
+
+Record 3 things: what came in, what it did, what went out.
+
+My move is this because a wrong answer then becomes a trail I can follow. What would you check first?

@@ -1,0 +1,5 @@
+An AI answer you cannot trace is a guess.
+
+Give your agent your own documents, make it name the one behind each answer, and let it say not found.
+
+I would do this because I can check a reply in seconds. Which document first?

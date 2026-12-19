@@ -1,0 +1,5 @@
+Most people learn AI agents in the wrong order.
+
+Go in 4 steps: prompts, one tool, a short workflow, then a check that asks a person.
+
+I would do it this way because I can see what broke at each step. Which step are you on?

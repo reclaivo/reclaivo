@@ -12,3 +12,9 @@ Final order (rule SS): all at 13:00 UK. Threads topic "AI Threads". X and Thread
 - Tue 29 VIDEO 3 (AI voice interviews): LinkedIn done. OWED on X and Threads (videos/video_3.mp4, captions.json key 3)
 Videos still unused: 2 (chatbot before the sale, same study as post 18, keep well apart from it) and 4 (AI agent ads). Videos are in videos/ with captions in CAPTIONS_Batch1.md and captions.json.
 X and Threads are capped at 10 scheduled posts each, so add the owed ones as earlier posts publish.
+
+## Update 19 Dec 2026 (Saturday top-up)
+Buffer is full for all 3 channels (LinkedIn 10, X 9, Threads 9 including his own posts), so nothing new was added to Buffer (room rule: keep 3 free). New finished posts are stored in queue/queue.json (all 3 channels, 13:00 UK):
+- Wed 30 Dec post 30 (violet), Thu 31 post 31 (blue), Fri 1 Jan post 32 (lime), Sat 2 Jan quote 04, Sun 3 Jan post 33 (violet, replaces the video slot: no approved v2 video exists), Mon 4 post 34 (blue), Tue 5 post 35 (lime), Wed 6 post 36 (violet), Thu 7 quote 05.
+- Mon 28 Dec quote 03 and Tue 29 Dec video 3 (old template, from the earlier plan) are still in the queue. Videos 2 and 4 are old template and were NOT used; new videos need Abyan approval on the v2 template.
+- Still owed on X and Threads from before: Tue 22 to Tue 29 items listed in queue/queue.json; they post as Buffer slots free up.

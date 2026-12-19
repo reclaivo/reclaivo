@@ -10,3 +10,10 @@ photo_026.jpg
 photo_278.jpg
 photo_101.jpg
 photo_200.jpg
+photo_297.jpg
+photo_128.jpg
+photo_298.jpg
+photo_048.jpg
+photo_098.jpg
+photo_346.jpg
+photo_054.jpg

@@ -1,0 +1,5 @@
+Your first AI agent needs instructions, not magic.
+
+Write them like a note for a new intern: one job, the steps, one finished example, and when to stop and ask.
+
+I would do this because an agent can only follow what is written down. Which job first?

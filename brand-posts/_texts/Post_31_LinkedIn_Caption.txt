@@ -1,0 +1,14 @@
+Your AI agent can break whatever it can touch, so the safest fix is to limit its access first.
+Here are 4 access rules that keep an AI agent safe for a small business, because a smaller reach means a smaller mistake.
+
+Picture an agent that was given your whole inbox and your files just to tidy one folder. One wrong step and it moves or deletes things you needed.
+
+Straight answer? I would give an agent only the apps its one job needs, start it on read only, and give it its own login, because I could switch it off without locking myself out.
+
+The catch is that some jobs do need write access, so I would add an approval step for those.
+
+Lesson learned? Access is easier to add later than to take back.
+
+Which app would you keep out of reach first?
+
+#AIAgents #AIAutomation #SmallBusiness #AISafety #Automation
