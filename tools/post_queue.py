@@ -84,7 +84,7 @@ def check(items):
         for ch in it['channels']:
             t=it.get('text_'+ch, it['text'])
             if len(t) > MAXLEN[ch]: problems.append(f"{it['id']}: text too long for {ch} ({len(t)})"); ok = False
-        for m in it['media']:
+        for m in it['media'] + it.get('media_linkedin', []):
             if not os.path.exists(m): problems.append(f"{it['id']}: missing file {m}"); ok = False
     return ok
 
@@ -103,18 +103,18 @@ def main():
             problems.append(f"{it['id']}: due time {it['due']} has passed and it was never posted (post it by hand or move the date)"); continue
         if due > now() + dt.timedelta(days=WINDOW_DAYS): continue
         try:
-            assets = [upload(m, state) for m in it['media']]
+            amap = {c: [upload(m, state) for m in it.get('media_' + c, it['media'])] for c in pending}
         except Exception as e:
             problems.append(f"{it['id']}: {e}"); save(S, state); continue
         for ch in pending:
-            r = create(it, ch, assets, True)
+            r = create(it, ch, amap[ch], True)
             res = (r.get('data') or {}).get('createPost') or {}
             if res.get('__typename') == 'PostActionSuccess':
                 state['done'][f"{it['id']}|{ch}"] = res['post']['id']; state['log'].append(f"{now().isoformat()} posted {it['id']} {ch}")
             else:
                 msg = res.get('message') or json.dumps(r.get('errors') or r)[:300]
                 if ch == 'threads' and 'topic' in msg.lower():
-                    r = create(it, ch, assets, False); res = (r.get('data') or {}).get('createPost') or {}
+                    r = create(it, ch, amap[ch], False); res = (r.get('data') or {}).get('createPost') or {}
                     if res.get('__typename') == 'PostActionSuccess':
                         state['done'][f"{it['id']}|{ch}"] = res['post']['id']
                         notes.append(f"{it['id']} on Threads was scheduled WITHOUT the AI Threads topic ({msg})"); continue
