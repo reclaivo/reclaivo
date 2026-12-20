@@ -12,7 +12,8 @@
    "channels": [
     "twitter"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI agent will make a mistake. The only question is who finds it first.\nHere is a 4 step test that catches it before your customers do, in one afternoon.\n\nPicture a small business that launches an AI agent on Monday and finds out on Tuesday that it promised a refund nobody offers.\n\nWhat would I do? Well, I would test it on 25 questions before launch, 20 real ones and 5 tricky ones, because the mistakes should show up in the test and not in front of a customer.\n\nThe catch is that a test only covers what you thought to ask, so keep a human check on the tricky topics after launch.\n\nLesson learned? Testing is cheaper than apologising.\n\nWhich question must your AI agent never get wrong?\n\n#AIAgents #AIAutomation #SmallBusiness #AITesting #Automation"
   },
   {
    "id": "quote02-wed23",
@@ -25,7 +26,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "You will not find more time, you can only free it up.\n\nNobody can add an hour to the working day, but a small business owner can remove jobs from it. AI automation can take over the repeat ones, such as confirming bookings or answering the same enquiry again and again.\n\nThat matters because those small jobs interrupt the work only you can do, and they pile up on busy days. If a booking confirmation takes 3 minutes and you send 10 a week, that is 30 minutes you could free up.\n\nI would hand over the job I repeat most often, because a tool does it the same way every time, and I would test it on one small job first.\n\nThe catch is that setting a tool up takes some time at the start.\n\nWhich repeat job would you free up first?\n\n#AIAutomation #AIAgents #SmallBusiness"
   },
   {
    "id": "video1-thu24",
@@ -38,7 +40,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your listings are invisible in other languages, and you never find out.\nHere is how AI translation fixes it for a small business.\n\nPicture a shopper in Mexico opening your listing, failing to read the title and scrolling on. Researchers found better machine translated titles lifted eBay exports by 10.9%.\n\nMe personally? I would use a tool that translates as I list because that time comes back every week, and I would start with my best sellers.\n\nThe catch is that this was one huge marketplace, so a small shop may see less.\n\nLesson learned? In another language, the translation is part of the product.\n\nI made a short explainer on the study. Which language would you add first?\n\n#AIAutomation #AIAgents #SmallBusiness #AITranslation #Ecommerce"
   },
   {
    "id": "post27-fri25",
@@ -53,7 +56,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI will send a wrong message one day. The only question is whether you catch it first.\nHere is the one approval step that keeps AI automation safe for a small business.\n\nPicture an AI that drafts replies to customers and sends each draft to you for one tap before anything goes out.\n\nMy move? I would start every new automation in approval mode because one wrong message sent automatically costs more than a few seconds of checking.\n\nThe catch is that approving without reading defeats the point, so read each draft at first.\n\nLesson learned? Trust is earned in drafts, not given on day one.\n\nWhich automation would you keep in approval mode longest?\n\n#AIAutomation #AIAgents #SmallBusiness #AISafety #Automation"
   },
   {
    "id": "post28-sat26",
@@ -68,7 +72,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI agent is not failing because it is weak. It is failing because it has too many jobs.\nHere is how to scope an AI agent in 4 lines, so a small business gets reliable results.\n\nPicture an agent asked to answer emails, book meetings, update a spreadsheet and chase payments all at once. Mistakes pile up fast.\n\nStraight answer? I would give a new agent one job, written in one sentence, because a narrow job is easy to test and easy to fix.\n\nThe catch is that one job can feel too small, but you add the next job only after the first one works.\n\nLesson learned? Narrow first, wide later.\n\nWhat is the one job you would give your AI agent?\n\n#AIAgents #AIAutomation #SmallBusiness #AITools #Automation"
   },
   {
    "id": "post29-sun27",
@@ -83,7 +88,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your AI automation did not break for no reason. Usually something changed, and nobody told you.\nHere are 5 things to check, fastest first, so a small business gets its AI automation running again.\n\nPicture an automation that sends booking confirmations. One day an app changes a field name and the messages quietly stop for a week.\n\nIf I had to pick one thing, I would add a failure alert to every automation because the worst breaks are the silent ones, and I would want to hear about it before a customer does.\n\nThe catch is that alerts need a real person watching, so send them where you will actually see them.\n\nLesson learned? An automation without an alert is a guess.\n\nWhich failure has hit you most?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #Troubleshooting"
   },
   {
    "id": "quote03-mon28",
@@ -111,7 +117,8 @@
     "twitter",
     "threads"
    ],
-   "threads_topic": "AI Threads"
+   "threads_topic": "AI Threads",
+   "text_linkedin": "Your first interviews eat your whole week. An AI agent can hold them for you.\nHere is what a study of 70,000 applicants found, for a small business that hires.\n\nInterviews run by an AI voice agent led to 12% more job offers, and those applicants were 18% more likely to start the job. Human recruiters still made the hiring decisions.\n\nHonestly? I would let an AI agent open first conversations for one simple role because it works at any hour, and I would read every transcript myself.\n\nThe catch is that this was high volume, entry level work.\n\nLesson learned? Let AI open the conversation and keep people for the decision.\n\nI made a short explainer on the study. Which first conversation takes most of your time?\n\n#AIAgents #AIAutomation #SmallBusiness #Hiring #Automation"
   },
   {
    "id": "post30-2026-12-30",
@@ -132,7 +139,7 @@
    "media_linkedin": [
     "brand-posts/pdf/learn-order.pdf"
    ],
-   "doc_title": "learn order"
+   "doc_title": "learn-order"
   },
   {
    "id": "post31-2026-12-31",
@@ -153,7 +160,7 @@
    "media_linkedin": [
     "brand-posts/pdf/agent-access.pdf"
    ],
-   "doc_title": "agent access"
+   "doc_title": "agent-access"
   },
   {
    "id": "post32-2027-01-01",
@@ -210,7 +217,7 @@
    "media_linkedin": [
     "brand-posts/pdf/no-agent.pdf"
    ],
-   "doc_title": "no agent"
+   "doc_title": "no-agent"
   },
   {
    "id": "post34-2027-01-04",
@@ -231,7 +238,7 @@
    "media_linkedin": [
     "brand-posts/pdf/agent-guess.pdf"
    ],
-   "doc_title": "agent guess"
+   "doc_title": "agent-guess"
   },
   {
    "id": "post35-2027-01-05",
@@ -252,7 +259,7 @@
    "media_linkedin": [
     "brand-posts/pdf/agent-logs.pdf"
    ],
-   "doc_title": "agent logs"
+   "doc_title": "agent-logs"
   },
   {
    "id": "post36-2027-01-06",
@@ -273,7 +280,7 @@
    "media_linkedin": [
     "brand-posts/pdf/trace-answer.pdf"
    ],
-   "doc_title": "trace answer"
+   "doc_title": "trace-answer"
   },
   {
    "id": "quote05-2027-01-07",

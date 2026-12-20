@@ -10,7 +10,7 @@ KEY = os.environ.get('BUFFER_API_KEY', '')
 ORG = '6b171d3190b1909f40092dbd'
 CH = {'twitter': '6b171d525ead0a865d4b8992', 'threads': '6b1b45745ead0a865d8c9573', 'linkedin': '6b171d745ead0a865d4b8aaf'}
 WINDOW_DAYS = int(os.environ.get('WINDOW_DAYS', '10'))   # only post items due within this many days
-MAXLEN = {'twitter': 280, 'threads': 500, 'linkedin': 3000}
+MAXLEN = {'twitter': 4000, 'threads': 500, 'linkedin': 3000}
 Q, S = 'queue/queue.json', 'queue/state.json'
 DRY = '--dry-run' in sys.argv
 problems, notes = [], []
@@ -67,23 +67,46 @@ def upload(path, state):
     state['assets'][path] = {'id': aid, 'type': kind}
     return state['assets'][path]
 
+
+def caption(item, ch):
+    return item.get('text_' + ch) or item.get('text_linkedin') or item['text']
+
+def split500(t):
+    parts, cur = [], ''
+    for para in t.strip().split('\n\n'):
+        c = (cur + '\n\n' + para) if cur else para
+        if len(c) <= 500: cur = c
+        else:
+            if cur: parts.append(cur)
+            cur = para
+    parts.append(cur)
+    return parts
+
 CREATE = '''mutation($i: CreatePostInput!){createPost(input:$i){__typename
  ... on PostActionSuccess{post{id status dueAt}} ... on MutationError{message}}}'''
 
 def create(item, ch, assets, with_topic):
-    inp = {'channelId': CH[ch], 'text': item.get('text_'+ch, item['text']), 'schedulingType': 'automatic', 'mode': 'customScheduled',
+    txt = caption(item, ch)
+    parts = split500(txt) if ch == 'threads' else [txt]
+    inp = {'channelId': CH[ch], 'text': parts[0], 'schedulingType': 'automatic', 'mode': 'customScheduled',
            'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
            'assets': [({'document': {'id': a['id'], 'title': item.get('doc_title', 'Slides')}} if a['type'] == 'document' else {('video' if a['type'] == 'video' else 'image'): {'id': a['id']}}) for a in assets]}
-    if ch == 'threads' and with_topic:
-        inp['metadata'] = {'threads': {'type': 'post', 'topic': item.get('threads_topic', 'AI Threads')}}
+    if ch == 'threads':
+        md = {'type': 'post'}
+        if with_topic: md['topic'] = item.get('threads_topic', 'AI Threads')
+        if len(parts) > 1:
+            md['thread'] = [{'text': parts[0], 'assets': inp['assets']}] + [{'text': x} for x in parts[1:]]
+        inp['metadata'] = {'threads': md}
     return gql(CREATE, {'i': inp})
 
 def check(items):
     ok = True
     for it in items:
         for ch in it['channels']:
-            t=it.get('text_'+ch, it['text'])
-            if len(t) > MAXLEN[ch]: problems.append(f"{it['id']}: text too long for {ch} ({len(t)})"); ok = False
+            t=caption(it, ch)
+            if ch == 'threads': ok_len = all(len(x) <= 500 for x in split500(t))
+            else: ok_len = len(t) <= MAXLEN[ch]
+            if not ok_len: problems.append(f"{it['id']}: text too long for {ch} ({len(t)})"); ok = False
         for m in it['media'] + it.get('media_linkedin', []):
             if not os.path.exists(m): problems.append(f"{it['id']}: missing file {m}"); ok = False
     return ok

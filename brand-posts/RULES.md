@@ -1,6 +1,12 @@
+# CAPTION RULE FOR X AND THREADS (20 Dec 2026, Abyan)
+X and Threads captions are the SAME as the LinkedIn caption, copy and paste, every post. Never a short version that shows the answers.
+- X: paste the full LinkedIn caption (it accepts long text).
+- Threads: 500 character limit, so post the full LinkedIn caption as a 2 part thread, split at a paragraph break (first item carries the images or video, topic "AI Threads"). queue/queue.json items only need text_linkedin; tools/post_queue.py builds X and Threads from it.
+- In Buffer, for Threads use edit_post or create_post with text = part 1 and metadata.threads.thread = [{text: part 1, assets: [...]}, {text: part 2}] plus topic.
+
 ## PDF RULE (20 Dec 2026, Abyan approved, overrides the old "no PDF" in UU)
 - LinkedIn carousels are posted as ONE multi-page PDF document (the same 3 or 4 slides, 1080x1350 per page). X and Threads keep the PNG images. Quotes stay single images. Videos unchanged.
-- SHORT file names and titles: brand-posts/pdf/<short>.pdf (for example 3-tests.pdf, agent-errors.pdf). The Buffer document title is also short ("3 tests").
+- SHORT file names and titles: brand-posts/pdf/<short>.pdf (for example three-tests.pdf, agent-errors.pdf). PDF file names AND Buffer document titles: all lowercase, words joined by dashes, no spaces, no digits (write numbers as words, for example three-tests). Abyan, 20 Dec 2026.
 - Build with Pillow from the slide PNGs (save_all, resolution 72). Upload with upload_client_file, attach as {document:{id,title}} on the LinkedIn post only. In queue/queue.json a media path ending in .pdf is posted as a document (item field doc_title).
 - Why: LinkedIn crops multi-image posts into a grid. A PDF shows every full page and can be swiped.
 - Test: compare PDF carousels with the earlier image carousels in Buffer metrics.
