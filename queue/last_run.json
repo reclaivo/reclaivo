@@ -1,7 +1,6 @@
 {
  "problems": [],
  "notes": [
-  "post26-tue22 twitter: Buffer limit reached, will retry next run",
   "quote02-wed23 twitter: Buffer limit reached, will retry next run",
   "video1-thu24 twitter: Buffer limit reached, will retry next run",
   "post27-fri25 twitter: Buffer limit reached, will retry next run",
@@ -15,7 +14,6 @@
   "video3-tue29 threads: Buffer limit reached, will retry next run"
  ],
  "still_waiting": [
-  "post26-tue22|twitter",
   "quote02-wed23|twitter",
   "video1-thu24|twitter",
   "post27-fri25|twitter",
