@@ -1,3 +1,11 @@
+## PDF RULE (20 Dec 2026, Abyan approved, overrides the old "no PDF" in UU)
+- LinkedIn carousels are posted as ONE multi-page PDF document (the same 3 or 4 slides, 1080x1350 per page). X and Threads keep the PNG images. Quotes stay single images. Videos unchanged.
+- SHORT file names and titles: brand-posts/pdf/<short>.pdf (for example 3-tests.pdf, agent-errors.pdf). The Buffer document title is also short ("3 tests").
+- Build with Pillow from the slide PNGs (save_all, resolution 72). Upload with upload_client_file, attach as {document:{id,title}} on the LinkedIn post only. In queue/queue.json a media path ending in .pdf is posted as a document (item field doc_title).
+- Why: LinkedIn crops multi-image posts into a grid. A PDF shows every full page and can be swiped.
+- Test: compare PDF carousels with the earlier image carousels in Buffer metrics.
+- If videos are dropped after the 29 Dec check, their slots become RANKING posts: ranked-list carousels, still only AI agents and AI automation, same caption rules. Not decided yet.
+
 VIDEO TEMPLATE v2 (AAA, 19 Dec 2026, approved): videos open at frame 0 on a tweet card showing the HOOK (bold direct statement with one accent word, plus one small fix line), the voiceover starts at second 0, no intro image or silence. Never prepend an empty or separate card. Engine, hooks and voiceovers are saved in brand-posts/video-template/hooks_v2 (make.py BEATS[n] first beat is the hook card). Hooks: V1 Your listings are invisible in other languages. / V2 Your shoppers leave when nobody answers. / V3 Your first interviews eat your whole week. / V4 Writing ad variations is slowing you down. / V5 A chatbot sold a new car for $1. Video captions: first 2 lines hook plus benefit, "because", rotating "I would" lead-in, 5 hashtags on LinkedIn.
 TOPIC LOCK (BBB): all posts, videos and captions stay on AI agents and AI automation only.
 BANNERS: X 1500x500 and LinkedIn 1584x396 are edited from Abyan's own black banner images in brand-posts/banner (only change the tagline: "Helping small businesses get time back with AI agents and automation."). Never redesign them.
