@@ -5,7 +5,12 @@
   "video1-thu24|threads": "6b26f83d425e7504c45fa1aa",
   "post27-fri25|threads": "6b26f83e425e7504c45fa1ab",
   "quote03-mon28|linkedin": "6b26f840cdca2b4c2a3d910e",
-  "post26-tue22|twitter": "6b27ce39544619e1600a41ef"
+  "post26-tue22|twitter": "6b27ce39544619e1600a41ef",
+  "quote02-wed23|twitter": "6b284da3544619e1603e8c00",
+  "video1-thu24|twitter": "6b284da369ca630ae252a015",
+  "post28-sat26|threads": "6b284da4544619e1603e8c47",
+  "post29-sun27|threads": "6b284da569ca630ae252a019",
+  "post30-2026-12-30|linkedin": "6b284daa544619e1603e8c70"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -119,6 +124,22 @@
   "brand-posts/videos/video_3.mp4": {
    "id": "6b26f840437a3cfb8ff83168",
    "type": "video"
+  },
+  "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-1.png": {
+   "id": "6b284da64068b6b35bd452d5",
+   "type": "image"
+  },
+  "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-2.png": {
+   "id": "6b284da715ed6f0fc06d4ed4",
+   "type": "image"
+  },
+  "brand-posts/post30/Post30_Most_People_Learn_AI_Agents_In_The_Wrong_Order_Slide-3.png": {
+   "id": "6b284da8543423896f2149c9",
+   "type": "image"
+  },
+  "brand-posts/pdf/learn-order.pdf": {
+   "id": "6b284da9d7eb602cef3ee271",
+   "type": "document"
   }
  },
  "log": [
@@ -127,6 +148,11 @@
   "2026-12-19T21:33:49.792154+00:00 posted video1-thu24 threads",
   "2026-12-19T21:33:50.576427+00:00 posted post27-fri25 threads",
   "2026-12-19T21:33:52.100457+00:00 posted quote03-mon28 linkedin",
-  "2026-12-20T12:46:49.861074+00:00 posted post26-tue22 twitter"
+  "2026-12-20T12:46:49.861074+00:00 posted post26-tue22 twitter",
+  "2026-12-20T21:50:27.157234+00:00 posted quote02-wed23 twitter",
+  "2026-12-20T21:50:27.411453+00:00 posted video1-thu24 twitter",
+  "2026-12-20T21:50:28.633374+00:00 posted post28-sat26 threads",
+  "2026-12-20T21:50:29.480588+00:00 posted post29-sun27 threads",
+  "2026-12-20T21:50:34.775613+00:00 posted post30-2026-12-30 linkedin"
  ]
 }
