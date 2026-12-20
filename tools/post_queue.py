@@ -68,8 +68,14 @@ def upload(path, state):
     return state['assets'][path]
 
 
+def strip_tags(t):
+    # X and Threads never use hashtags (Abyan, 20 Dec 2026)
+    keep = [l for l in t.split('\n') if not (l.strip() and all(w.startswith('#') for w in l.split()))]
+    return '\n'.join(keep).strip()
+
 def caption(item, ch):
-    return item.get('text_' + ch) or item.get('text_linkedin') or item['text']
+    t = item.get('text_' + ch) or item.get('text_linkedin') or item['text']
+    return strip_tags(t) if ch in ('twitter', 'threads') else t
 
 def split500(t):
     parts, cur = [], ''

@@ -1,4 +1,5 @@
 # CAPTION RULE FOR X AND THREADS (20 Dec 2026, Abyan)
+X and Threads NEVER use hashtags (tags). Copy the LinkedIn caption but drop the hashtag line. LinkedIn keeps its 5 hashtags. (The Threads topic field "AI Threads" stays, it is not a hashtag.)
 X and Threads captions are the SAME as the LinkedIn caption, copy and paste, every post. Never a short version that shows the answers.
 - X: paste the full LinkedIn caption (it accepts long text).
 - Threads: 500 character limit, so post the full LinkedIn caption as a 2 part thread, split at a paragraph break (first item carries the images or video, topic "AI Threads"). queue/queue.json items only need text_linkedin; tools/post_queue.py builds X and Threads from it.
