@@ -105,3 +105,11 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 - Never the same sentence shape in two consecutive posts. The "because" is optional. At most 1 in 4 captions may use "I would".
 - Ground it in his views (see ABYAN'S OWN VIEWS): depends on risk, AI for simple low risk steps and a person for money or upset customers, hates being stuck with a bot, dislikes AI closing tickets without resolving them.
 - The Sunday check must NOT flag a missing "I would ... because" line or a missing lead-in. It checks only that there is one clear personal opinion line.
+
+## LESSON LINE (Abyan, 21 Dec 2026, 07:41). Standing, every caption.
+- Every caption has ONE short lesson line, placed just before the "Next up:" line. It is a takeaway from the example, never a personal story or an invented "I learned the hard way".
+- Shapes (vary them, never the same shape in two consecutive captions): "Do this: X. Not that: Y." / "Lesson: X." / "Lesson: X before Y." Do NOT use the label "Lesson learned?" as a repeating opener.
+- Keep it under about 100 characters, full forms, no dashes, no apostrophes, British English. It must follow from the example and claim no results he cannot prove.
+- The lesson line is separate from the opinion line (his view) and must not repeat it word for word.
+- Threads: part 1 must stay under 500 characters; move the lesson line to part 2 if needed (order stays the same as LinkedIn).
+- The Sunday check flags a caption with no lesson line.
