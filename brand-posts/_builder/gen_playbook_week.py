@@ -12,11 +12,11 @@ REPO = os.path.dirname(ROOT)
 POSTS = [
  dict(n=37, day=1, pal='violet', name='Post37_Would_You_Let_AI_Approve_A_Refund', pdf='refund-decision', due='2026-12-21',
   slides=[cov("Would you let AI approve a refund?", "A fictional late parcel, 3 decisions"),
-   [h("The situation."), p("**Fictional example.** A parcel is 3 days late."), p("The customer wants their money back."), p("The tracking page says: out for delivery.")],
+   [h("The situation."), p("**Fictional example.** A parcel is 3 days late."), p("The customer wants a refund."), p("Tracking says: out for delivery.")],
    [h("Decision 1: find the order."), p("**Safe for AI.** It looks up the order and the details."), p("A wrong match is easy to spot.")],
    [h("Decision 2: draft the update."), p("**Safe with a check.** AI writes a clear message."), p("A person reads it before it goes out.")],
    [h("Decision 3: approve the money."), p("**Keep this with a person.**"), p("Someone checks the delivery status and the shop policy first.")],
-   [h("The exception."), p("What if the parcel arrives while the request is still open?"), p("**Test that case first.**"), p("Which decision would you leave to a person?"), (EM, 30, True)]],
+   [h("The exception."), p("What if the parcel arrives while the request is open? **Test that first.**"), p("Which decision would you leave to a person?"), (EM, 30, True)]],
   li="""Would you let AI approve a refund?
 
 Imagine a parcel is 3 days late. The customer wants their money back. The tracking page says it is out for delivery.
@@ -28,22 +28,26 @@ The part I would test first is what happens if the parcel arrives while the requ
 Which decision would you leave to a person?""",
   alt="Fictional late parcel refund: find the order, draft the update, approve the money"),
  dict(n=38, day=2, pal='blue', name='Post38_Three_Job_Adverts_Which_Deadline_Comes_First', pdf='job-adverts', due='2026-12-22',
-  slides=[cov("Three job adverts. Which deadline comes first?", "A fictional test with a missing date"),
-   [h("The input."), p("**Fictional adverts.**"), p("Advert A: apply by 15 January."), p("Advert B: interviews begin in May."), p("Advert C: no date given.")],
-   [h("The instruction."), p("Compare these 3 adverts. Return role, deadline, required documents and one source quote for each deadline."), p("**Write unknown where a date is missing. Do not infer dates.**")],
-   [h("The output."), p("**A:** deadline 15 January. Quote: apply by 15 January."), p("**B:** deadline unknown. Quote: interviews begin in May."), p("**C:** deadline unknown. No date given.")],
-   [h("The check."), p("Interviews begin in May is **not a deadline.**"), p("An assistant that copies it into your calendar as one has made your list wrong.")],
-   [h("Try it."), p("Paste your own adverts in, with anything personal removed."), p("Which part of applying feels most repetitive?"), (EM, 30, True)]],
-  li="""Three job adverts. Which deadline comes first?
+  slides=[cov("Which of these three jobs closes first?", "A fictional check with a trap"),
+   [h("The input."), p("**Fictional extracts.**"), p("A closes 12 May."), p("B says interviews start 8 May."), p("C closes 10 May.")],
+   [h("The answer."), p("**C closes first, on 10 May.**"), p("B has no known closing date. An interview date is not a deadline.")],
+   [h("The evidence."), p("Put the **source sentence** beside each date."), p("If a date has no sentence behind it, it is a guess.")],
+   [h("Same mistake in support."), p("A promised **update** date is not a promised **delivery** date."), p("Check which one the sentence says.")],
+   [h("Use this."), p("Quote the source sentence beside each date. Leave missing deadlines blank."), p("What feels most repetitive?"), (EM, 30, True)]],
+  li="""Which of these three jobs closes first?
 
-Here is a fictional test. Advert A says apply by 15 January. Advert B says interviews begin in May. Advert C gives no date at all.
+An interview date can look like an application deadline in a tidy spreadsheet. Here is a three row check I would use before relying on an AI summary.
 
-An AI assistant can compare them in seconds, but only if it is told what to do with a missing date. My instruction would be: return the role, deadline, required documents and one quote for each deadline, write unknown where a date is missing, and do not infer dates, because an assistant that guesses will put a wrong date in your calendar.
+Fictional extracts: A closes 12 May. B says interviews start 8 May. C closes 10 May. The earliest known closing date is C, on 10 May. B has no known closing date, because an interview date is not a deadline.
+
+The same mistake happens in support. A promised update date is different from a promised delivery date.
+
+My instruction would be: quote the source sentence beside each date, and leave missing deadlines blank.
 
 This is a worked example with made up adverts, so it shows the check and not how any tool performs.
 
 Which part of applying feels most repetitive to you?""",
-  alt="Three fictional job adverts compared, one with a missing deadline"),
+  alt="Three fictional job extracts with closing dates and an interview date that is not a deadline"),
  dict(n=39, day=3, pal='lime', name='Post39_Two_People_Want_The_Last_Appointment', pdf='last-appointment', due='2026-12-23',
   slides=[cov("Two people want the last appointment.", "Instant confirmation or check again?"),
    [h("Same task."), p("**Fictional barber.** One slot left at 4 pm."), p("Two customers ask within the same minute.")],
@@ -80,9 +84,9 @@ What would you ask the agent to check before you agreed to the trip?""",
   alt="Fictional holiday timeline: landing at 22:10, platform at 22:45, last train at 22:40"),
  dict(n=41, day=7, pal='blue', name='Post41_Why_Ask_For_My_Order_Number_Twice', pdf='order-number-twice', due='2026-12-27',
   slides=[cov("Why ask for my order number twice?", "A fictional handover, before and after"),
-   [h("Before."), p("**Fictional returns chat.**"), p("Bot: What is your order number?"), p("Customer: 48213."), p("Agent: What is your order number?")],
+   [h("Before."), p("**Fictional returns chat.**"), p("Bot: What is your order number?"), p("Customer: 48213."), p("Agent: Your order number?")],
    [h("What went wrong."), p("The number never travelled with the request."), p("**The customer had to say it twice.**")],
-   [h("After."), p("Bot: Passing you to a colleague, with your order number and the reason."), p("Agent: I can see order 48213 and the late parcel. Shall I start the refund?")],
+   [h("After."), p("Bot: Passing you on, with your order number and reason."), p("Agent: I can see order 48213. Shall I start the refund?")],
    [h("What must travel."), p("**The order number.**"), p("What the customer asked."), p("What was already tried."), p("Anything promised.")],
    [h("The check."), p("Fix the handover before changing the chatbot."), p("What is the most annoying thing to repeat to support?"), (EM, 30, True)]],
   li="""Why does a chatbot ask for your order number, then a person asks for it again?
@@ -138,11 +142,15 @@ if __name__ == "__main__":
     used = set(open(f'{ROOT}/photos/USED.md').read().split())
     pool = [f for f in os.listdir(f'{ROOT}/photos') if f.startswith('photo_') and f.endswith('.jpg') and f not in used and f not in ('photo_026.jpg', 'photo_146.jpg', 'photo_122.jpg', 'photo_278.jpg')]
     random.shuffle(pool)
+    REUSE={37:'photo_356.jpg',38:'photo_127.jpg',39:'photo_097.jpg',40:'photo_076.jpg',41:'photo_113.jpg',42:'photo_273.jpg'} if os.environ.get('REBUILD') else None
     newused = []
     os.makedirs(f'{ROOT}/pdf', exist_ok=True)
     for P in POSTS:
-        ph = pool.pop(); newused.append(ph)
+        if REUSE: ph = REUSE[P['n']]
+        else: ph = pool.pop(); newused.append(ph)
         d = f"{ROOT}/post{P['n']}"; os.makedirs(d, exist_ok=True)
+        for _f in os.listdir(d):
+            if _f.endswith('.png'): os.remove(f'{d}/{_f}')
         tmp = f"{d}/{P['name']}_tmp.pdf"
         build_photo(tmp, P['name'], P['slides'], P['pal'], f'{ROOT}/photos/{ph}')
         subprocess.run(['pdftoppm', '-png', '-r', '72', tmp, f"{d}/{P['name']}_Slide"], check=True); os.remove(tmp)
@@ -155,7 +163,7 @@ if __name__ == "__main__":
         print(P['n'], P['day'], P['pal'], ph, len(pngs), flush=True)
     with open(f'{ROOT}/photos/USED.md', 'a') as f:
         for ph in newused: f.write(ph + '\n')
-    for Q in QUOTES:
+    for Q in ([] if REUSE else QUOTES):
         out = f"{ROOT}/quotes/{Q['file']}"
         CL.quote_card(out + '.pdf', Q['file'], Q['text'], size=100)
         subprocess.run(['pdftoppm', '-png', '-r', '72', '-singlefile', out + '.pdf', out], check=True)

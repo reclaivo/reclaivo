@@ -1,8 +1,12 @@
-Three job adverts. Which deadline comes first?
+Which of these three jobs closes first?
 
-Here is a fictional test. Advert A says apply by 15 January. Advert B says interviews begin in May. Advert C gives no date at all.
+An interview date can look like an application deadline in a tidy spreadsheet. Here is a three row check I would use before relying on an AI summary.
 
-An AI assistant can compare them in seconds, but only if it is told what to do with a missing date. My instruction would be: return the role, deadline, required documents and one quote for each deadline, write unknown where a date is missing, and do not infer dates, because an assistant that guesses will put a wrong date in your calendar.
+Fictional extracts: A closes 12 May. B says interviews start 8 May. C closes 10 May. The earliest known closing date is C, on 10 May. B has no known closing date, because an interview date is not a deadline.
+
+The same mistake happens in support. A promised update date is different from a promised delivery date.
+
+My instruction would be: quote the source sentence beside each date, and leave missing deadlines blank.
 
 This is a worked example with made up adverts, so it shows the check and not how any tool performs.
 

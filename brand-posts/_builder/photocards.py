@@ -80,10 +80,13 @@ def build_photo(out,title,slides,pal,photo):
     global PAL; PAL=PALS[pal]
     bg=photo_bg(photo); lines=lines_layer()
     c=canvas.Canvas(out,pagesize=(W,H)); c.setTitle(title); n=len(slides)
-    # one text size for every slide of the post: the largest that lets the tallest slide fill the card
-    scale=1.5
-    while scale>0.7 and max(card_h(sl,scale)[0] for sl in slides)>CARD_H: scale=round(scale-0.01,2)
-    ch=max(CARD_H,max(card_h(sl,scale)[0] for sl in slides))
+    # cover has its own size (title 120); every other slide shares one larger size, the largest that fits the card
+    def fit(group):
+        sc=1.5
+        while sc>0.7 and max(card_h(sl,sc)[0] for sl in group)>CARD_H: sc=round(sc-0.01,2)
+        return sc
+    cscale=fit(slides[:1]); scale=fit(slides[1:]) if len(slides)>1 else cscale
+    ch=CARD_H
     for i,paras in enumerate(slides,1):
-        tweet_glass(c,i==1,bg,lines,i,n,paras,scale,ch)
+        tweet_glass(c,i==1,bg,lines,i,n,paras,cscale if i==1 else scale,ch)
     c.showPage(); c.save()
