@@ -113,3 +113,6 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 - It is separate from the opinion line (his view) and must not repeat it word for word.
 - Threads: each part must stay under 500 characters; move the lesson line to part 2 if needed (order stays the same as LinkedIn).
 - The Sunday check flags a caption with no "Lesson learned" line and any caption containing "Do this:" or "Not that:".
+
+## NO COLONS (Abyan, 21 Dec 2026, standing)
+Never use the colon character anywhere in captions, alt text, slide text or replies. Write "Lesson learned, ..." and "Next up, ..." with a comma. Write times in words style such as 10.40 pm, never 22:40. Rewrite sentences that would need a colon (for example "they are X, Y and Z" or two short sentences). The Sunday check flags any colon in a caption or alt text.
