@@ -48,3 +48,8 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 - Saturday task: top up the next week (13:00 post per playbook day, plus extra week in GitHub queue), no Monid based topic changes: trends are only used to choose practical wording, topic stays practical AI and customer experience.
 - Sunday task: verify the next 7 days exist on all 3 channels with correct media, X and Threads text matching LinkedIn, no hashtags, 2 part Threads where needed.
 - Friday task: make the video for the next video day following the template, with a new voiceover, and send it to Abyan for approval (do not schedule until approved).
+
+## Status 21 Dec 2026 (Abyan: reuse old video on Day 5, new videos on Fridays)
+- Day 5 (25 Dec) reuses video_2 (chatbot before the sale) with a new no hashtag caption (queue item video2-fri25). New videos are made by the Friday task only: Friday 25 Dec makes Day 10 (30 Dec), Friday 1 Jan makes Day 15 (4 Jan). Slots 30 Dec and 4 Jan are intentionally empty until the video is approved.
+- Days 11 to 14 and 16 to 18 are built (generator _builder/gen_playbook_week2.py, post43 to post48, quote08) and sit in queue/queue.json. Day 16 to 18 use editorial briefs 5, 2 and 16. Next to build: Day 19 image, Day 20 video, Day 21 onward from the editorial briefs.
+- Every video caption follows the rules above: no hashtags, no dashes, no apostrophes, full forms, first 2 lines a useful detail, one optional question, limits stated.

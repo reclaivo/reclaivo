@@ -1,0 +1,9 @@
+How should a barber handle a last minute cancellation?
+
+A fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The flow I would use is: offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not.
+
+The check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.
+
+This is a made up example, not how any real shop works.
+
+Where does your own booking process lose people?

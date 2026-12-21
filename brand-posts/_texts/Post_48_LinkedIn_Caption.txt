@@ -1,0 +1,9 @@
+Manual work, chatbot or agent?
+
+Imagine a customer asks to change a booking date. I would score each option on three things: is it fast, is it correct, and can you check it easily. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.
+
+The awkward case is a new date that clashes with another booking. Someone has to notice, and that is the step I would keep with a person.
+
+This is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.
+
+Which would you pick?

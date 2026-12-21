@@ -1,0 +1,9 @@
+A customer asks for something outside policy.
+
+Imagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.
+
+I would let the bot collect the order details and the reason, and let a person decide the exception. The awkward case is a gift bought somewhere else, which only a person can judge.
+
+This is a thought experiment, not a test of any product. The details I would pass to a colleague are the item, the date, what the customer asked and what was already said.
+
+Which exceptions deserve a person?

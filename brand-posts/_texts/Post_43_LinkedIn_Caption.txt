@@ -1,0 +1,9 @@
+When does AI make a task slower?
+
+Three costs hide inside a quick AI answer: setup, correction and checking. Setup is writing the instruction and choosing the tool. Correction is fixing the wrong names and tone. Checking is reading every line against the source.
+
+This is a thought experiment with no timings, because I have not measured it. A rare task may never repay its setup, while a weekly one might.
+
+A stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down.
+
+What did you go back to doing manually?
