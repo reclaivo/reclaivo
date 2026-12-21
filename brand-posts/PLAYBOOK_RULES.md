@@ -91,3 +91,10 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 
 ## MISSING METRICS (Abyan, 21 Dec 2026, 04:37)
 - Pull every metric Buffer gives (get_aggregated_post_metrics, list_posts includeMetrics) into brand-posts/MEASUREMENT_LOG.md. Anything Buffer cannot give (follows, saves, some LinkedIn or X figures) is marked "missing" and asked for ONCE, on Friday, in the same message where the Friday task sends him the video for approval: a short list of exactly which numbers are missing and which Insights export to send. Do not ask on other days.
+
+## ABYAN'S OWN VIEWS (interview, 21 Dec 2026, 04:40). Use these in the "I would" lines and judgement posts. Only these are his views; never invent others.
+- AI in customer help: it depends on risk. AI for simple, low risk steps; a person where money, upset customers or real consequences are involved.
+- Biggest customer pet hate: being stuck with a bot, with no way to reach a person.
+- Worst experience he names: AI closing tickets without actually resolving the issue.
+- Belief: AI can raise productivity to a very high standard and save time. He is unsure of the details, so write it as his view, never as a measured fact, and never invent numbers for it.
+- Voice rule: opinions must sound like him (plain, first person, "I would ... because ..."). No made up personal stories or experiences beyond the ones above. Do not claim he worked at any company or ran any test he did not run.
