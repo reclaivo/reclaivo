@@ -66,3 +66,11 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 - Use it in that week's main post (a line with model, date and what happened, plus the limit). Report the true result even if the model did nothing wrong. Never claim a test that has no record.
 - EXP01 (missing deadline) is used in Day 2 (22 Dec). Next ideas, one per week: timetable clash (itinerary, Day 6/8 week), outside-policy refund reply (Day 13), a form with one missing field (Day 9), compare two chatbot replies on a delay message (Day 12), five approvals (Day 16).
 - Abyan reviews results every Sunday report. All automation: Saturday task runs the experiment and builds the posts, Sunday checks it.
+
+## Caption voice (Abyan, 21 Dec 2026, standing, applies with the playbook rules above)
+The playbook decides content and limits (no hashtags, no sales, fictional examples labelled, no invented claims, "Next up" line, one optional question). On top of that, EVERY caption keeps Abyan's own voice:
+- HOOK: the first 2 lines (2 sentences) are the hook. They must give a clear useful detail or benefit so people tap "see more". Fast hook, then the detail.
+- ABYAN STYLE: full forms always (no contractions, no apostrophes), no dashes, British English, plain spoken, like a person talking. Never AI slop.
+- OPINION: one "I would ... because ..." line in every caption, with a real reason, starting with a rotating lead in: "Honestly? I would..." / "Me personally? I would..." / "What would I do? Well, I would..." / "My move? I would..." / "If I had to pick one thing, I would..." / "Straight answer? I would...". Never two captions in a row with the same lead in. Every "I would" has its own "because". It is a view about how to check or test something, never a claim of authority or results he cannot prove.
+- Use "because" naturally. Keep the order flexible, do not repeat the same structure post after post.
+- Captions are written by Claude each week this way. Check the first 2 lines and the "I would ... because" line before scheduling.
