@@ -1,124 +1,111 @@
 {
  "items": [
   {
-   "id": "post26-tue22",
-   "due": "2026-12-22T13:00:00+00:00",
-   "text": "Your AI agent will make a mistake. Find it first.\n\nTest it on 25 questions: 20 real ones and 5 tricky ones.\n\nI would do this before launch because mistakes should show up in the test, not in front of a customer. Which question must your agent never get wrong?",
-   "media": [
-    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-1.png",
-    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-2.png",
-    "brand-posts/post26/Post26_Your_AI_Agent_Will_Make_A_Mistake_Find_It_First_Slide-3.png"
-   ],
-   "channels": [
-    "twitter"
-   ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your AI agent will make a mistake. The only question is who finds it first.\nHere is a 4 step test that catches it before your customers do, in one afternoon.\n\nPicture a small business that launches an AI agent on Monday and finds out on Tuesday that it promised a refund nobody offers.\n\nWhat would I do? Well, I would test it on 25 questions before launch, 20 real ones and 5 tricky ones, because the mistakes should show up in the test and not in front of a customer.\n\nThe catch is that a test only covers what you thought to ask, so keep a human check on the tricky topics after launch.\n\nLesson learned? Testing is cheaper than apologising.\n\nWhich question must your AI agent never get wrong?\n\n#AIAgents #AIAutomation #SmallBusiness #AITesting #Automation"
-  },
-  {
-   "id": "quote02-wed23",
-   "due": "2026-12-23T13:00:00+00:00",
-   "text": "You will not find more time, you can only free it up. Hand over the repeat jobs, because they interrupt the work only you can do. Which repeat job would you free up first?",
-   "media": [
-    "brand-posts/quotes/Quote_02_Free_Up_Time.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads"
-   ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "You will not find more time, you can only free it up.\n\nNobody can add an hour to the working day, but a small business owner can remove jobs from it. AI automation can take over the repeat ones, such as confirming bookings or answering the same enquiry again and again.\n\nThat matters because those small jobs interrupt the work only you can do, and they pile up on busy days. If a booking confirmation takes 3 minutes and you send 10 a week, that is 30 minutes you could free up.\n\nI would hand over the job I repeat most often, because a tool does it the same way every time, and I would test it on one small job first.\n\nThe catch is that setting a tool up takes some time at the start.\n\nWhich repeat job would you free up first?\n\n#AIAutomation #AIAgents #SmallBusiness"
-  },
-  {
-   "id": "video1-thu24",
-   "due": "2026-12-24T13:00:00+00:00",
-   "text": "Your listings are invisible in other languages. Here is the AI fix.\n\nI would translate as I list because that time comes back every week. I made a short explainer. Which language would you add first?",
-   "media": [
-    "brand-posts/videos/video_1.mp4"
-   ],
-   "channels": [
-    "twitter",
-    "threads"
-   ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your listings are invisible in other languages, and you never find out.\nHere is how AI translation fixes it for a small business.\n\nPicture a shopper in Mexico opening your listing, failing to read the title and scrolling on. Researchers found better machine translated titles lifted eBay exports by 10.9%.\n\nMe personally? I would use a tool that translates as I list because that time comes back every week, and I would start with my best sellers.\n\nThe catch is that this was one huge marketplace, so a small shop may see less.\n\nLesson learned? In another language, the translation is part of the product.\n\nI made a short explainer on the study. Which language would you add first?\n\n#AIAutomation #AIAgents #SmallBusiness #AITranslation #Ecommerce"
-  },
-  {
-   "id": "post27-fri25",
-   "due": "2026-12-25T13:00:00+00:00",
-   "text": "Your AI will send a wrong message one day. Catch it first.\n\nLet it draft, then send the draft to you for one tap.\n\nI would start every automation like this because a few seconds of checking cost less than one wrong message. Which automation stays in approval mode longest?",
-   "media": [
-    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-1.png",
-    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-2.png",
-    "brand-posts/post27/Post27_Your_AI_Will_Send_A_Wrong_Message_Catch_It_First_Slide-3.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads"
-   ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your AI will send a wrong message one day. The only question is whether you catch it first.\nHere is the one approval step that keeps AI automation safe for a small business.\n\nPicture an AI that drafts replies to customers and sends each draft to you for one tap before anything goes out.\n\nMy move? I would start every new automation in approval mode because one wrong message sent automatically costs more than a few seconds of checking.\n\nThe catch is that approving without reading defeats the point, so read each draft at first.\n\nLesson learned? Trust is earned in drafts, not given on day one.\n\nWhich automation would you keep in approval mode longest?\n\n#AIAutomation #AIAgents #SmallBusiness #AISafety #Automation"
-  },
-  {
-   "id": "post28-sat26",
+   "id": "post40-sat26",
    "due": "2026-12-26T13:00:00+00:00",
-   "text": "Your AI agent is failing because you gave it 10 jobs.\n\nScope it in 4 lines: one job, its inputs, what a good result looks like, what it must never do.\n\nI would start with one job because a narrow job is easy to test. What is the one job for your agent?",
+   "text": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. My check for any AI itinerary is to ask it to list the arrival time, transfer time, departure time, source and fallback for each connection, and to flag anything missing.\n\nWhat would you ask the agent to check before you agreed to the trip?",
+   "text_linkedin": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. My check for any AI itinerary is to ask it to list the arrival time, transfer time, departure time, source and fallback for each connection, and to flag anything missing.\n\nWhat would you ask the agent to check before you agreed to the trip?",
    "media": [
-    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-1.png",
-    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-2.png",
-    "brand-posts/post28/Post28_Your_AI_Agent_Has_Too_Many_Jobs_Slide-3.png"
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-5.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-6.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-7.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-8.png"
    ],
+   "media_twitter": [
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/holiday-agent.pdf"
+   ],
+   "doc_title": "holiday-agent",
    "channels": [
     "twitter",
-    "threads"
+    "threads",
+    "linkedin"
    ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your AI agent is not failing because it is weak. It is failing because it has too many jobs.\nHere is how to scope an AI agent in 4 lines, so a small business gets reliable results.\n\nPicture an agent asked to answer emails, book meetings, update a spreadsheet and chase payments all at once. Mistakes pile up fast.\n\nStraight answer? I would give a new agent one job, written in one sentence, because a narrow job is easy to test and easy to fix.\n\nThe catch is that one job can feel too small, but you add the next job only after the first one works.\n\nLesson learned? Narrow first, wide later.\n\nWhat is the one job you would give your AI agent?\n\n#AIAgents #AIAutomation #SmallBusiness #AITools #Automation"
+   "threads_topic": "AI Threads"
   },
   {
-   "id": "post29-sun27",
+   "id": "post41-sun27",
    "due": "2026-12-27T13:00:00+00:00",
-   "text": "Why your AI automation suddenly stops working. Check:\n\n1. An expired login\n2. An app that changed\n3. New input\n4. A usage limit\n5. No failure alert\n\nI would add an alert to every automation because the silent breaks cost the most. Which has hit you most?",
+   "text": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nWhat is the most annoying thing you have had to repeat to support?",
+   "text_linkedin": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nWhat is the most annoying thing you have had to repeat to support?",
    "media": [
-    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-1.png",
-    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-2.png",
-    "brand-posts/post29/Post29_Why_Your_AI_Automation_Stops_Working_Slide-3.png"
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-5.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-6.png"
    ],
+   "media_twitter": [
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/order-number-twice.pdf"
+   ],
+   "doc_title": "order-number-twice",
    "channels": [
     "twitter",
-    "threads"
+    "threads",
+    "linkedin"
    ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your AI automation did not break for no reason. Usually something changed, and nobody told you.\nHere are 5 things to check, fastest first, so a small business gets its AI automation running again.\n\nPicture an automation that sends booking confirmations. One day an app changes a field name and the messages quietly stop for a week.\n\nIf I had to pick one thing, I would add a failure alert to every automation because the worst breaks are the silent ones, and I would want to hear about it before a customer does.\n\nThe catch is that alerts need a real person watching, so send them where you will actually see them.\n\nLesson learned? An automation without an alert is a guess.\n\nWhich failure has hit you most?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #Troubleshooting"
+   "threads_topic": "AI Threads"
   },
   {
-   "id": "quote03-mon28",
+   "id": "post42-mon28",
    "due": "2026-12-28T13:00:00+00:00",
-   "text": "Stop doing what a tool can repeat.\n\nYour best hours belong to the work only you can do. I would hand over my most repeated job first because a tool does it the same way every time. Which job would you hand over?",
+   "text": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nI would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, and mark each one as unknown until it is verified. This is a worked example with made up times, not a test of a specific tool.\n\nWould you risk the connection?",
+   "text_linkedin": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nI would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, and mark each one as unknown until it is verified. This is a worked example with made up times, not a test of a specific tool.\n\nWould you risk the connection?",
    "media": [
-    "brand-posts/quotes/Quote_03_Stop_Doing_What_A_Tool_Can_Repeat.png"
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-5.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-6.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/itinerary-delay.pdf"
+   ],
+   "doc_title": "itinerary-delay",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads"
+  },
+  {
+   "id": "quote07-tue29",
+   "due": "2026-12-29T13:00:00+00:00",
+   "text": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nWhat question on a form annoys you most?",
+   "text_linkedin": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nWhat question on a form annoys you most?",
+   "media": [
+    "brand-posts/quotes/Quote_07_A_Simpler_Form_Can_Beat_A_Smarter_Bot.png"
    ],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Stop doing what a tool can repeat.\nHere is why your best hours should go to the work only you can do.\n\nPicture a small business owner who spends every morning confirming bookings by hand, then has no energy left for the work that grows the business.\n\nMe personally? I would hand the most repeated job to an automation first because a tool does it the same way every time.\n\nThe catch is that setup takes a little time at the start.\n\nLesson learned? Free the hours, then spend them well.\n\nWhich repeat job would you hand over first?\n\n#AIAutomation #AIAgents #SmallBusiness #Automation #Productivity"
-  },
-  {
-   "id": "video3-tue29",
-   "due": "2026-12-29T13:00:00+00:00",
-   "text": "Your first interviews eat your whole week. An AI agent can hold them for you.\n\nI would let it open the conversation because it works at any hour, and I would read every transcript myself. Which first conversation takes most of your time?",
-   "media": [
-    "brand-posts/videos/video_3.mp4"
-   ],
-   "channels": [
-    "twitter",
-    "threads"
-   ],
-   "threads_topic": "AI Threads",
-   "text_linkedin": "Your first interviews eat your whole week. An AI agent can hold them for you.\nHere is what a study of 70,000 applicants found, for a small business that hires.\n\nInterviews run by an AI voice agent led to 12% more job offers, and those applicants were 18% more likely to start the job. Human recruiters still made the hiring decisions.\n\nHonestly? I would let an AI agent open first conversations for one simple role because it works at any hour, and I would read every transcript myself.\n\nThe catch is that this was high volume, entry level work.\n\nLesson learned? Let AI open the conversation and keep people for the decision.\n\nI made a short explainer on the study. Which first conversation takes most of your time?\n\n#AIAgents #AIAutomation #SmallBusiness #Hiring #Automation"
+   "threads_topic": "AI Threads"
   },
   {
    "id": "post30-2026-12-30",

@@ -38,7 +38,7 @@ Which decision would you leave to a person?""",
 
 Here is a fictional test. Advert A says apply by 15 January. Advert B says interviews begin in May. Advert C gives no date at all.
 
-An AI assistant can compare them in seconds, but only if it is told what to do with a missing date. My instruction would be: return the role, deadline, required documents and one quote for each deadline, write unknown where a date is missing, and do not infer dates. That last rule matters, because an assistant that guesses will put a wrong date in your calendar.
+An AI assistant can compare them in seconds, but only if it is told what to do with a missing date. My instruction would be: return the role, deadline, required documents and one quote for each deadline, write unknown where a date is missing, and do not infer dates, because an assistant that guesses will put a wrong date in your calendar.
 
 This is a worked example with made up adverts, so it shows the check and not how any tool performs.
 
