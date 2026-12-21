@@ -1,3 +1,5 @@
+> **21 Dec 2026: read PLAYBOOK_RULES.md first. It REPLACES everything below that conflicts (topic lock, cycle SS, hashtags, caption formats). Everything else below stays as reference.**
+
 # CAPTION RULE FOR X AND THREADS (20 Dec 2026, Abyan)
 X and Threads NEVER use hashtags (tags). Copy the LinkedIn caption but drop the hashtag line. LinkedIn keeps its 5 hashtags. (The Threads topic field "AI Threads" stays, it is not a hashtag.)
 X and Threads captions are the SAME as the LinkedIn caption, copy and paste, every post. Never a short version that shows the answers.

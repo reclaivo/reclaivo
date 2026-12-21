@@ -1,0 +1,50 @@
+# PLAYBOOK RULES (21 Dec 2026). THESE BEAT EVERY OLDER RULE IN RULES.md AND WEEKLY_PLAN.md
+
+Abyan chose "Replace": the 14 day playbook "Practical AI and better customer experiences" is now the plan. Sources: Abyan-Playbook.md, Abyan-Algorithm-Companion.md, Claude-Buffer-Brief.md (Runs A, B, C). Old topic lock (AI agents only), old cycle SS and the old hashtag rules are retired.
+
+## Always
+- Every reply to Abyan starts with "Abyan!", has no em dashes, ends with a separate "Your next task" section. Posts and captions: no dashes, no apostrophes, full forms (no contractions), British English, digits for numbers, times and prices.
+- Never AI slop. No engagement bait, no "comment AI", no sales, no cost breakdowns for the first 2 weeks. No invented work experience, clients, results or screenshots. Label fictional examples ("Fictional", "worked example", "thought experiment"). Never claim a test that was not run.
+- NO HASHTAGS on LinkedIn, X or Threads. Threads topic field "AI Threads" stays (topic field, not a hashtag) on every 13:00 Threads post.
+- Buffer only. Never touch his own X and Threads posts from Wed 23 Dec 01:00 (he handles them). Buffer cap 10 per channel, always leave 3 free. GitHub queue (queue/queue.json, post-queue.yml 06:30 and 18:30 UTC) posts first.
+
+## The 13:00 main post (London), one idea on all 3 channels
+Day: format and cover (dates: Day 1 = 21 Dec)
+1 C1 Would you let AI approve a refund? (post37, done)
+2 C2 Which of these three jobs closes first? (post38, done)
+3 C3 Two people want the last appointment (post39, done)
+4 Image: Make the next step obvious (quote06, done)
+5 Video: Your booking moved. Did the reminder? (25 Dec, 20 to 30 s, two fictional calendar cards, explain the old reminder)
+6 C1 Can an AI agent organise an entire holiday? (post40)
+7 C2 Why ask for my order number twice? (post41)
+8 C3 Would this itinerary survive a delay? (post42)
+9 Image: A simpler form can beat a smarter bot (quote07)
+10 Video: The last train leaves at 22:40 (30 Dec, 25 to 35 s, animate the travel arithmetic: lands 22:10, last train 22:40, 20 min to leave terminal, 15 to platform, arrive 22:45, five minutes late, ask for platform arrival time and a fallback)
+11 C1 When does AI make a task slower? (no invented timings; setup, correction, checking; stopwatch protocol)
+12 C2 Where is my refund? (rewrite three fictional status messages with clear next steps)
+13 C3 A customer asks for something outside policy (fictional gift return without a receipt; rigid refusal vs human handover)
+14 Image: The best question is the one you can check
+Then the cycle repeats: 3 carousels, 1 image, 1 video. Day 15 video "Would you let a bot approve this return?", 20 video "Which of these replies would reassure you?", 25 "Find the deadline that does not exist", 30 "What happens if the parcel arrives tomorrow?". Use the 20 editorial briefs and 8 curiosity ideas in the playbook for later cycles.
+C1 = text led (question, situation, three decisions, exception, conclusion). C2 = visual walkthrough (problem, sample input, marked up step, output, check, reader instruction). C3 = comparison (same task, criteria, option A, option B, awkward case, judgement). 6 to 9 slides each.
+
+## Slide and caption format
+- Photo carousel builder brand-posts/_builder/photocards.py (build_photo). Cover title size 120 plus one italic line (cover has its own text scale). EVERY OTHER SLIDE shares one larger text scale (the largest that fits the 1010 card, aim for 1.3 or more, trim copy rather than shrink text). Check on contact sheet that text is large and inside the card. One random colour photo per post not in photos/USED.md (append after building). Card 90 percent opaque, palette never repeats on consecutive carousels (violet, blue, lime). Last slide: a question plus "For enquiries: connect@abyanhammad.com".
+- Generator: brand-posts/_builder/gen_playbook_week.py (REBUILD=1 reuses the same photos). Make the second slide carry the example (put the useful detail early). Put the central insight in the caption.
+- Caption: first 2 lines give a useful detail, plain text, ends with one optional question, labelled fictional. LinkedIn caption is the master. X gets the same text in full. Threads gets the same text as a 2 part thread split at a paragraph break (500 character limit per part, part 1 carries the media, topic "AI Threads"). Day 1 is a single Threads post (494 characters).
+- LinkedIn carousel = ONE multi page PDF, file name and Buffer document title lowercase words joined by dashes, no digits (refund-decision, job-adverts, last-appointment, holiday-agent, order-number-twice, itinerary-delay). X: the first 4 slide PNGs (X maximum). Threads: all slide PNGs. Images/quotes are single images (cardlib.quote_card size 100).
+- Add alt text describing the actual visual where supported.
+- Videos: only the saved template v2 (brand-posts/video-template/hooks_v2). Frame 0 is the hook card, voiceover from second 0, never says his name, never reuse or regenerate old voiceovers (check ElevenLabs usage first, new voiceover per new video), template never edited. Videos are fictional worked examples, labelled "Fictional itinerary" or similar.
+
+## News (X only)
+At most one verified update per day on X, only if a primary announcement changes a real task. Give the date, who has access, a primary source link, one practical consequence and one limitation. If weak, use the slot for a practical example.
+
+## Profile text (Abyan pastes these himself, Claude cannot edit profiles)
+Never touch the LinkedIn headline or the X and Threads bios.
+
+## Measurement
+Buffer Insights exports (Run A and B in the brief) are manual. Record shared idea ID (D06-TRAVEL style), 48 hour and 7 day readings. Day 7 review (27 Dec) and Day 14 review (3 Jan): check who can enter the conversation, which examples prompted stories or objections, pick one recurring subject, one format to improve, one to retire.
+
+## Pipeline duties
+- Saturday task: top up the next week (13:00 post per playbook day, plus extra week in GitHub queue), no Monid based topic changes: trends are only used to choose practical wording, topic stays practical AI and customer experience.
+- Sunday task: verify the next 7 days exist on all 3 channels with correct media, X and Threads text matching LinkedIn, no hashtags, 2 part Threads where needed.
+- Friday task: make the video for the next video day following the template, with a new voiceover, and send it to Abyan for approval (do not schedule until approved).
