@@ -1,0 +1,7 @@
+A simpler form can beat a smarter bot.
+
+Picture a fictional returns form that asks for the order number, then the chat asks for it again. I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.
+
+A bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.
+
+What question on a form annoys you most?

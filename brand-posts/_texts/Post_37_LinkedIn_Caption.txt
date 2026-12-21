@@ -1,0 +1,9 @@
+Would you let AI approve a refund?
+
+Imagine a parcel is 3 days late. The customer wants their money back. The tracking page says it is out for delivery.
+
+I would let the assistant find the order and draft a clear update. I would want somebody to check the delivery status and the shop policy before approving a refund, because that step moves money.
+
+The part I would test first is what happens if the parcel arrives while the request is still open.
+
+Which decision would you leave to a person?

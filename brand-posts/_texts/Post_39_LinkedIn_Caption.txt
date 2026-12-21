@@ -1,0 +1,9 @@
+Two people want the last appointment.
+
+Imagine a fictional barber with one slot left at 4 pm. Two customers ask within the same minute. A booking tool that confirms instantly gives both of them a yes, and one of them arrives to find the chair taken.
+
+Checking availability again before confirming is a few seconds slower, but it tells the second customer the truth. A waiting list or a callback then gives them a next step.
+
+This is a thought experiment, not a test of any product. The awkward case is a cancellation: who is offered the slot first, and who confirms it?
+
+Would you take a waiting list or a callback?

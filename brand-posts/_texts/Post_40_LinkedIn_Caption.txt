@@ -1,0 +1,7 @@
+The itinerary looks fine until you notice the last train.
+
+Imagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.
+
+This is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. My check for any AI itinerary is to ask it to list the arrival time, transfer time, departure time, source and fallback for each connection, and to flag anything missing.
+
+What would you ask the agent to check before you agreed to the trip?

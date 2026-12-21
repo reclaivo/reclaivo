@@ -17,3 +17,9 @@ photo_048.jpg
 photo_098.jpg
 photo_346.jpg
 photo_054.jpg
+photo_356.jpg
+photo_127.jpg
+photo_097.jpg
+photo_076.jpg
+photo_113.jpg
+photo_273.jpg
