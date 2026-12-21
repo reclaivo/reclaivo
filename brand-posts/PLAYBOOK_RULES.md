@@ -116,3 +116,5 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 
 ## NO COLONS (Abyan, 21 Dec 2026, standing)
 Never use the colon character anywhere in captions, alt text, slide text or replies. Write "Lesson learned, ..." and "Next up, ..." with a comma. Write times in words style such as 10.40 pm, never 22:40. Rewrite sentences that would need a colon (for example "they are X, Y and Z" or two short sentences). The Sunday check flags any colon in a caption or alt text.
+
+NO COLONS, extended (Abyan, 21 Dec 2026, 07:49). Applies to every future caption, alt text, slide image, PDF text, table slide, video on screen text, subtitle and voiceover script. Times are written like 10.40 pm, never 22:40. The older "colon or comma" wording in any task prompt is void, use a comma. Existing already built slides and the Day 5 video are left as they are. The Friday, Saturday and Sunday tasks must grep new captions, alt text and slide text for the colon character before scheduling, and fix any hit.
