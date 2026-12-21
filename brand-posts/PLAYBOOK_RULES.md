@@ -83,3 +83,4 @@ The playbook decides content and limits (no hashtags, no sales, fictional exampl
 - Keep every table to 3 or 4 rows and 3 or 4 columns, short cells, one note line under it that says it is fictional where it is.
 - Rebuild the PDF and PNGs from the same slides, and write alt text for each slide (table alt text lists the rows in words).
 - CARD OPACITY (Abyan, 21 Dec 2026, standing): every photo card is fully opaque, 100 percent (CARD_ALPHA = 1.0 in photocards.py), for all posts, scheduled and future. All posts 37 to 48 were rebuilt that way with gen_tables.py. Never lower it.
+- GRAMMAR CHECK (Abyan, 21 Dec 2026, standing): every table row label, slide question and caption sentence must be plain, correct English a reader understands first time. Read each one aloud before building (for example "Does the customer hear the truth?", never "Is the customer told the truth?"). Fix any clumsy passive or odd phrasing before it reaches a slide, caption or alt text.
