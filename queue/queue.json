@@ -1,416 +1,402 @@
 {
-  "items": [
-    {
-      "id": "video2-fri25",
-      "due": "2026-12-25T13:00:00+00:00",
-      "text": "A chatbot lifted online sales by 16.3%. Not after the sale. Before it.\n\nIn field experiments on a large retail platform, a chatbot that answered questions before the sale raised the share of shoppers who bought by 21.7%. The comparison group had no live support.\n\nA shopper with one unanswered question simply leaves, and the shop never finds out. If I had to pick one thing, I would let a chatbot answer the repeat questions with only your own product details as its source, because it cannot guess what it was never told. I would read its first answers myself before customers do, because that is where wrong answers show up.\n\nThe limit is that the tests ran on one big platform, so a small shop may see less.\n\nNext up: a holiday plan and one train.\n\nWhich question do customers ask you most?",
-      "media": [
-        "brand-posts/videos/video_2.mp4"
-      ],
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "text_linkedin": "A chatbot lifted online sales by 16.3%. Not after the sale. Before it.\n\nIn field experiments on a large retail platform, a chatbot that answered questions before the sale raised the share of shoppers who bought by 21.7%. The comparison group had no live support.\n\nA shopper with one unanswered question simply leaves, and the shop never finds out. If I had to pick one thing, I would let a chatbot answer the repeat questions with only your own product details as its source, because it cannot guess what it was never told. I would read its first answers myself before customers do, because that is where wrong answers show up.\n\nThe limit is that the tests ran on one big platform, so a small shop may see less.\n\nNext up: a holiday plan and one train.\n\nWhich question do customers ask you most?",
-      "tag_id": "6b28a1541ade8fa540e27561",
-      "alt_text": []
-    },
-    {
-      "id": "post40-sat26",
-      "due": "2026-12-26T13:00:00+00:00",
-      "text": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. Straight answer? I would ask any AI itinerary tool to list the arrival time, transfer time, departure time, source and fallback for each connection, because a plan with a missing transfer time only looks finished.\n\nNext up: a delayed flight.\n\nWhat would you ask the agent to check before you agreed to the trip?",
-      "text_linkedin": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. Straight answer? I would ask any AI itinerary tool to list the arrival time, transfer time, departure time, source and fallback for each connection, because a plan with a missing transfer time only looks finished.\n\nNext up: a delayed flight.\n\nWhat would you ask the agent to check before you agreed to the trip?",
-      "media": [
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-5.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-6.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-7.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-8.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
-        "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/holiday-agent.pdf"
-      ],
-      "doc_title": "holiday-agent",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a1550a2e7b2b42b8c0e1",
-      "alt_text": [
-        "Slide 1 of 8: Can an AI agent organise an entire holiday? A fictional trip, one timing check",
-        "Slide 2 of 8: The trip. Fictional trip. Land at 22:10. Last train at 22:40. Hotel desk closes at midnight.",
-        "Slide 3 of 8: The brief. Two travellers, hand luggage, public transport and a hotel with a fixed check in time. Ask it to plan only.",
-        "Slide 4 of 8: The timeline. Allow 20 minutes to leave the terminal. Allow 15 minutes to reach the platform.",
-        "Slide 5 of 8: The conflict. Arrival at the platform: 22:45. The proposed connection misses by 5 minutes, even with an on time flight.",
-        "Slide 6 of 8: The backup. Does a later coach exist? Can the hotel confirm late check in? Mark both unknown until verified.",
-        "Slide 7 of 8: Copy this instruction. For each connection, list arrival time, transfer time, departure time, source and fallback. Flag missing details.",
-        "Slide 8 of 8: The check. Which detail would you verify before paying? Next up: a delayed flight."
-      ]
-    },
-    {
-      "id": "post41-sun27",
-      "due": "2026-12-27T13:00:00+00:00",
-      "text": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
-      "text_linkedin": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
-      "media": [
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-5.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
-        "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/order-number-twice.pdf"
-      ],
-      "doc_title": "order-number-twice",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a1551ade8fa540e27634",
-      "alt_text": [
-        "Slide 1 of 5: Why ask for my order number twice? A fictional handover, before and after",
-        "Slide 2 of 5: Before. Fictional returns chat. Bot: What is your order number? Customer: 48213. Agent: Your order number?",
-        "Slide 3 of 5: Before and after table. Order number: asked for twice, then carried across. Reason for contact: lost, then carried across. Agent first line: Your order number? then I can see order 48213.",
-        "Slide 4 of 5: What must travel. The order number. What the customer asked. What was already tried. Anything promised.",
-        "Slide 5 of 5: The check. Fix the handover before changing the chatbot. What is the most annoying thing to repeat to support?"
-      ]
-    },
-    {
-      "id": "post42-mon28",
-      "due": "2026-12-28T13:00:00+00:00",
-      "text": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
-      "text_linkedin": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
-      "media": [
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-5.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-6.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
-        "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/itinerary-delay.pdf"
-      ],
-      "doc_title": "itinerary-delay",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a156e5e3a1422b48e174",
-      "alt_text": [
-        "Slide 1 of 6: Would this itinerary survive a delay? A fictional plan, two delays",
-        "Slide 2 of 6: The plan. Fictional trip. Flight lands at 21:00. Last train at 22:40. Hotel desk closes at midnight.",
-        "Slide 3 of 6: As written. 100 minutes between landing and the train. It looks safe.",
-        "Slide 4 of 6: With the transfer. Add 35 minutes to leave the airport and reach the platform. The real buffer is 65 minutes.",
-        "Slide 5 of 6: Add a delay. 60 minutes late: 5 minutes to spare. 90 minutes late: the last train has gone.",
-        "Slide 6 of 6: The judgement. A plan needs a fallback, not just a time. Ask for the next coach, a taxi and late check in. Would you risk the connection?"
-      ]
-    },
-    {
-      "id": "quote07-tue29",
-      "due": "2026-12-29T13:00:00+00:00",
-      "text": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
-      "text_linkedin": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
-      "media": [
-        "brand-posts/quotes/Quote_07_A_Simpler_Form_Can_Beat_A_Smarter_Bot.png"
-      ],
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a1571ade8fa540e276ec",
-      "alt_text": [
-        "A simpler form can beat a smarter bot. Remove one field before you automate the rest."
-      ]
-    },
-    {
-      "id": "post43-wed31",
-      "due": "2026-12-31T13:00:00+00:00",
-      "text": "When does AI make a task slower?\n\nThree costs hide inside a quick AI answer: setup, correction and checking. Setup is writing the instruction and choosing the tool. Correction is fixing the wrong names and tone. Checking is reading every line against the source.\n\nThis is a thought experiment with no timings, because I have not measured it. A rare task may never repay its setup, while a weekly one might.\n\nIf I had to pick one thing, I would run a stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down, because a feeling of being faster is not a measurement.\n\nNext up: three refund messages, rewritten.\n\nWhat did you go back to doing manually?",
-      "text_linkedin": "When does AI make a task slower?\n\nThree costs hide inside a quick AI answer: setup, correction and checking. Setup is writing the instruction and choosing the tool. Correction is fixing the wrong names and tone. Checking is reading every line against the source.\n\nThis is a thought experiment with no timings, because I have not measured it. A rare task may never repay its setup, while a weekly one might.\n\nIf I had to pick one thing, I would run a stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down, because a feeling of being faster is not a measurement.\n\nNext up: three refund messages, rewritten.\n\nWhat did you go back to doing manually?",
-      "media": [
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-1.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-2.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-3.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-4.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-5.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-6.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-7.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-1.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-2.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-3.png",
-        "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/slower-task.pdf"
-      ],
-      "doc_title": "slower-task",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15869ca630ae26e7fa4",
-      "alt_text": [
-        "Slide 1 of 7: When does AI make a task slower? Setup, correction and checking",
-        "Slide 2 of 7: The situation. Thought experiment. You ask AI to tidy 20 customer replies. It feels quick. Is it?",
-        "Slide 3 of 7: Cost 1: setup. Writing the instruction, pasting the text and choosing the tool.",
-        "Slide 4 of 7: Cost 2: correction. Fixing the wrong names, the wrong tone and the missing detail.",
-        "Slide 5 of 7: Cost 3: checking. Reading every line against the source. This is the cost people forget.",
-        "Slide 6 of 7: The exception. A rare task may never repay its setup. A weekly task might.",
-        "Slide 7 of 7: Run your own test. Time the task by hand. Time it with AI, including setup, correction and checking. What did you go back to doing manually?"
-      ]
-    },
-    {
-      "id": "post44-thu01",
-      "due": "2027-01-01T13:00:00+00:00",
-      "text": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
-      "text_linkedin": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
-      "media": [
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
-        "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/refund-update.pdf"
-      ],
-      "doc_title": "refund-update",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a159f2c012c1b79ff863",
-      "alt_text": [
-        "Slide 1 of 4: Where is my refund? Three fictional status messages, rewritten",
-        "Slide 2 of 4: What is missing. Table of three fictional messages: Your request is being processed. Refund pending. We are looking into it. None says who has it, the next step or when.",
-        "Slide 3 of 4: Rewritten. Each message now names an owner, a next step and a time, for example by 5 pm tomorrow.",
-        "Slide 4 of 4: Use this. A useful update says who has it, what happens next and when you will hear. Which message would stop you contacting support again?"
-      ]
-    },
-    {
-      "id": "post45-fri02",
-      "due": "2027-01-02T13:00:00+00:00",
-      "text": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
-      "text_linkedin": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
-      "media": [
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-5.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-6.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-7.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
-        "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/outside-policy.pdf"
-      ],
-      "doc_title": "outside-policy",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15a544619e1605ab1da",
-      "alt_text": [
-        "Slide 1 of 7: A customer asks for something outside policy. A fictional gift return, no receipt",
-        "Slide 2 of 7: Same task. Fictional shop. A customer has a gift and no receipt. Policy says: no receipt, no refund.",
-        "Slide 3 of 7: The criteria. Is the customer treated fairly? Is the shop protected? Is the next step clear?",
-        "Slide 4 of 7: Option A: rigid refusal. Sorry, we cannot help without a receipt. The customer is stuck, with no next step.",
-        "Slide 5 of 7: Option B: human handover. I have passed this to a colleague with the details. You will hear by tomorrow. An exception gets a decision from a person.",
-        "Slide 6 of 7: The awkward case. The gift was bought somewhere else. A person can say so. A rule cannot.",
-        "Slide 7 of 7: The judgement. Let the bot collect the details. Let a person decide the exception. Which exceptions deserve a person?"
-      ]
-    },
-    {
-      "id": "quote08-sun03",
-      "due": "2027-01-03T13:00:00+00:00",
-      "text": "The best question is the one you can check.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. Honestly? I would always ask for the sentence behind a date, because a question with a visible source takes seconds to verify and a confident answer without one takes much longer.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nNext up: would you let a bot approve a return?\n\nShould the next worked example be about subscriptions or lost screenshots?",
-      "text_linkedin": "The best question is the one you can check.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. Honestly? I would always ask for the sentence behind a date, because a question with a visible source takes seconds to verify and a confident answer without one takes much longer.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nNext up: would you let a bot approve a return?\n\nShould the next worked example be about subscriptions or lost screenshots?",
-      "media": [
-        "brand-posts/quotes/Quote_08_The_Best_Question_Is_One_You_Can_Check.png"
-      ],
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15b544619e1605ab3be",
-      "alt_text": [
-        "The best question is the one you can check. Ask for the source sentence, not a confident answer."
-      ]
-    },
-    {
-      "id": "post46-tue05",
-      "due": "2027-01-05T13:00:00+00:00",
-      "text": "Which five decisions deserve human approval?\n\nTwo questions rank them: how big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nMy move? I would let sorting, labelling and drafting run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nNext up: a barber with a last minute cancellation.\n\nWhich decision would you add to the list?",
-      "text_linkedin": "Which five decisions deserve human approval?\n\nTwo questions rank them: how big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nMy move? I would let sorting, labelling and drafting run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nNext up: a barber with a last minute cancellation.\n\nWhich decision would you add to the list?",
-      "media": [
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-5.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-6.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-7.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-8.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
-        "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/human-approval.pdf"
-      ],
-      "doc_title": "human-approval",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15c0a2e7b2b42b8c147",
-      "alt_text": [
-        "Slide 1 of 8: Which five decisions deserve human approval? Ranked by consequence and reversal",
-        "Slide 2 of 8: The rule. Ask two questions. How big is the consequence? How easy is it to undo?",
-        "Slide 3 of 8: 1. Sending money. Big consequence, hard to undo. A person approves.",
-        "Slide 4 of 8: 2. Deleting records. Hard to undo. A person approves.",
-        "Slide 5 of 8: 3. Promising a date. Customers plan around it. A person approves.",
-        "Slide 6 of 8: 4. Replying to a complaint. Tone is easy to get wrong. A person reads it first.",
-        "Slide 7 of 8: 5. Changing a price. Many customers see it at once. A person approves.",
-        "Slide 8 of 8: What AI can do alone. Sorting, labelling and drafting, because each is easy to undo. Which decision would you add?"
-      ]
-    },
-    {
-      "id": "post47-wed06",
-      "due": "2027-01-06T13:00:00+00:00",
-      "text": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
-      "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
-      "media": [
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
-        "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/waiting-list.pdf"
-      ],
-      "doc_title": "waiting-list",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15d1ade8fa540e27914",
-      "alt_text": [
-        "Slide 1 of 4: How should a barber handle a last minute cancellation? A fictional waiting list flow",
-        "Slide 2 of 4: The problem. Fictional barber. A 4 pm customer cancels at 2 pm. Three people are on the waiting list.",
-        "Slide 3 of 4: The flow. Offer the slot to the first person only, hold it for a short fixed time, then move on to the next person if there is no reply.",
-        "Slide 4 of 4: The check. No one is double booked. Everyone hears the truth."
-      ]
-    },
-    {
-      "id": "post48-thu07",
-      "due": "2027-01-07T13:00:00+00:00",
-      "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. Straight answer? I would score each option on three things: is it fast, is it correct, and can you check it easily, because the fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is the step to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nNext up: one small action, in an image.\n\nWhich would you pick?",
-      "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. Straight answer? I would score each option on three things: is it fast, is it correct, and can you check it easily, because the fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is the step to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nNext up: one small action, in an image.\n\nWhich would you pick?",
-      "media": [
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-5.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-6.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-7.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-8.png"
-      ],
-      "media_twitter": [
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
-        "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png"
-      ],
-      "media_linkedin": [
-        "brand-posts/pdf/chatbot-or-agent.pdf"
-      ],
-      "doc_title": "chatbot-or-agent",
-      "channels": [
-        "twitter",
-        "threads",
-        "linkedin"
-      ],
-      "threads_topic": "AI Threads",
-      "tag_id": "6b28a15d1ade8fa540e27915",
-      "alt_text": [
-        "Slide 1 of 8: Manual work, chatbot or agent? One task, one scoring rule",
-        "Slide 2 of 8: Same task. Thought experiment. A customer asks to change a booking date.",
-        "Slide 3 of 8: The criteria. Is it fast? Is it correct? Can you check it easily?",
-        "Slide 4 of 8: Option A: manual. A person reads the request and edits the booking. Slow, but easy to check.",
-        "Slide 5 of 8: Option B: chatbot. It answers questions and links to a form. Fast, but it cannot change the booking.",
-        "Slide 6 of 8: Option C: agent. It changes the booking for the customer. Fast, but a wrong change must be caught.",
-        "Slide 7 of 8: The awkward case. The new date clashes with another booking. Who notices?",
-        "Slide 8 of 8: The judgement. Chatbot for questions. A person checks the change. Which would you pick?"
-      ]
-    }
-  ]
+ "items": [
+  {
+   "id": "video2-fri25",
+   "due": "2026-12-25T13:00:00+00:00",
+   "text": "A chatbot lifted online sales by 16.3%. Not after the sale. Before it.\n\nIn field experiments on a large retail platform, a chatbot that answered questions before the sale raised the share of shoppers who bought by 21.7%. The comparison group had no live support.\n\nA shopper with one unanswered question simply leaves, and the shop never finds out. If I had to pick one thing, I would let a chatbot answer the repeat questions with only your own product details as its source, because it cannot guess what it was never told. I would read its first answers myself before customers do, because that is where wrong answers show up.\n\nThe limit is that the tests ran on one big platform, so a small shop may see less.\n\nNext up: a holiday plan and one train.\n\nWhich question do customers ask you most?",
+   "media": [
+    "brand-posts/videos/video_2.mp4"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "text_linkedin": "A chatbot lifted online sales by 16.3%. Not after the sale. Before it.\n\nIn field experiments on a large retail platform, a chatbot that answered questions before the sale raised the share of shoppers who bought by 21.7%. The comparison group had no live support.\n\nA shopper with one unanswered question simply leaves, and the shop never finds out. If I had to pick one thing, I would let a chatbot answer the repeat questions with only your own product details as its source, because it cannot guess what it was never told. I would read its first answers myself before customers do, because that is where wrong answers show up.\n\nThe limit is that the tests ran on one big platform, so a small shop may see less.\n\nNext up: a holiday plan and one train.\n\nWhich question do customers ask you most?",
+   "tag_id": "6b28a1541ade8fa540e27561",
+   "alt_text": []
+  },
+  {
+   "id": "post40-sat26",
+   "due": "2026-12-26T13:00:00+00:00",
+   "text": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. Straight answer? I would ask any AI itinerary tool to list the arrival time, transfer time, departure time, source and fallback for each connection, because a plan with a missing transfer time only looks finished.\n\nNext up: a delayed flight.\n\nWhat would you ask the agent to check before you agreed to the trip?",
+   "text_linkedin": "The itinerary looks fine until you notice the last train.\n\nImagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.\n\nThis is a worked example with made up times. It proves the timing conflict, not that a particular AI model would miss it. Straight answer? I would ask any AI itinerary tool to list the arrival time, transfer time, departure time, source and fallback for each connection, because a plan with a missing transfer time only looks finished.\n\nNext up: a delayed flight.\n\nWhat would you ask the agent to check before you agreed to the trip?",
+   "media": [
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-5.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-6.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-7.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-8.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png",
+    "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/holiday-agent.pdf"
+   ],
+   "doc_title": "holiday-agent",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a1550a2e7b2b42b8c0e1",
+   "alt_text": [
+    "Slide 1 of 8: Can an AI agent organise an entire holiday? A fictional trip, one timing check",
+    "Slide 2 of 8: The trip. Fictional trip. Land at 22:10. Last train at 22:40. Hotel desk closes at midnight.",
+    "Slide 3 of 8: The brief. Two travellers, hand luggage, public transport and a hotel with a fixed check in time. Ask it to plan only.",
+    "Slide 4 of 8: The timeline. Allow 20 minutes to leave the terminal. Allow 15 minutes to reach the platform.",
+    "Slide 5 of 8: The conflict. Arrival at the platform: 22:45. The proposed connection misses by 5 minutes, even with an on time flight.",
+    "Slide 6 of 8: The backup. Does a later coach exist? Can the hotel confirm late check in? Mark both unknown until verified.",
+    "Slide 7 of 8: Copy this instruction. For each connection, list arrival time, transfer time, departure time, source and fallback. Flag missing details.",
+    "Slide 8 of 8: The check. Which detail would you verify before paying? Next up: a delayed flight."
+   ]
+  },
+  {
+   "id": "post41-sun27",
+   "due": "2026-12-27T13:00:00+00:00",
+   "text": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
+   "text_linkedin": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
+   "media": [
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-5.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png",
+    "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/order-number-twice.pdf"
+   ],
+   "doc_title": "order-number-twice",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a1551ade8fa540e27634",
+   "alt_text": [
+    "Slide 1 of 5: Why ask for my order number twice? A fictional handover, before and after",
+    "Slide 2 of 5: Before. Fictional returns chat. Bot: What is your order number? Customer: 48213. Agent: Your order number?",
+    "Slide 3 of 5: Before and after table. Order number: asked for twice, then carried across. Reason for contact: lost, then carried across. Agent first line: Your order number? then I can see order 48213.",
+    "Slide 4 of 5: What must travel. The order number. What the customer asked. What was already tried. Anything promised.",
+    "Slide 5 of 5: The check. Fix the handover before changing the chatbot. What is the most annoying thing to repeat to support?"
+   ]
+  },
+  {
+   "id": "post42-mon28",
+   "due": "2026-12-28T13:00:00+00:00",
+   "text": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
+   "text_linkedin": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
+   "media": [
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png",
+    "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/itinerary-delay.pdf"
+   ],
+   "doc_title": "itinerary-delay",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a156e5e3a1422b48e174",
+   "alt_text": [
+    "Slide 1 of 4: Would this itinerary survive a delay? A fictional plan, two delays",
+    "Slide 2 of 4: The plan. Fictional trip. Flight lands at 21:00. Last train at 22:40. Hotel desk closes at midnight.",
+    "Slide 3 of 4: The delay check. Table. As written: 100 minutes to spare, looks safe. With the 35 minute transfer: 65 minutes, tighter. Flight 60 minutes late: 5 minutes, barely. Flight 90 minutes late: none, train gone.",
+    "Slide 4 of 4: The judgement. A plan needs a fallback, not just a time. Ask for the next coach, a taxi and late check in. Would you risk the connection?"
+   ]
+  },
+  {
+   "id": "quote07-tue29",
+   "due": "2026-12-29T13:00:00+00:00",
+   "text": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
+   "text_linkedin": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
+   "media": [
+    "brand-posts/quotes/Quote_07_A_Simpler_Form_Can_Beat_A_Smarter_Bot.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a1571ade8fa540e276ec",
+   "alt_text": [
+    "A simpler form can beat a smarter bot. Remove one field before you automate the rest."
+   ]
+  },
+  {
+   "id": "post43-wed31",
+   "due": "2026-12-31T13:00:00+00:00",
+   "text": "When does AI make a task slower?\n\nThree costs hide inside a quick AI answer: setup, correction and checking. Setup is writing the instruction and choosing the tool. Correction is fixing the wrong names and tone. Checking is reading every line against the source.\n\nThis is a thought experiment with no timings, because I have not measured it. A rare task may never repay its setup, while a weekly one might.\n\nIf I had to pick one thing, I would run a stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down, because a feeling of being faster is not a measurement.\n\nNext up: three refund messages, rewritten.\n\nWhat did you go back to doing manually?",
+   "text_linkedin": "When does AI make a task slower?\n\nThree costs hide inside a quick AI answer: setup, correction and checking. Setup is writing the instruction and choosing the tool. Correction is fixing the wrong names and tone. Checking is reading every line against the source.\n\nThis is a thought experiment with no timings, because I have not measured it. A rare task may never repay its setup, while a weekly one might.\n\nIf I had to pick one thing, I would run a stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down, because a feeling of being faster is not a measurement.\n\nNext up: three refund messages, rewritten.\n\nWhat did you go back to doing manually?",
+   "media": [
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-1.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-2.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-3.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-4.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-5.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-6.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-7.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-1.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-2.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-3.png",
+    "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/slower-task.pdf"
+   ],
+   "doc_title": "slower-task",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15869ca630ae26e7fa4",
+   "alt_text": [
+    "Slide 1 of 7: When does AI make a task slower? Setup, correction and checking",
+    "Slide 2 of 7: The situation. Thought experiment. You ask AI to tidy 20 customer replies. It feels quick. Is it?",
+    "Slide 3 of 7: Cost 1: setup. Writing the instruction, pasting the text and choosing the tool.",
+    "Slide 4 of 7: Cost 2: correction. Fixing the wrong names, the wrong tone and the missing detail.",
+    "Slide 5 of 7: Cost 3: checking. Reading every line against the source. This is the cost people forget.",
+    "Slide 6 of 7: The exception. A rare task may never repay its setup. A weekly task might.",
+    "Slide 7 of 7: Run your own test. Time the task by hand. Time it with AI, including setup, correction and checking. What did you go back to doing manually?"
+   ]
+  },
+  {
+   "id": "post44-thu01",
+   "due": "2027-01-01T13:00:00+00:00",
+   "text": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
+   "text_linkedin": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
+   "media": [
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
+    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/refund-update.pdf"
+   ],
+   "doc_title": "refund-update",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a159f2c012c1b79ff863",
+   "alt_text": [
+    "Slide 1 of 4: Where is my refund? Three fictional status messages, rewritten",
+    "Slide 2 of 4: What is missing. Table of three fictional messages: Your request is being processed. Refund pending. We are looking into it. None says who has it, the next step or when.",
+    "Slide 3 of 4: Rewritten. Each message now names an owner, a next step and a time, for example by 5 pm tomorrow.",
+    "Slide 4 of 4: Use this. A useful update says who has it, what happens next and when you will hear. Which message would stop you contacting support again?"
+   ]
+  },
+  {
+   "id": "post45-fri02",
+   "due": "2027-01-02T13:00:00+00:00",
+   "text": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
+   "text_linkedin": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
+   "media": [
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-5.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
+    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/outside-policy.pdf"
+   ],
+   "doc_title": "outside-policy",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15a544619e1605ab1da",
+   "alt_text": [
+    "Slide 1 of 5: A customer asks for something outside policy. A fictional gift return, no receipt",
+    "Slide 2 of 5: Same task. Fictional shop. A customer has a gift and no receipt. Policy says: no receipt, no refund.",
+    "Slide 3 of 5: The criteria. Table comparing A, refusal, with B, handover. Is the customer treated fairly? No, stuck for A, yes for B. Is the shop protected? Yes for A, yes with a person deciding for B. Is the next step clear? No for A, yes by tomorrow for B.",
+    "Slide 4 of 5: The awkward case. The gift was bought somewhere else. A person can say so. A rule cannot.",
+    "Slide 5 of 5: The judgement. Let the bot collect the details. Let a person decide the exception. Which exceptions deserve a person?"
+   ]
+  },
+  {
+   "id": "quote08-sun03",
+   "due": "2027-01-03T13:00:00+00:00",
+   "text": "The best question is the one you can check.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. Honestly? I would always ask for the sentence behind a date, because a question with a visible source takes seconds to verify and a confident answer without one takes much longer.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nNext up: would you let a bot approve a return?\n\nShould the next worked example be about subscriptions or lost screenshots?",
+   "text_linkedin": "The best question is the one you can check.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. Honestly? I would always ask for the sentence behind a date, because a question with a visible source takes seconds to verify and a confident answer without one takes much longer.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nNext up: would you let a bot approve a return?\n\nShould the next worked example be about subscriptions or lost screenshots?",
+   "media": [
+    "brand-posts/quotes/Quote_08_The_Best_Question_Is_One_You_Can_Check.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15b544619e1605ab3be",
+   "alt_text": [
+    "The best question is the one you can check. Ask for the source sentence, not a confident answer."
+   ]
+  },
+  {
+   "id": "post46-tue05",
+   "due": "2027-01-05T13:00:00+00:00",
+   "text": "Which five decisions deserve human approval?\n\nTwo questions rank them: how big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nMy move? I would let sorting, labelling and drafting run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nNext up: a barber with a last minute cancellation.\n\nWhich decision would you add to the list?",
+   "text_linkedin": "Which five decisions deserve human approval?\n\nTwo questions rank them: how big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nMy move? I would let sorting, labelling and drafting run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nNext up: a barber with a last minute cancellation.\n\nWhich decision would you add to the list?",
+   "media": [
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-5.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-6.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-7.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-8.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
+    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/human-approval.pdf"
+   ],
+   "doc_title": "human-approval",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15c0a2e7b2b42b8c147",
+   "alt_text": [
+    "Slide 1 of 8: Which five decisions deserve human approval? Ranked by consequence and reversal",
+    "Slide 2 of 8: The rule. Ask two questions. How big is the consequence? How easy is it to undo?",
+    "Slide 3 of 8: 1. Sending money. Big consequence, hard to undo. A person approves.",
+    "Slide 4 of 8: 2. Deleting records. Hard to undo. A person approves.",
+    "Slide 5 of 8: 3. Promising a date. Customers plan around it. A person approves.",
+    "Slide 6 of 8: 4. Replying to a complaint. Tone is easy to get wrong. A person reads it first.",
+    "Slide 7 of 8: 5. Changing a price. Many customers see it at once. A person approves.",
+    "Slide 8 of 8: What AI can do alone. Sorting, labelling and drafting, because each is easy to undo. Which decision would you add?"
+   ]
+  },
+  {
+   "id": "post47-wed06",
+   "due": "2027-01-06T13:00:00+00:00",
+   "text": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
+   "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
+   "media": [
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
+    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/waiting-list.pdf"
+   ],
+   "doc_title": "waiting-list",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15d1ade8fa540e27914",
+   "alt_text": [
+    "Slide 1 of 4: How should a barber handle a last minute cancellation? A fictional waiting list flow",
+    "Slide 2 of 4: The problem. Fictional barber. A 4 pm customer cancels at 2 pm. Three people are on the waiting list.",
+    "Slide 3 of 4: The flow. Offer the slot to the first person only, hold it for a short fixed time, then move on to the next person if there is no reply.",
+    "Slide 4 of 4: The check. No one is double booked. Everyone hears the truth."
+   ]
+  },
+  {
+   "id": "post48-thu07",
+   "due": "2027-01-07T13:00:00+00:00",
+   "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. Straight answer? I would score each option on three things: is it fast, is it correct, and can you check it easily, because the fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is the step to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nNext up: one small action, in an image.\n\nWhich would you pick?",
+   "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. Straight answer? I would score each option on three things: is it fast, is it correct, and can you check it easily, because the fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is the step to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nNext up: one small action, in an image.\n\nWhich would you pick?",
+   "media": [
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-5.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
+    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/chatbot-or-agent.pdf"
+   ],
+   "doc_title": "chatbot-or-agent",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15d1ade8fa540e27915",
+   "alt_text": [
+    "Slide 1 of 5: Manual work, chatbot or agent? One task, one scoring rule",
+    "Slide 2 of 5: Same task. Thought experiment. A customer asks to change a booking date.",
+    "Slide 3 of 5: The scores. Table. Is it fast? Manual slow, chatbot fast, agent fast. Is it correct? Manual yes, chatbot cannot change it, agent yes if caught. Easy to check? Manual yes, chatbot yes, agent only if you look.",
+    "Slide 4 of 5: The awkward case. The new date clashes with another booking. Who notices?",
+    "Slide 5 of 5: The judgement. Chatbot for questions. A person checks the change. Which would you pick?"
+   ]
+  }
+ ]
 }

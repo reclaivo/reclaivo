@@ -51,6 +51,29 @@ TAB={
   "note":"Fictional barber. A 4 pm customer cancels at 2 pm, three people are waiting."},
  S(47,5)],
 }
+TAB[42]=[S(42,0),S(42,1),
+ {"title":"The delay check.","cols":[300,268,268],"head":["Case","Time to spare","Verdict"],
+  "rows":[["As written",("text","100 minutes"),("ok","Looks safe")],
+          ["With the 35 minute transfer",("text","65 minutes"),("flag","Tighter")],
+          ["Flight 60 minutes late",("text","5 minutes"),("flag","Barely")],
+          ["Flight 90 minutes late",("text","None"),("no","Train gone")]],
+  "note":"Fictional trip. Lands at 21:00, last train at 22:40."},
+ S(42,5)]
+TAB[45]=[S(45,0),S(45,1),
+ {"title":"The criteria.","cols":[300,268,268],"head":["Question","A: Refusal","B: Handover"],
+  "rows":[["Is the customer treated fairly?",("no","No, stuck"),("ok","Yes")],
+          ["Is the shop protected?",("ok","Yes"),("ok","Yes, a person decides")],
+          ["Is the next step clear?",("no","No"),("ok","Yes, by tomorrow")]],
+  "note":"Fictional shop. A gift, no receipt. Policy says no receipt, no refund."},
+ S(45,5),S(45,6)]
+TAB[48]=[S(48,0),S(48,1),
+ {"title":"The scores.","cols":[190,216,216,214],"head":["Test","Manual","Chatbot","Agent"],
+  "rows":[["Is it fast?",("no","Slow"),("ok","Fast"),("ok","Fast")],
+          ["Is it correct?",("ok","Yes"),("flag","Cannot change it"),("flag","If caught")],
+          ["Easy to check?",("ok","Yes"),("ok","Yes"),("no","Only if you look")]],
+  "note":"Thought experiment. A customer asks to change a booking date."},
+ S(48,6),S(48,7)]
+
 PHOTO={37:'photo_356.jpg',38:'photo_127.jpg',39:'photo_097.jpg',40:'photo_076.jpg',41:'photo_113.jpg',42:'photo_273.jpg',43:'photo_062.jpg',44:'photo_040.jpg',45:'photo_263.jpg',46:'photo_285.jpg',47:'photo_203.jpg',48:'photo_012.jpg'}
 if __name__=="__main__":
     used=set(open(f'{ROOT}/photos/USED.md').read().split())
