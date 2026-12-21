@@ -76,3 +76,9 @@ The playbook decides content and limits (no hashtags, no sales, fictional exampl
 - Captions are written by Claude each week this way. Check the first 2 lines and the "I would ... because" line before scheduling.
 - Lead in rotation by day (no repeats in a row, video days included): Day 1 Me personally, 2 Honestly, 3 What would I do? Well, 4 My move, 5 If I had to pick one thing, 6 Straight answer, 7 Me personally, 8 Honestly, 9 What would I do? Well, 10 My move (reserved for the Day 10 video), 11 If I had to pick one thing, 12 Straight answer, 13 Me personally, 14 Honestly, 15 What would I do? Well (reserved for the Day 15 video), 16 My move, 17 If I had to pick one thing, 18 Straight answer, then continue the cycle (Day 19 Me personally, and so on).
 - Every "I would" in a caption has its own "because". Avoid incidental "I would" phrases without a reason (write "the details to pass on" not "the details I would pass on").
+
+## Table and marked up slides (21 Dec 2026, approved by Abyan)
+- C2 posts (same task compared, criteria, before and after, step flows) must use a real table or marked up slide, not text slides. Builder: brand-posts/_builder/tablecards.py (build_mixed with dict slides), example use: brand-posts/_builder/gen_tables.py.
+- Cell types: text, ok (tick), no (cross), flag (amber, for not stated or risky), mark (quote with the key words highlighted). First column is bold. Same photo card, 90 percent white, no dashes, no apostrophes, full forms.
+- Keep every table to 3 or 4 rows and 3 or 4 columns, short cells, one note line under it that says it is fictional where it is.
+- Rebuild the PDF and PNGs from the same slides, and write alt text for each slide (table alt text lists the rows in words).

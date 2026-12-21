@@ -29,3 +29,5 @@ photo_263.jpg
 photo_285.jpg
 photo_203.jpg
 photo_012.jpg
+photo_252.jpg
+photo_223.jpg
