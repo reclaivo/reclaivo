@@ -49,6 +49,11 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 - Sunday task: verify the next 7 days exist on all 3 channels with correct media, X and Threads text matching LinkedIn, no hashtags, 2 part Threads where needed.
 - Friday task: make the video for the next video day following the template, with a new voiceover, and send it to Abyan for approval (do not schedule until approved).
 
+## Playbook audit 21 Dec 2026
+- Done: alt text, Buffer tag per idea (D01-REFUND style, see MEASUREMENT_LOG.md), a "Next up" line before the final question on every caption, a public service line on Day 3, mix tally, review dates. post_queue.py sends alt text and tagIds from queue items (tag_id, alt_text) and retries without them if the API refuses.
+- Day 10 video script (playbook section 06, voiceover, about 30 s): Would you book this trip? Your flight lands at ten past ten. The last train leaves half an hour later. Now add twenty minutes to get out of the terminal and fifteen to reach the platform. You get there five minutes late. Here is the check I would add to any AI itinerary. Show me when I reach the platform, and tell me what happens if I miss the train. Show a clock at the start, add each interval, keep "Fictional itinerary" visible, end on the corrected instruction.
+- Open gap: C2 walkthroughs are text slides, the playbook wants a table or marked up diagram. Needs a table slide type in photocards.py.
+
 ## Status 21 Dec 2026 (Abyan: reuse old video on Day 5, new videos on Fridays)
 - Day 5 (25 Dec) reuses video_2 (chatbot before the sale) with a new no hashtag caption (queue item video2-fri25). New videos are made by the Friday task only: Friday 25 Dec makes Day 10 (30 Dec), Friday 1 Jan makes Day 15 (4 Jan). Slots 30 Dec and 4 Jan are intentionally empty until the video is approved.
 - Days 11 to 14 and 16 to 18 are built (generator _builder/gen_playbook_week2.py, post43 to post48, quote08) and sit in queue/queue.json. Day 16 to 18 use editorial briefs 5, 2 and 16. Next to build: Day 19 image, Day 20 video, Day 21 onward from the editorial briefs.

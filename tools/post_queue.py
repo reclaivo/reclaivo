@@ -91,19 +91,37 @@ def split500(t):
 CREATE = '''mutation($i: CreatePostInput!){createPost(input:$i){__typename
  ... on PostActionSuccess{post{id status dueAt}} ... on MutationError{message}}}'''
 
+def asset_obj(item, a, k):
+    if a['type'] == 'document': return {'document': {'id': a['id'], 'title': item.get('doc_title', 'Slides')}}
+    if a['type'] == 'video': return {'video': {'id': a['id']}}
+    alts = item.get('alt_text') or []
+    o = {'image': {'id': a['id']}}
+    if k < len(alts) and alts[k]: o['image']['metadata'] = {'altText': alts[k][:900]}
+    return o
+
 def create(item, ch, assets, with_topic):
     txt = caption(item, ch)
     parts = split500(txt) if ch == 'threads' else [txt]
     inp = {'channelId': CH[ch], 'text': parts[0], 'schedulingType': 'automatic', 'mode': 'customScheduled',
            'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
-           'assets': [({'document': {'id': a['id'], 'title': item.get('doc_title', 'Slides')}} if a['type'] == 'document' else {('video' if a['type'] == 'video' else 'image'): {'id': a['id']}}) for a in assets]}
+           'assets': [asset_obj(item, a, k) for k, a in enumerate(assets)]}
+    if item.get('tag_id'): inp['tagIds'] = [item['tag_id']]
     if ch == 'threads':
         md = {'type': 'post'}
         if with_topic: md['topic'] = item.get('threads_topic', 'AI Threads')
         if len(parts) > 1:
             md['thread'] = [{'text': parts[0], 'assets': inp['assets']}] + [{'text': x} for x in parts[1:]]
         inp['metadata'] = {'threads': md}
-    return gql(CREATE, {'i': inp})
+    r = gql(CREATE, {'i': inp})
+    if r.get('errors') and (inp.get('tagIds') or any('metadata' in x.get('image', {}) for x in inp['assets'])):
+        # extras (tag, alt text) are never allowed to block a post: retry plain
+        inp.pop('tagIds', None)
+        for x in inp['assets']:
+            if 'image' in x: x['image'].pop('metadata', None)
+        if ch == 'threads' and 'thread' in inp.get('metadata', {}).get('threads', {}):
+            inp['metadata']['threads']['thread'][0]['assets'] = inp['assets']
+        r = gql(CREATE, {'i': inp})
+    return r
 
 def check(items):
     ok = True

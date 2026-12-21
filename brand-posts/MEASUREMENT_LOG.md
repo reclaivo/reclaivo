@@ -1,0 +1,39 @@
+# Measurement log (playbook section 13). Abyan sends numbers, Claude fills this in.
+Shared idea ID = Buffer tag on all 3 copies. Record a 48 hour and a 7 day reading per post. Use the actual metric name (views or impressions). Fill missing values with "missing", never guess. Keep responder names out.
+
+Before Day 1 (needs Abyan): exact follower totals on LinkedIn, X, Threads; previous 14 London days post counts.
+Start followers: LinkedIn ___  X ___  Threads ___
+
+| Idea ID | Day | Date 13:00 | Format | Topic | Primary purpose (mix) |
+|---|---|---|---|---|---|
+| D01-REFUND | 1 | 21 Dec | C1 | AI refund decision | practical AI |
+| D02-DEADLINE | 2 | 22 Dec | C2 | job deadlines | everyday task |
+| D03-APPOINTMENT | 3 | 23 Dec | C3 | last appointment | comparison |
+| D04-NEXTSTEP | 4 | 24 Dec | image | next step | everyday task |
+| D05-CHATBOT | 5 | 25 Dec | video | chatbot before sale | practical AI |
+| D06-TRAVEL | 6 | 26 Dec | C1 | holiday agent | practical AI |
+| D07-HANDOVER | 7 | 27 Dec | C2 | order number twice | CX breakdown |
+| D08-DELAY | 8 | 28 Dec | C3 | itinerary delay | personal judgement |
+| D09-FORM | 9 | 29 Dec | image | simpler form | CX breakdown, AI free |
+| D10-TRAIN | 10 | 30 Dec | video (Friday) | last train 22:40 | CX breakdown |
+| D11-SLOWER | 11 | 31 Dec | C1 | when AI is slower | practical AI |
+| D12-REFUNDMSG | 12 | 1 Jan | C2 | refund status | CX breakdown, AI free |
+| D13-POLICY | 13 | 2 Jan | C3 | outside policy | comparison |
+| D14-QUESTION | 14 | 3 Jan | image | check the question | everyday task |
+| D15-RETURN | 15 | 4 Jan | video (Friday) | bot approves return | personal judgement |
+| D16-APPROVAL | 16 | 5 Jan | C1 | five approvals | practical AI |
+| D17-WAITLIST | 17 | 6 Jan | C2 | barber cancellation | CX breakdown, AI free |
+| D18-COMPARE | 18 | 7 Jan | C3 | manual, chatbot, agent | comparison |
+
+Target mix per 10 main posts: 3 practical AI, 3 CX breakdowns (one AI free), 2 everyday or student, 1 comparison, 1 personal judgement. Days 1 to 10 tally: practical AI 3, CX 3, everyday 2, comparison 1, judgement 1.
+
+## Readings (one row per post and channel)
+| Idea ID | Channel | URL or ID | 48h views | 48h reactions | 48h replies | 48h useful replies | 7d views | 7d reactions | 7d replies | 7d useful | follows | saves | shares | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+Useful reply = question about applying the idea, a genuine experience, objection, correction or practical request. Engagement rate = 100 x (reactions + external comments + reshares) / impressions. Conversation = 1000 x useful replies / views.
+
+## Reviews
+- Day 7 (27 Dec): who can enter the conversation (students and professionals), which examples prompted a story, objection or question.
+- Day 14 (3 Jan): one recurring subject, one format to improve, one thing to retire.
+- Day 16 (5 Jan): 48 hour review. Day 21 (10 Jan): seven day review.
