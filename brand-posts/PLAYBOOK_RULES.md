@@ -98,3 +98,10 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 - Worst experience he names: AI closing tickets without actually resolving the issue.
 - Belief: AI can raise productivity to a very high standard and save time. He is unsure of the details, so write it as his view, never as a measured fact, and never invent numbers for it.
 - Voice rule: opinions must sound like him (plain, first person, "I would ... because ..."). No made up personal stories or experiences beyond the ones above. Do not claim he worked at any company or ran any test he did not run.
+
+## VARIED PHRASING (Abyan, 21 Dec 2026, 04:39). THIS REPLACES the rotating lead-in list in "Caption voice" and in every task prompt.
+- Do NOT use labelled openers such as "Honestly?", "Me personally?", "What would I do? Well,", "My move?", "Straight answer?" or "If I had to pick one thing,". They looked repetitive. Existing posts and the queue were rewritten without them.
+- Write his opinion in plain sentences in the first person, using different sentence shapes from post to post, for example: "I would X, because Y." / "My rule is X, because Y." / "I check X before Y." / "The test I trust is X." / "Every update I write has X." / "X can run without approval, because Y." / "Before I trust X, I want Y."
+- Never the same sentence shape in two consecutive posts. The "because" is optional. At most 1 in 4 captions may use "I would".
+- Ground it in his views (see ABYAN'S OWN VIEWS): depends on risk, AI for simple low risk steps and a person for money or upset customers, hates being stuck with a bot, dislikes AI closing tickets without resolving them.
+- The Sunday check must NOT flag a missing "I would ... because" line or a missing lead-in. It checks only that there is one clear personal opinion line.
