@@ -88,3 +88,6 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 
 ## WORD BAN (Abyan, 21 Dec 2026, 04:30)
 - NEVER use the word "fictional" (or "Fictional") in any post, caption, slide, table note, image text, alt text, video text or voiceover, on any channel. Just show the example normally. Before building or scheduling anything, grep the texts, builder scripts and queue for it and fix any hit. Existing posts and carousels were cleaned and rebuilt on 21 Dec.
+
+## MISSING METRICS (Abyan, 21 Dec 2026, 04:37)
+- Pull every metric Buffer gives (get_aggregated_post_metrics, list_posts includeMetrics) into brand-posts/MEASUREMENT_LOG.md. Anything Buffer cannot give (follows, saves, some LinkedIn or X figures) is marked "missing" and asked for ONCE, on Friday, in the same message where the Friday task sends him the video for approval: a short list of exactly which numbers are missing and which Insights export to send. Do not ask on other days.
