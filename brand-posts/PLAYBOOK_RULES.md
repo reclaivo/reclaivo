@@ -82,3 +82,4 @@ The playbook decides content and limits (no hashtags, no sales, fictional exampl
 - Cell types: text, ok (tick), no (cross), flag (amber, for not stated or risky), mark (quote with the key words highlighted). First column is bold. Same photo card, 90 percent white, no dashes, no apostrophes, full forms.
 - Keep every table to 3 or 4 rows and 3 or 4 columns, short cells, one note line under it that says it is fictional where it is.
 - Rebuild the PDF and PNGs from the same slides, and write alt text for each slide (table alt text lists the rows in words).
+- CARD OPACITY (Abyan, 21 Dec 2026, standing): every photo card is fully opaque, 100 percent (CARD_ALPHA = 1.0 in photocards.py), for all posts, scheduled and future. All posts 37 to 48 were rebuilt that way with gen_tables.py. Never lower it.

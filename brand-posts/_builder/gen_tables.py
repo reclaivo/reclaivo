@@ -1,5 +1,5 @@
 """Rebuild the C2 posts (Days 2, 3, 7, 12, 17) with table and marked up slides (Abyan 21 Dec 2026).
-Run: python3 gen_tables.py  -> rebuilds post38, 39, 41, 44, 47 PNGs + PDFs and prints alt text lists."""
+Run: python3 gen_tables.py  -> rebuilds every carousel post (37 to 48; 38, 39, 41, 44, 47 with tables), cards fully opaque + PDFs and prints alt text lists."""
 import sys,os,subprocess,json,random
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import tablecards as T
@@ -19,9 +19,9 @@ TAB={
  S(38,2),S(38,3),S(38,4),S(38,5)],
 39:[S(39,0),S(39,1),
  {"title":"The criteria.","cols":[300,268,268],"head":["Question","A: Instant","B: Check again"],
-  "rows":[["Is the customer told the truth?",("no","No, a wrong yes"),("ok","Yes")],
+  "rows":[["Does the customer hear the truth?",("no","No, a wrong yes"),("ok","Yes")],
           ["Is anyone double booked?",("no","Yes, one chair twice"),("ok","No")],
-          ["The second customer",("flag","Told yes, then no"),("ok","Hears no or joins a waiting list")]],
+          ["What does the second customer hear?",("flag","Yes, then no"),("ok","No, or a waiting list")]],
   "note":"Fictional barber, one slot left at 4 pm. B is a few seconds slower."},
  S(39,5)],
 41:[S(41,0),S(41,1),
@@ -51,12 +51,13 @@ TAB={
   "note":"Fictional barber. A 4 pm customer cancels at 2 pm, three people are waiting."},
  S(47,5)],
 }
-PHOTO={38:'photo_127.jpg',39:'photo_097.jpg',41:'photo_113.jpg'}
+PHOTO={37:'photo_356.jpg',38:'photo_127.jpg',39:'photo_097.jpg',40:'photo_076.jpg',41:'photo_113.jpg',42:'photo_273.jpg',43:'photo_062.jpg',44:'photo_040.jpg',45:'photo_263.jpg',46:'photo_285.jpg',47:'photo_203.jpg',48:'photo_012.jpg'}
 if __name__=="__main__":
     used=set(open(f'{ROOT}/photos/USED.md').read().split())
     pool=[f for f in os.listdir(f'{ROOT}/photos') if f.startswith('photo_') and f.endswith('.jpg') and f not in used]
     random.shuffle(pool); new=[]
-    for n,slides in TAB.items():
+    ALL={n:TAB.get(n,POSTS[n]['slides']) for n in sorted(POSTS) if n in PHOTO}
+    for n,slides in ALL.items():
         P=POSTS[n]; ph=PHOTO.get(n)
         if not ph: ph=pool.pop(); new.append(ph)
         d=f"{ROOT}/post{n}"

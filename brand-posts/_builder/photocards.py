@@ -19,7 +19,7 @@ def lines_layer():
     a=np.asarray(t).astype(np.float32).mean(axis=2)/255
     a=np.clip((a-0.03)*3,0,1)
     return np.clip(a*1.0,0,1)
-CARD_ALPHA=0.90  # card opacity (Abyan 19 Dec 2026: 90%, never below 90)
+CARD_ALPHA=1.0  # card opacity (Abyan 21 Dec 2026: fully opaque, 100 percent, always)
 def glass_card(bg,lines,x,y_top,w,h,R=40):
     """bg BGR uint8 full frame; returns full-frame bg with a frosted dark glass card composited"""
     out=bg.copy().astype(np.float32)
