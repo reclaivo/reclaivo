@@ -10,7 +10,17 @@
   "video1-thu24|twitter": "6b284da369ca630ae252a015",
   "post28-sat26|threads": "6b284da4544619e1603e8c47",
   "post29-sun27|threads": "6b284da569ca630ae252a019",
-  "post30-2026-12-30|linkedin": "6b284daa544619e1603e8c70"
+  "post30-2026-12-30|linkedin": "6b284daa544619e1603e8c70",
+  "video2-fri25|twitter": "6b294cddda5a92248977c69b",
+  "video2-fri25|linkedin": "6b294cdea2954e6b879a5338",
+  "post40-sat26|twitter": "6b294ce4da5a92248977c742",
+  "post40-sat26|linkedin": "6b294ce58af02cd4f30ed8fc",
+  "post41-sun27|twitter": "6b294ceaa2954e6b879a5543",
+  "post41-sun27|linkedin": "6b294cebbf68bf060f61d78a",
+  "post42-mon28|twitter": "6b294cefb8d896cf240213a3",
+  "post42-mon28|linkedin": "6b294cf0da5a92248977c995",
+  "quote07-tue29|linkedin": "6b294cf2a2954e6b879a560c",
+  "post43-wed31|linkedin": "6b294cf8a2954e6b879a5917"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -140,6 +150,126 @@
   "brand-posts/pdf/learn-order.pdf": {
    "id": "6b284da9d7eb602cef3ee271",
    "type": "document"
+  },
+  "brand-posts/videos/video_2.mp4": {
+   "id": "6b294cdc7dff8f92ae9cd623",
+   "type": "video"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-1.png": {
+   "id": "6b294cdeaf38ed248b988042",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-2.png": {
+   "id": "6b294cdfa2f832eb56c020d5",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-3.png": {
+   "id": "6b294cdf7dff8f92ae9cd627",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-4.png": {
+   "id": "6b294ce0af38ed248b988043",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-5.png": {
+   "id": "6b294ce07dff8f92ae9cd62c",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-6.png": {
+   "id": "6b294ce1c4e6e614d968dba2",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-7.png": {
+   "id": "6b294ce2c324afe69fb6a462",
+   "type": "image"
+  },
+  "brand-posts/post40/Post40_Can_An_AI_Agent_Organise_An_Entire_Holiday_Slide-8.png": {
+   "id": "6b294ce3a2f832eb56c020dc",
+   "type": "image"
+  },
+  "brand-posts/pdf/holiday-agent.pdf": {
+   "id": "6b294ce3a2f832eb56c020df",
+   "type": "document"
+  },
+  "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png": {
+   "id": "6b294ce5e09a78e30b3bb6e8",
+   "type": "image"
+  },
+  "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png": {
+   "id": "6b294ce6a2f832eb56c020e1",
+   "type": "image"
+  },
+  "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-3.png": {
+   "id": "6b294ce74b1441f907f94a31",
+   "type": "image"
+  },
+  "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-4.png": {
+   "id": "6b294ce74b1441f907f94a32",
+   "type": "image"
+  },
+  "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-5.png": {
+   "id": "6b294ce838ebdec09f70694a",
+   "type": "image"
+  },
+  "brand-posts/pdf/order-number-twice.pdf": {
+   "id": "6b294ce87fa5cc51c0de261c",
+   "type": "document"
+  },
+  "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png": {
+   "id": "6b294cebe09a78e30b3bb6ef",
+   "type": "image"
+  },
+  "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png": {
+   "id": "6b294cec7fa5cc51c0de2620",
+   "type": "image"
+  },
+  "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-3.png": {
+   "id": "6b294cec7dff8f92ae9cd63d",
+   "type": "image"
+  },
+  "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-4.png": {
+   "id": "6b294cedc324afe69fb6a471",
+   "type": "image"
+  },
+  "brand-posts/pdf/itinerary-delay.pdf": {
+   "id": "6b294ceda2f832eb56c020e8",
+   "type": "document"
+  },
+  "brand-posts/quotes/Quote_07_A_Simpler_Form_Can_Beat_A_Smarter_Bot.png": {
+   "id": "6b294cf0a2f832eb56c020ed",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-1.png": {
+   "id": "6b294cf2e07c6c0c54141e0a",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-2.png": {
+   "id": "6b294cf2e07c6c0c54141e0b",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-3.png": {
+   "id": "6b294cf34b1441f907f94a40",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-4.png": {
+   "id": "6b294cf4e07c6c0c54141e0e",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-5.png": {
+   "id": "6b294cf4c4e6e614d968dbbc",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-6.png": {
+   "id": "6b294cf54b1441f907f94a43",
+   "type": "image"
+  },
+  "brand-posts/post43/Post43_When_Does_AI_Make_A_Task_Slower_Slide-7.png": {
+   "id": "6b294cf6e09a78e30b3bb6fd",
+   "type": "image"
+  },
+  "brand-posts/pdf/slower-task.pdf": {
+   "id": "6b294cf6e09a78e30b3bb700",
+   "type": "document"
   }
  },
  "log": [
@@ -153,6 +283,16 @@
   "2026-12-20T21:50:27.411453+00:00 posted video1-thu24 twitter",
   "2026-12-20T21:50:28.633374+00:00 posted post28-sat26 threads",
   "2026-12-20T21:50:29.480588+00:00 posted post29-sun27 threads",
-  "2026-12-20T21:50:34.775613+00:00 posted post30-2026-12-30 linkedin"
+  "2026-12-20T21:50:34.775613+00:00 posted post30-2026-12-30 linkedin",
+  "2026-12-21T15:59:25.828054+00:00 posted video2-fri25 twitter",
+  "2026-12-21T15:59:26.384754+00:00 posted video2-fri25 linkedin",
+  "2026-12-21T15:59:33.072967+00:00 posted post40-sat26 twitter",
+  "2026-12-21T15:59:33.633285+00:00 posted post40-sat26 linkedin",
+  "2026-12-21T15:59:38.456980+00:00 posted post41-sun27 twitter",
+  "2026-12-21T15:59:39.365783+00:00 posted post41-sun27 linkedin",
+  "2026-12-21T15:59:43.507106+00:00 posted post42-mon28 twitter",
+  "2026-12-21T15:59:44.312943+00:00 posted post42-mon28 linkedin",
+  "2026-12-21T15:59:46.180365+00:00 posted quote07-tue29 linkedin",
+  "2026-12-21T15:59:52.335559+00:00 posted post43-wed31 linkedin"
  ]
 }
