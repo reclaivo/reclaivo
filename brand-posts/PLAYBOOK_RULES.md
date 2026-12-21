@@ -58,3 +58,11 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 - Day 5 (25 Dec) reuses video_2 (chatbot before the sale) with a new no hashtag caption (queue item video2-fri25). New videos are made by the Friday task only: Friday 25 Dec makes Day 10 (30 Dec), Friday 1 Jan makes Day 15 (4 Jan). Slots 30 Dec and 4 Jan are intentionally empty until the video is approved.
 - Days 11 to 14 and 16 to 18 are built (generator _builder/gen_playbook_week2.py, post43 to post48, quote08) and sit in queue/queue.json. Day 16 to 18 use editorial briefs 5, 2 and 16. Next to build: Day 19 image, Day 20 video, Day 21 onward from the editorial briefs.
 - Every video caption follows the rules above: no hashtags, no dashes, no apostrophes, full forms, first 2 lines a useful detail, one optional question, limits stated.
+
+## Weekly experiment rule (Abyan, 21 Dec 2026, standing)
+- The full playbook is in brand-posts/playbook/ (Abyan-Playbook.md, Abyan-Algorithm-Companion.md, Claude-Buffer-Brief.md). Every scheduled task reads PLAYBOOK_RULES.md and the playbook files FIRST and follows them 100 percent, every word. If in doubt, the playbook wins.
+- Every week Claude runs ONE real, cheap experiment itself, with no approval stops: a fresh subagent (cheapest model, no tools, no context) given the exact brief, then (where it fits) a second run with the corrected instruction. Fictional inputs only, no personal data, nothing booked.
+- Save a record in brand-posts/experiments/EXPnn_topic.md: exact brief, model, date, first result, correction, honest finding, limits (the playbook: no experiment claims without records, show first result and correction).
+- Use it in that week's main post (a line with model, date and what happened, plus the limit). Report the true result even if the model did nothing wrong. Never claim a test that has no record.
+- EXP01 (missing deadline) is used in Day 2 (22 Dec). Next ideas, one per week: timetable clash (itinerary, Day 6/8 week), outside-policy refund reply (Day 13), a form with one missing field (Day 9), compare two chatbot replies on a delay message (Day 12), five approvals (Day 16).
+- Abyan reviews results every Sunday report. All automation: Saturday task runs the experiment and builds the posts, Sunday checks it.
