@@ -2,7 +2,7 @@
 Shared idea ID = Buffer tag on all 3 copies. Record a 48 hour and a 7 day reading per post. Use the actual metric name (views or impressions). Fill missing values with "missing", never guess. Keep responder names out.
 
 Before Day 1 (needs Abyan): exact follower totals on LinkedIn, X, Threads; previous 14 London days post counts.
-Start followers: LinkedIn ___  X ___  Threads ___
+Start followers (21 Dec): LinkedIn 1280  X 19  Threads 2
 
 | Idea ID | Day | Date 13:00 | Format | Topic | Primary purpose (mix) |
 |---|---|---|---|---|---|
