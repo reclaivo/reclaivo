@@ -2,7 +2,7 @@ Which of these three jobs closes first?
 
 An interview date can look like an application deadline in a tidy spreadsheet. Here is a three row check I would use before relying on an AI summary.
 
-Fictional extracts: A closes 12 May. B says interviews start 8 May. C closes 10 May. The earliest known closing date is C, on 10 May. B has no known closing date, because an interview date is not a deadline.
+Extracts: A closes 12 May. B says interviews start 8 May. C closes 10 May. The earliest known closing date is C, on 10 May. B has no known closing date, because an interview date is not a deadline.
 
 The same mistake happens in support. A promised update date is different from a promised delivery date.
 

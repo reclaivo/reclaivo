@@ -4,7 +4,7 @@ Abyan chose "Replace": the 14 day playbook "Practical AI and better customer exp
 
 ## Always
 - Every reply to Abyan starts with "Abyan!", has no em dashes, ends with a separate "Your next task" section. Posts and captions: no dashes, no apostrophes, full forms (no contractions), British English, digits for numbers, times and prices.
-- Never AI slop. No engagement bait, no "comment AI", no sales, no cost breakdowns for the first 2 weeks. No invented work experience, clients, results or screenshots. Label fictional examples ("Fictional", "worked example", "thought experiment"). Never claim a test that was not run.
+- Never AI slop. No engagement bait, no "comment AI", no sales, no cost breakdowns for the first 2 weeks. No invented work experience, clients, results or screenshots. Never use the word "fictional" anywhere (captions, slides, tables, alt text, video text, voiceover). Just present the example normally; where a label is needed use "made up example", "worked example" or "thought experiment". Never claim a test that was not run.
 - NO HASHTAGS on LinkedIn, X or Threads. Threads topic field "AI Threads" stays (topic field, not a hashtag) on every 13:00 Threads post.
 - Buffer only. Never touch his own X and Threads posts from Wed 23 Dec 01:00 (he handles them). Buffer cap 10 per channel, always leave 3 free. GitHub queue (queue/queue.json, post-queue.yml 06:30 and 18:30 UTC) posts first.
 
@@ -14,15 +14,15 @@ Day: format and cover (dates: Day 1 = 21 Dec)
 2 C2 Which of these three jobs closes first? (post38, done)
 3 C3 Two people want the last appointment (post39, done)
 4 Image: Make the next step obvious (quote06, done)
-5 Video: Your booking moved. Did the reminder? (25 Dec, 20 to 30 s, two fictional calendar cards, explain the old reminder)
+5 Video: Your booking moved. Did the reminder? (25 Dec, 20 to 30 s, two calendar cards, explain the old reminder)
 6 C1 Can an AI agent organise an entire holiday? (post40)
 7 C2 Why ask for my order number twice? (post41)
 8 C3 Would this itinerary survive a delay? (post42)
 9 Image: A simpler form can beat a smarter bot (quote07)
 10 Video: The last train leaves at 22:40 (30 Dec, 25 to 35 s, animate the travel arithmetic: lands 22:10, last train 22:40, 20 min to leave terminal, 15 to platform, arrive 22:45, five minutes late, ask for platform arrival time and a fallback)
 11 C1 When does AI make a task slower? (no invented timings; setup, correction, checking; stopwatch protocol)
-12 C2 Where is my refund? (rewrite three fictional status messages with clear next steps)
-13 C3 A customer asks for something outside policy (fictional gift return without a receipt; rigid refusal vs human handover)
+12 C2 Where is my refund? (rewrite three status messages with clear next steps)
+13 C3 A customer asks for something outside policy (a gift return without a receipt; rigid refusal vs human handover)
 14 Image: The best question is the one you can check
 Then the cycle repeats: 3 carousels, 1 image, 1 video. Day 15 video "Would you let a bot approve this return?", 20 video "Which of these replies would reassure you?", 25 "Find the deadline that does not exist", 30 "What happens if the parcel arrives tomorrow?". Use the 20 editorial briefs and 8 curiosity ideas in the playbook for later cycles.
 C1 = text led (question, situation, three decisions, exception, conclusion). C2 = visual walkthrough (problem, sample input, marked up step, output, check, reader instruction). C3 = comparison (same task, criteria, option A, option B, awkward case, judgement). 6 to 9 slides each.
@@ -30,10 +30,10 @@ C1 = text led (question, situation, three decisions, exception, conclusion). C2 
 ## Slide and caption format
 - Photo carousel builder brand-posts/_builder/photocards.py (build_photo). Cover title size 120 plus one italic line (cover has its own text scale). EVERY OTHER SLIDE shares one larger text scale (the largest that fits the 1010 card, aim for 1.3 or more, trim copy rather than shrink text). Check on contact sheet that text is large and inside the card. One random colour photo per post not in photos/USED.md (append after building). Card 90 percent opaque, palette never repeats on consecutive carousels (violet, blue, lime). Last slide: a question plus "For enquiries: connect@abyanhammad.com".
 - Generator: brand-posts/_builder/gen_playbook_week.py (REBUILD=1 reuses the same photos). Make the second slide carry the example (put the useful detail early). Put the central insight in the caption.
-- Caption: first 2 lines give a useful detail, plain text, ends with one optional question, labelled fictional. LinkedIn caption is the master. X gets the same text in full. Threads gets the same text as a 2 part thread split at a paragraph break (500 character limit per part, part 1 carries the media, topic "AI Threads"). Day 1 is a single Threads post (494 characters).
+- Caption: first 2 lines give a useful detail, plain text, ends with one optional question. Never write the word fictional. LinkedIn caption is the master. X gets the same text in full. Threads gets the same text as a 2 part thread split at a paragraph break (500 character limit per part, part 1 carries the media, topic "AI Threads"). Day 1 is a single Threads post (494 characters).
 - LinkedIn carousel = ONE multi page PDF, file name and Buffer document title lowercase words joined by dashes, no digits (refund-decision, job-adverts, last-appointment, holiday-agent, order-number-twice, itinerary-delay). X: the first 4 slide PNGs (X maximum). Threads: all slide PNGs. Images/quotes are single images (cardlib.quote_card size 100).
 - Add alt text describing the actual visual where supported.
-- Videos: only the saved template v2 (brand-posts/video-template/hooks_v2). Frame 0 is the hook card, voiceover from second 0, never says his name, never reuse or regenerate old voiceovers (check ElevenLabs usage first, new voiceover per new video), template never edited. Videos are fictional worked examples, labelled "Fictional itinerary" or similar.
+- Videos: only the saved template v2 (brand-posts/video-template/hooks_v2). Frame 0 is the hook card, voiceover from second 0, never says his name, never reuse or regenerate old voiceovers (check ElevenLabs usage first, new voiceover per new video), template never edited. Videos are made up worked examples, labelled "Worked example" if a label is needed.
 
 ## News (X only)
 At most one verified update per day on X, only if a primary announcement changes a real task. Give the date, who has access, a primary source link, one practical consequence and one limitation. If weak, use the slot for a practical example.
@@ -51,7 +51,7 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 
 ## Playbook audit 21 Dec 2026
 - Done: alt text, Buffer tag per idea (D01-REFUND style, see MEASUREMENT_LOG.md), a "Next up" line before the final question on every caption, a public service line on Day 3, mix tally, review dates. post_queue.py sends alt text and tagIds from queue items (tag_id, alt_text) and retries without them if the API refuses.
-- Day 10 video script (playbook section 06, voiceover, about 30 s): Would you book this trip? Your flight lands at ten past ten. The last train leaves half an hour later. Now add twenty minutes to get out of the terminal and fifteen to reach the platform. You get there five minutes late. Here is the check I would add to any AI itinerary. Show me when I reach the platform, and tell me what happens if I miss the train. Show a clock at the start, add each interval, keep "Fictional itinerary" visible, end on the corrected instruction.
+- Day 10 video script (playbook section 06, voiceover, about 30 s): Would you book this trip? Your flight lands at ten past ten. The last train leaves half an hour later. Now add twenty minutes to get out of the terminal and fifteen to reach the platform. You get there five minutes late. Here is the check I would add to any AI itinerary. Show me when I reach the platform, and tell me what happens if I miss the train. Show a clock at the start, add each interval, keep "Worked example" visible, end on the corrected instruction.
 - Open gap: C2 walkthroughs are text slides, the playbook wants a table or marked up diagram. Needs a table slide type in photocards.py.
 
 ## Status 21 Dec 2026 (Abyan: reuse old video on Day 5, new videos on Fridays)
@@ -61,14 +61,14 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 
 ## Weekly experiment rule (Abyan, 21 Dec 2026, standing)
 - The full playbook is in brand-posts/playbook/ (Abyan-Playbook.md, Abyan-Algorithm-Companion.md, Claude-Buffer-Brief.md). Every scheduled task reads PLAYBOOK_RULES.md and the playbook files FIRST and follows them 100 percent, every word. If in doubt, the playbook wins.
-- Every week Claude runs ONE real, cheap experiment itself, with no approval stops: a fresh subagent (cheapest model, no tools, no context) given the exact brief, then (where it fits) a second run with the corrected instruction. Fictional inputs only, no personal data, nothing booked.
+- Every week Claude runs ONE real, cheap experiment itself, with no approval stops: a fresh subagent (cheapest model, no tools, no context) given the exact brief, then (where it fits) a second run with the corrected instruction. Made up inputs only, no personal data, nothing booked.
 - Save a record in brand-posts/experiments/EXPnn_topic.md: exact brief, model, date, first result, correction, honest finding, limits (the playbook: no experiment claims without records, show first result and correction).
 - Use it in that week's main post (a line with model, date and what happened, plus the limit). Report the true result even if the model did nothing wrong. Never claim a test that has no record.
 - EXP01 (missing deadline) is used in Day 2 (22 Dec). Next ideas, one per week: timetable clash (itinerary, Day 6/8 week), outside-policy refund reply (Day 13), a form with one missing field (Day 9), compare two chatbot replies on a delay message (Day 12), five approvals (Day 16).
 - Abyan reviews results every Sunday report. All automation: Saturday task runs the experiment and builds the posts, Sunday checks it.
 
 ## Caption voice (Abyan, 21 Dec 2026, standing, applies with the playbook rules above)
-The playbook decides content and limits (no hashtags, no sales, fictional examples labelled, no invented claims, "Next up" line, one optional question). On top of that, EVERY caption keeps Abyan's own voice:
+The playbook decides content and limits (no hashtags, no sales, no word "fictional", no invented claims, "Next up" line, one optional question). On top of that, EVERY caption keeps Abyan's own voice:
 - HOOK: the first 2 lines (2 sentences) are the hook. They must give a clear useful detail or benefit so people tap "see more". Fast hook, then the detail.
 - ABYAN STYLE: full forms always (no contractions, no apostrophes), no dashes, British English, plain spoken, like a person talking. Never AI slop.
 - OPINION: one "I would ... because ..." line in every caption, with a real reason, starting with a rotating lead in: "Honestly? I would..." / "Me personally? I would..." / "What would I do? Well, I would..." / "My move? I would..." / "If I had to pick one thing, I would..." / "Straight answer? I would...". Never two captions in a row with the same lead in. Every "I would" has its own "because". It is a view about how to check or test something, never a claim of authority or results he cannot prove.
@@ -80,8 +80,11 @@ The playbook decides content and limits (no hashtags, no sales, fictional exampl
 ## Table and marked up slides (21 Dec 2026, approved by Abyan)
 - C2 posts (same task compared, criteria, before and after, step flows) must use a real table or marked up slide, not text slides. Builder: brand-posts/_builder/tablecards.py (build_mixed with dict slides), example use: brand-posts/_builder/gen_tables.py.
 - Cell types: text, ok (tick), no (cross), flag (amber, for not stated or risky), mark (quote with the key words highlighted). First column is bold. Same photo card, 90 percent white, no dashes, no apostrophes, full forms.
-- Keep every table to 3 or 4 rows and 3 or 4 columns, short cells, one note line under it that says it is fictional where it is.
+- Keep every table to 3 or 4 rows and 3 or 4 columns, short cells, one short note line under it (never the word "fictional").
 - Rebuild the PDF and PNGs from the same slides, and write alt text for each slide (table alt text lists the rows in words).
 - CARD OPACITY (Abyan, 21 Dec 2026, standing): every photo card is fully opaque, 100 percent (CARD_ALPHA = 1.0 in photocards.py), for all posts, scheduled and future. All posts 37 to 48 were rebuilt that way with gen_tables.py. Never lower it.
 - GRAMMAR CHECK (Abyan, 21 Dec 2026, standing): every table row label, slide question and caption sentence must be plain, correct English a reader understands first time. Read each one aloud before building (for example "Does the customer hear the truth?", never "Is the customer told the truth?"). Fix any clumsy passive or odd phrasing before it reaches a slide, caption or alt text.
 - RESEARCH (Abyan, 21 Dec 2026): the Friday task collects facts into brand-posts/RESEARCH.md. Read it before writing any post. Label every figure as reported by its named source, never as our own test. Comparison posts (C3) are always real table slides.
+
+## WORD BAN (Abyan, 21 Dec 2026, 04:30)
+- NEVER use the word "fictional" (or "Fictional") in any post, caption, slide, table note, image text, alt text, video text or voiceover, on any channel. Just show the example normally. Before building or scheduling anything, grep the texts, builder scripts and queue for it and fix any hit. Existing posts and carousels were cleaned and rebuilt on 21 Dec.

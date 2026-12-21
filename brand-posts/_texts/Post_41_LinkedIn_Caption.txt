@@ -1,6 +1,6 @@
 Why does a chatbot ask for your order number, then a person asks for it again?
 
-In this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.
+In this returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.
 
 The fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.
 

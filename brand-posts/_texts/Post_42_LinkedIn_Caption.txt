@@ -1,6 +1,6 @@
 Would this itinerary survive a delay?
 
-A fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.
+A plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.
 
 The missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.
 

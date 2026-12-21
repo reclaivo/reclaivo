@@ -1,6 +1,6 @@
 Where is my refund?
 
-Three fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.
+Three status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.
 
 Rewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.
 

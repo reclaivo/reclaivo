@@ -25,10 +25,10 @@ This is a thought experiment with no timings, because I have not measured it. A 
 A stopwatch test anyone can repeat: time the task by hand, then time it with AI including all three costs, and write both numbers down.
 
 What did you go back to doing manually?""",
-  alt="Fictional example of AI cost: setup, correction and checking for tidying customer replies"),
+  alt="Example of AI cost: setup, correction and checking for tidying customer replies"),
  dict(n=44, day=12, pal='blue', name='Post44_Where_Is_My_Refund', pdf='refund-update', due='2027-01-01',
-  slides=[cov("Where is my refund?", "Three fictional status messages, rewritten"),
-   [h("The input."), p("**Fictional messages.**"), p("1. Your request is being processed."), p("2. Refund pending."), p("3. We are looking into it.")],
+  slides=[cov("Where is my refund?", "Three status messages, rewritten"),
+   [h("The input."), p("**Messages.**"), p("1. Your request is being processed."), p("2. Refund pending."), p("3. We are looking into it.")],
    [h("What is missing."), p("**Who** has it. **What** happens next. **When** you will hear."), p("None of the three says.")],
    [h("Rewrite 1."), p("Your refund was approved on 3 June. Your bank usually shows it within 5 working days.")],
    [h("Rewrite 2."), p("We need a photo of the damaged item. Reply by Friday and we will refund it the same day.")],
@@ -36,17 +36,17 @@ What did you go back to doing manually?""",
    [h("Use this."), p("A useful update says who has it, what happens next and when you will hear."), p("Which message would stop you contacting support again?"), END]],
   li="""Where is my refund?
 
-Three fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.
+Three status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.
 
 Rewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.
 
 These are made up examples, not messages from any company. A useful update names the owner, the next step and the time.
 
 Which message would stop you contacting support again?""",
-  alt="Three vague fictional refund status messages rewritten with an owner, a next step and a time"),
+  alt="Three vague refund status messages rewritten with an owner, a next step and a time"),
  dict(n=45, day=13, pal='lime', name='Post45_A_Customer_Asks_For_Something_Outside_Policy', pdf='outside-policy', due='2027-01-02',
-  slides=[cov("A customer asks for something outside policy.", "A fictional gift return, no receipt"),
-   [h("Same task."), p("**Fictional shop.** A customer has a gift and no receipt."), p("Policy says: no receipt, no refund.")],
+  slides=[cov("A customer asks for something outside policy.", "A gift return, no receipt"),
+   [h("Same task."), p("**Shop.** A customer has a gift and no receipt."), p("Policy says: no receipt, no refund.")],
    [h("The criteria."), p("Is the customer treated fairly?"), p("Is the shop protected?"), p("Is the next step clear?")],
    [h("Option A: rigid refusal."), p("Sorry, we cannot help without a receipt."), p("**The customer is stuck, with no next step.**")],
    [h("Option B: human handover."), p("I have passed this to a colleague with the details. You will hear by tomorrow."), p("**An exception gets a decision from a person.**")],
@@ -54,14 +54,14 @@ Which message would stop you contacting support again?""",
    [h("The judgement."), p("Let the bot collect the details. **Let a person decide the exception.**"), p("Which exceptions deserve a person?"), END]],
   li="""A customer asks for something outside policy.
 
-Imagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.
+Imagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.
 
 I would let the bot collect the order details and the reason, and let a person decide the exception. The awkward case is a gift bought somewhere else, which only a person can judge.
 
 This is a thought experiment, not a test of any product. The details I would pass to a colleague are the item, the date, what the customer asked and what was already said.
 
 Which exceptions deserve a person?""",
-  alt="Fictional gift return without a receipt, comparing a rigid refusal with a human handover"),
+  alt="Gift return without a receipt, comparing a rigid refusal with a human handover"),
  dict(n=46, day=16, pal='violet', name='Post46_Which_Five_Decisions_Deserve_Human_Approval', pdf='human-approval', due='2027-01-05',
   slides=[cov("Which five decisions deserve human approval?", "Ranked by consequence and reversal"),
    [h("The rule."), p("Ask two questions."), p("**How big is the consequence?** **How easy is it to undo?**")],
@@ -80,8 +80,8 @@ Sorting, labelling and drafting can usually run without approval, because a mist
 Which decision would you add to the list?""",
   alt="Five decisions that deserve human approval, ranked by consequence and how easy they are to undo"),
  dict(n=47, day=17, pal='blue', name='Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation', pdf='waiting-list', due='2027-01-06',
-  slides=[cov("How should a barber handle a last minute cancellation?", "A fictional waiting list flow"),
-   [h("The problem."), p("**Fictional barber.** A 4 pm customer cancels at 2 pm."), p("Three people are on the waiting list.")],
+  slides=[cov("How should a barber handle a last minute cancellation?", "A waiting list flow"),
+   [h("The problem."), p("**Barber.** A 4 pm customer cancels at 2 pm."), p("Three people are on the waiting list.")],
    [h("Step 1: offer."), p("Message the first person on the list."), p("**Only the first.**")],
    [h("Step 2: confirm."), p("Give them a short, fixed time to reply."), p("The slot is held until then.")],
    [h("Step 3: move on."), p("No reply in time? Offer it to the next person."), p("Tell the first person it has gone.")],
@@ -89,14 +89,14 @@ Which decision would you add to the list?""",
    [h("Use this."), p("Offer, wait, confirm, then move on."), p("Where does your own booking process lose people?"), END]],
   li="""How should a barber handle a last minute cancellation?
 
-A fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The flow I would use is: offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not.
+A barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The flow I would use is: offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not.
 
 The check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.
 
 This is a made up example, not how any real shop works.
 
 Where does your own booking process lose people?""",
-  alt="Fictional waiting list flow for a last minute cancellation: offer, confirm, move on"),
+  alt="Waiting list flow for a last minute cancellation: offer, confirm, move on"),
  dict(n=48, day=18, pal='lime', name='Post48_Manual_Work_Chatbot_Or_Agent', pdf='chatbot-or-agent', due='2027-01-07',
   slides=[cov("Manual work, chatbot or agent?", "One task, one scoring rule"),
    [h("Same task."), p("**Thought experiment.** A customer asks to change a booking date.")],

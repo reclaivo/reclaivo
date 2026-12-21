@@ -50,8 +50,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a1550a2e7b2b42b8c0e1",
    "alt_text": [
-    "Slide 1 of 8: Can an AI agent organise an entire holiday? A fictional trip, one timing check",
-    "Slide 2 of 8: The trip. Fictional trip. Land at 22:10. Last train at 22:40. Hotel desk closes at midnight.",
+    "Slide 1 of 8: Can an AI agent organise an entire holiday? A trip, one timing check",
+    "Slide 2 of 8: The trip. Trip. Land at 22:10. Last train at 22:40. Hotel desk closes at midnight.",
     "Slide 3 of 8: The brief. Two travellers, hand luggage, public transport and a hotel with a fixed check in time. Ask it to plan only.",
     "Slide 4 of 8: The timeline. Allow 20 minutes to leave the terminal. Allow 15 minutes to reach the platform.",
     "Slide 5 of 8: The conflict. Arrival at the platform: 22:45. The proposed connection misses by 5 minutes, even with an on time flight.",
@@ -63,8 +63,8 @@
   {
    "id": "post41-sun27",
    "due": "2026-12-27T13:00:00+00:00",
-   "text": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
-   "text_linkedin": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this fictional returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
+   "text": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
+   "text_linkedin": "Why does a chatbot ask for your order number, then a person asks for it again?\n\nIn this returns chat, the customer types the number, the bot passes them to a colleague, and the colleague asks for the number again. The details did not travel with the request.\n\nThe fix is a handover that carries the order number, what the customer asked, what has been tried and anything already promised. Me personally? I would fix that before changing the chatbot, because a smarter bot still fails if the person receiving the chat starts from zero.\n\nThis is a made up example, so it shows a design idea and not how any company handles chats.\n\nNext up: an itinerary tested against a delay.\n\nWhat is the most annoying thing you have had to repeat to support?",
    "media": [
     "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-1.png",
     "brand-posts/post41/Post41_Why_Ask_For_My_Order_Number_Twice_Slide-2.png",
@@ -90,8 +90,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a1551ade8fa540e27634",
    "alt_text": [
-    "Slide 1 of 5: Why ask for my order number twice? A fictional handover, before and after",
-    "Slide 2 of 5: Before. Fictional returns chat. Bot: What is your order number? Customer: 48213. Agent: Your order number?",
+    "Slide 1 of 5: Why ask for my order number twice? A handover, before and after",
+    "Slide 2 of 5: Before. Returns chat. Bot: What is your order number? Customer: 48213. Agent: Your order number?",
     "Slide 3 of 5: Before and after table. Order number: asked for twice, then carried across. Reason for contact: lost, then carried across. Agent first line: Your order number? then I can see order 48213.",
     "Slide 4 of 5: What must travel. The order number. What the customer asked. What was already tried. Anything promised.",
     "Slide 5 of 5: The check. Fix the handover before changing the chatbot. What is the most annoying thing to repeat to support?"
@@ -100,8 +100,8 @@
   {
    "id": "post42-mon28",
    "due": "2026-12-28T13:00:00+00:00",
-   "text": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
-   "text_linkedin": "Would this itinerary survive a delay?\n\nA fictional plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
+   "text": "Would this itinerary survive a delay?\n\nA plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
+   "text_linkedin": "Would this itinerary survive a delay?\n\nA plan says the flight lands at 21:00 and the last train leaves at 22:40. That looks like 100 minutes to spare. Add 35 minutes to leave the airport and reach the platform and the real buffer is 65 minutes. A 60 minute delay leaves 5 minutes. A 90 minute delay misses the train.\n\nThe missing detail was the transfer time. A plan that lists only a flight and a train is not a plan yet.\n\nHonestly? I would ask the assistant for a fallback for each step, such as the next coach, a taxi and a late check in, because a delay always hits the weakest connection. I would mark each one as unknown until it is verified, because a guess is not a plan. This is a worked example with made up times, not a test of a specific tool.\n\nNext up: one field to remove from a form.\n\nWould you risk the connection?",
    "media": [
     "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-1.png",
     "brand-posts/post42/Post42_Would_This_Itinerary_Survive_A_Delay_Slide-2.png",
@@ -126,8 +126,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a156e5e3a1422b48e174",
    "alt_text": [
-    "Slide 1 of 4: Would this itinerary survive a delay? A fictional plan, two delays",
-    "Slide 2 of 4: The plan. Fictional trip. Flight lands at 21:00. Last train at 22:40. Hotel desk closes at midnight.",
+    "Slide 1 of 4: Would this itinerary survive a delay? A plan, two delays",
+    "Slide 2 of 4: The plan. Trip. Flight lands at 21:00. Last train at 22:40. Hotel desk closes at midnight.",
     "Slide 3 of 4: The delay check. Table. As written: 100 minutes to spare, looks safe. With the 35 minute transfer: 65 minutes, tighter. Flight 60 minutes late: 5 minutes, barely. Flight 90 minutes late: none, train gone.",
     "Slide 4 of 4: The judgement. A plan needs a fallback, not just a time. Ask for the next coach, a taxi and late check in. Would you risk the connection?"
    ]
@@ -135,8 +135,8 @@
   {
    "id": "quote07-tue29",
    "due": "2026-12-29T13:00:00+00:00",
-   "text": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
-   "text_linkedin": "A simpler form can beat a smarter bot.\n\nPicture a fictional returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
+   "text": "A simpler form can beat a smarter bot.\n\nPicture a returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
+   "text_linkedin": "A simpler form can beat a smarter bot.\n\nPicture a returns form that asks for the order number, then the chat asks for it again. What would I do? Well, I would remove the repeated field before building any automation, because a step that does not need to exist cannot break.\n\nA bot can fill a form faster, but removing the step is cheaper and easier to check. This is an example, not a claim about a real company.\n\nNext up: a video about the last train at 22:40.\n\nWhat question on a form annoys you most?",
    "media": [
     "brand-posts/quotes/Quote_07_A_Simpler_Form_Can_Beat_A_Smarter_Bot.png"
    ],
@@ -195,8 +195,8 @@
   {
    "id": "post44-thu01",
    "due": "2027-01-01T13:00:00+00:00",
-   "text": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
-   "text_linkedin": "Where is my refund?\n\nThree fictional status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
+   "text": "Where is my refund?\n\nThree status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
+   "text_linkedin": "Where is my refund?\n\nThree status messages: Your request is being processed. Refund pending. We are looking into it. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become: Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Straight answer? I would write every update with an owner, a next step and a time, because that is what stops a customer asking again.\n\nNext up: a gift return with no receipt.\n\nWhich message would stop you contacting support again?",
    "media": [
     "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
     "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
@@ -221,8 +221,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a159f2c012c1b79ff863",
    "alt_text": [
-    "Slide 1 of 4: Where is my refund? Three fictional status messages, rewritten",
-    "Slide 2 of 4: What is missing. Table of three fictional messages: Your request is being processed. Refund pending. We are looking into it. None says who has it, the next step or when.",
+    "Slide 1 of 4: Where is my refund? Three status messages, rewritten",
+    "Slide 2 of 4: What is missing. Table of three messages: Your request is being processed. Refund pending. We are looking into it. None says who has it, the next step or when.",
     "Slide 3 of 4: Rewritten. Each message now names an owner, a next step and a time, for example by 5 pm tomorrow.",
     "Slide 4 of 4: Use this. A useful update says who has it, what happens next and when you will hear. Which message would stop you contacting support again?"
    ]
@@ -230,8 +230,8 @@
   {
    "id": "post45-fri02",
    "due": "2027-01-02T13:00:00+00:00",
-   "text": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
-   "text_linkedin": "A customer asks for something outside policy.\n\nImagine a fictional shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
+   "text": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
+   "text_linkedin": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nMe personally? I would let the bot collect the order details and the reason, and let a person decide the exception, because only a person can judge a gift bought somewhere else. The awkward case is a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nNext up: a question you can check.\n\nWhich exceptions deserve a person?",
    "media": [
     "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
     "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
@@ -257,8 +257,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a15a544619e1605ab1da",
    "alt_text": [
-    "Slide 1 of 5: A customer asks for something outside policy. A fictional gift return, no receipt",
-    "Slide 2 of 5: Same task. Fictional shop. A customer has a gift and no receipt. Policy says: no receipt, no refund.",
+    "Slide 1 of 5: A customer asks for something outside policy. A gift return, no receipt",
+    "Slide 2 of 5: Same task. Shop. A customer has a gift and no receipt. Policy says: no receipt, no refund.",
     "Slide 3 of 5: The criteria. Table comparing A, refusal, with B, handover. Is the customer treated fairly? No, stuck for A, yes for B. Is the shop protected? Yes for A, yes with a person deciding for B. Is the next step clear? No for A, yes by tomorrow for B.",
     "Slide 4 of 5: The awkward case. The gift was bought somewhere else. A person can say so. A rule cannot.",
     "Slide 5 of 5: The judgement. Let the bot collect the details. Let a person decide the exception. Which exceptions deserve a person?"
@@ -329,8 +329,8 @@
   {
    "id": "post47-wed06",
    "due": "2027-01-06T13:00:00+00:00",
-   "text": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
-   "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA fictional barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
+   "text": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
+   "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. If I had to pick one thing, I would offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, then move on to the next person if they do not, because that order means nobody is double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step is what stops two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nNext up: manual work, chatbot or agent.\n\nWhere does your own booking process lose people?",
    "media": [
     "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
     "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
@@ -355,8 +355,8 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b28a15d1ade8fa540e27914",
    "alt_text": [
-    "Slide 1 of 4: How should a barber handle a last minute cancellation? A fictional waiting list flow",
-    "Slide 2 of 4: The problem. Fictional barber. A 4 pm customer cancels at 2 pm. Three people are on the waiting list.",
+    "Slide 1 of 4: How should a barber handle a last minute cancellation? A waiting list flow",
+    "Slide 2 of 4: The problem. Barber. A 4 pm customer cancels at 2 pm. Three people are on the waiting list.",
     "Slide 3 of 4: The flow. Offer the slot to the first person only, hold it for a short fixed time, then move on to the next person if there is no reply.",
     "Slide 4 of 4: The check. No one is double booked. Everyone hears the truth."
    ]
