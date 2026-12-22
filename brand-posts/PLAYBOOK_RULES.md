@@ -124,3 +124,6 @@ Never write "Next up" anywhere. No teaser line for the following post in caption
 
 ## NICHE ONLY (Abyan, 22 Dec 2026, standing)
 Every post must sit inside his two niches, practical AI and better customer experiences (support, refunds, bookings, handovers, forms, chatbots, agents, automation, how small businesses serve customers). No general productivity, job hunting, study or life advice posts. The old "everyday or student" slot in the production mix is replaced by a practical AI or customer experience post. Before scheduling, each post must pass the test "is this about using AI well or about serving customers well". The Sunday check flags any scheduled post that fails it and reports it to Abyan.
+
+## Calendar change (Abyan, 22 Dec 2026, approved)
+Day 4 (24 Dec) is now post43 "When does AI make a task slower?" (the old job seeker quote06 was off niche and is retired). Day 11 (31 Dec) is now post49 "Should a chatbot ever say I do not know" (queue item post49-thu31, tag D11-NOTKNOW, PDF honest-gap). Do not flag or revert these two changes. Slots 30 Dec and 4 Jan stay empty until the Friday task makes the video and Abyan approves it.
