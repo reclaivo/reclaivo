@@ -71,7 +71,7 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 The playbook decides content and limits (no hashtags, no sales, no word "fictional", no invented claims, "Next up" line, one optional question). On top of that, EVERY caption keeps Abyan's own voice:
 - HOOK: the first 2 lines (2 sentences) are the hook. They must give a clear useful detail or benefit so people tap "see more". Fast hook, then the detail.
 - ABYAN STYLE: full forms always (no contractions, no apostrophes), no dashes, British English, plain spoken, like a person talking. Never AI slop.
-- OPINION: one "I would ... because ..." line in every caption, with a real reason, starting with a rotating lead in: "Honestly? I would..." / "Me personally? I would..." / "What would I do? Well, I would..." / "My move? I would..." / "If I had to pick one thing, I would..." / "Straight answer? I would...". Never two captions in a row with the same lead in. Every "I would" has its own "because". It is a view about how to check or test something, never a claim of authority or results he cannot prove.
+- OPINION: one "I would ... because ..." line in every caption, with a real reason, starting with a rotating lead in: "Honestly? I would..." / "Me personally? I would..." / "What would I do? Well, I would..." / "My move? I would..." / "If I had to pick one thing, I would..." / "I would be happy to...". Never two captions in a row with the same lead in. Every "I would" has its own "because". It is a view about how to check or test something, never a claim of authority or results he cannot prove.
 - Use "because" naturally. Keep the order flexible, do not repeat the same structure post after post.
 - Captions are written by Claude each week this way. Check the first 2 lines and the "I would ... because" line before scheduling.
 - Lead in rotation by day (no repeats in a row, video days included): Day 1 Me personally, 2 Honestly, 3 What would I do? Well, 4 My move, 5 If I had to pick one thing, 6 Straight answer, 7 Me personally, 8 Honestly, 9 What would I do? Well, 10 My move (reserved for the Day 10 video), 11 If I had to pick one thing, 12 Straight answer, 13 Me personally, 14 Honestly, 15 What would I do? Well (reserved for the Day 15 video), 16 My move, 17 If I had to pick one thing, 18 Straight answer, then continue the cycle (Day 19 Me personally, and so on).
@@ -101,7 +101,7 @@ The playbook decides content and limits (no hashtags, no sales, no word "fiction
 
 ## VARIED PHRASING (Abyan, 21 Dec 2026, 04:39). THIS REPLACES the rotating lead-in list in "Caption voice" and in every task prompt.
 - Do NOT use labelled openers such as "Honestly?", "Me personally?", "What would I do? Well,", "My move?", "Straight answer?" or "If I had to pick one thing,". They looked repetitive. Existing posts and the queue were rewritten without them.
-- Write his opinion in plain sentences in the first person, using different sentence shapes from post to post, for example: "I would X, because Y." / "My rule is X, because Y." / "I check X before Y." / "The test I trust is X." / "Every update I write has X." / "X can run without approval, because Y." / "Before I trust X, I want Y."
+- Write his opinion in plain sentences in the first person, using different sentence shapes from post to post, for example: "I would X, because Y." / "My rule is X, because Y." / "I check X before Y." / "The test I trust is X." / "I would be happy for X, however I would prefer Y, because Z." / "I would feel more comfortable if X, because Y." / "I would like X, because Y."
 - Never the same sentence shape in two consecutive posts. The "because" is optional. At most 1 in 4 captions may use "I would".
 - Ground it in his views (see ABYAN'S OWN VIEWS): depends on risk, AI for simple low risk steps and a person for money or upset customers, hates being stuck with a bot, dislikes AI closing tickets without resolving them.
 - The Sunday check must NOT flag a missing "I would ... because" line or a missing lead-in. It checks only that there is one clear personal opinion line.
@@ -127,3 +127,12 @@ Every post must sit inside his two niches, practical AI and better customer expe
 
 ## Calendar change (Abyan, 22 Dec 2026, approved)
 Day 4 (24 Dec) is now post43 "When does AI make a task slower?" (the old job seeker quote06 was off niche and is retired). Day 11 (31 Dec) is now post49 "Should a chatbot ever say I do not know" (queue item post49-thu31, tag D11-NOTKNOW, PDF honest-gap). Do not flag or revert these two changes. Slots 30 Dec and 4 Jan stay empty until the Friday task makes the video and Abyan approves it.
+
+
+## KIND OPINIONS ONLY (Abyan, 22 Dec 2026, now and in future)
+- NEVER write a strict or absolute opinion in a caption, slide, video or reply. No "I want", "must", "always", "never", "only a person can", "still fails", "is not a plan", "I refuse".
+- Write opinions kindly and softly, using the pattern "I would be happy for X, because Y. However, I would prefer Z, because W." Other kind shapes are fine, for example "I would feel more comfortable if X, because Y." / "I would like X, because Y." / "X tends to ..., so I would prefer ...".
+- Use softer verbs for claims, for example "may", "can", "tends to", "often", never a flat "always", "never" or "cannot" about what people or tools do.
+- Example (Abyan wrote this one) "I would be happy for the assistant to find the order and draft the update because both are easy to check. However, I would prefer the refund being handled by a person after checking delivery and policy because that step moves money."
+- Lesson learned lines follow the same rule (no "always" or "never").
+- The Sunday check must flag any strict opinion line and rewrite it in the kind pattern in Buffer and in queue/queue.json.
