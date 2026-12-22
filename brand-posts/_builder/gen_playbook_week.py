@@ -73,7 +73,7 @@ Would you take a waiting list or a callback?""",
    [h("The conflict."), p("Arrival at the platform: **22:45.**"), p("The proposed connection misses by 5 minutes, even with an on time flight.")],
    [h("The backup."), p("Does a later coach exist? Can the hotel confirm late check in?"), p("**Mark both unknown until verified.**")],
    [h("Copy this instruction."), p("For each connection, list arrival time, transfer time, departure time, source and fallback. Flag missing details.")],
-   [h("The check."), p("Which detail would you verify before paying?"), p("Next up: a delayed flight."), (EM, 30, True)]],
+   [h("The check."), p("Which detail would you verify before paying?"), (EM, 30, True)]],
   li="""The itinerary looks fine until you notice the last train.
 
 Imagine landing at 22:10 with a hotel desk that closes at midnight. The last train leaves at 22:40. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 22:45, 5 minutes late, even with an on time flight.
