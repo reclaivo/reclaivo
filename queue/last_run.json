@@ -1,14 +1,7 @@
 {
  "problems": [],
- "notes": [
-  "quote07-tue29 threads: Buffer limit reached, will retry next run",
-  "post49-thu31 threads: Buffer limit reached, will retry next run",
-  "post44-thu01 threads: Buffer limit reached, will retry next run"
- ],
+ "notes": [],
  "still_waiting": [
-  "quote07-tue29|threads",
-  "post49-thu31|threads",
-  "post44-thu01|threads",
   "post45-fri02|twitter",
   "post45-fri02|threads",
   "post45-fri02|linkedin",
