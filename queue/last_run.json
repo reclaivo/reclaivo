@@ -1,7 +1,6 @@
 {
  "problems": [],
  "notes": [
-  "video2-fri25 threads: Buffer limit reached, will retry next run",
   "post40-sat26 threads: Buffer limit reached, will retry next run",
   "post41-sun27 threads: Buffer limit reached, will retry next run",
   "post42-mon28 threads: Buffer limit reached, will retry next run",
@@ -11,7 +10,6 @@
   "post43-wed31 threads: Buffer limit reached, will retry next run"
  ],
  "still_waiting": [
-  "video2-fri25|threads",
   "post40-sat26|threads",
   "post41-sun27|threads",
   "post42-mon28|threads",
