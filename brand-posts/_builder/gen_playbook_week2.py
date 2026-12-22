@@ -154,3 +154,13 @@ if __name__ == "__main__":
         CL.quote_card(out+'.pdf', Q['file'], Q['text'], size=100)
         subprocess.run(['pdftoppm','-png','-r','72','-singlefile',out+'.pdf',out], check=True); os.remove(out+'.pdf')
         open(f"{ROOT}/quotes/Quote_08_LinkedIn_Caption.txt",'w').write(Q['li']); print(Q['key'], flush=True)
+
+POSTS.append(dict(n=49, day=11, pal='violet', name='Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know', pdf='honest-gap', due='2026-12-31',
+  slides=[cov("Should a chatbot ever say \u201cI do not know\u201d?", "Three answers to one awkward question"),
+   [h("The situation."), p("**Thought experiment.** A customer asks a shop chatbot if a jacket is waterproof."), p("The product page does not say.")],
+   [h("Answer 1, a confident guess."), p("Yes, it is waterproof."), p("**It sounds helpful and may be wrong.**")],
+   [h("Answer 2, a flat refusal."), p("I cannot help with that."), p("**It is honest, but the customer is stuck.**")],
+   [h("Answer 3, an honest gap."), p("The page does not say. A colleague will reply by 5 pm today."), p("**It is honest and gives a next step.**")],
+   [h("The exception."), p("A checkable answer, such as opening hours, should be given straight away."), p("**Only real gaps need the honest line.**")],
+   [h("The rule."), p("**Name the gap, then say what happens next.**"), p("Would you trust a bot more after \u201cI do not know\u201d?"), ("For enquiries connect@abyanhammad.com", 30, True)]],
+  li="", alt=""))

@@ -152,6 +152,47 @@
    ]
   },
   {
+   "id": "post49-thu31",
+   "due": "2026-12-31T13:00:00+00:00",
+   "text": "Should a chatbot ever say “I do not know”?\n\nA customer asks a shop chatbot if a jacket is waterproof, and the product page does not say. A confident yes might be wrong, a flat refusal leaves them stuck, and an honest gap with a next step gives them something to act on.\n\nI think the bot should name the gap and then say what happens next, for example that a colleague will reply by 5 pm today.\n\nThis is a thought experiment, not a test of any product. The exception is a question with a checkable answer, such as opening hours, which should be answered straight away.\n\nLesson learned, say what you do not know and then say what happens next.\n\nWould you trust a bot more after it said “I do not know”?",
+   "text_linkedin": "Should a chatbot ever say “I do not know”?\n\nA customer asks a shop chatbot if a jacket is waterproof, and the product page does not say. A confident yes might be wrong, a flat refusal leaves them stuck, and an honest gap with a next step gives them something to act on.\n\nI think the bot should name the gap and then say what happens next, for example that a colleague will reply by 5 pm today.\n\nThis is a thought experiment, not a test of any product. The exception is a question with a checkable answer, such as opening hours, which should be answered straight away.\n\nLesson learned, say what you do not know and then say what happens next.\n\nWould you trust a bot more after it said “I do not know”?",
+   "media": [
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-1.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-2.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-3.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-4.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-5.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-6.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-7.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-1.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-2.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-3.png",
+    "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/honest-gap.pdf"
+   ],
+   "doc_title": "honest-gap",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2a890752db676440bd8c44",
+   "alt_text": [
+    "Slide 1 of 7, Should a chatbot ever say I do not know? Three answers to one awkward question",
+    "Slide 2 of 7, The situation. Thought experiment. A customer asks a shop chatbot if a jacket is waterproof. The product page does not say.",
+    "Slide 3 of 7, Answer 1, a confident guess. Yes, it is waterproof. It sounds helpful and may be wrong.",
+    "Slide 4 of 7, Answer 2, a flat refusal. I cannot help with that. It is honest, but the customer is stuck.",
+    "Slide 5 of 7, Answer 3, an honest gap. The page does not say. A colleague will reply by 5 pm today. It is honest and gives a next step.",
+    "Slide 6 of 7, The exception. A checkable answer, such as opening hours, should be given straight away. Only real gaps need the honest line.",
+    "Slide 7 of 7, The rule. Name the gap, then say what happens next. Would you trust a bot more after I do not know?"
+   ]
+  },
+  {
    "id": "post44-thu01",
    "due": "2027-01-01T13:00:00+00:00",
    "text": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. Your refund was approved on 3 June and your bank usually shows it within 5 working days. We need a photo of the damaged item, and we will refund it the same day you reply. A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\n\nThese are made up examples, not messages from any company. Every update I write has an owner, a next step and a time, because that is what stops a customer asking again.\n\nLesson learned, a vague update creates the next support message.\n\nWhich message would stop you contacting support again?",
