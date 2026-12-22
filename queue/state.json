@@ -21,7 +21,15 @@
   "post42-mon28|linkedin": "6b294cf0da5a92248977c995",
   "quote07-tue29|linkedin": "6b294cf2a2954e6b879a560c",
   "post43-wed31|linkedin": "6b294cf8a2954e6b879a5917",
-  "video2-fri25|threads": "6b29ca9957f52dcb11e97697"
+  "video2-fri25|threads": "6b29ca9957f52dcb11e97697",
+  "post40-sat26|threads": "6b2a8970a250282f1de7115a",
+  "post41-sun27|threads": "6b2a8973ea27113b74300e34",
+  "post42-mon28|threads": "6b2a897aeaf37000899c063f",
+  "quote07-tue29|twitter": "6b2a8981a250282f1de71ad8",
+  "post49-thu31|twitter": "6b2a898b52db676440bdc407",
+  "post49-thu31|linkedin": "6b2a898df3df2518881a23bf",
+  "post44-thu01|twitter": "6b2a899152db676440bdc8b2",
+  "post44-thu01|linkedin": "6b2a89941ecaf665dc4947c6"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -271,6 +279,58 @@
   "brand-posts/pdf/slower-task.pdf": {
    "id": "6b294cf6e09a78e30b3bb700",
    "type": "document"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-1.png": {
+   "id": "6b2a89868fbb6710627a1cd8",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-2.png": {
+   "id": "6b2a89864ad75a0d14ef1620",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-3.png": {
+   "id": "6b2a89873faf05de2542d888",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-4.png": {
+   "id": "6b2a8987dd5be6c1dcef9edc",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-5.png": {
+   "id": "6b2a89888fbb6710627a1cde",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-6.png": {
+   "id": "6b2a89893041f1dc72373477",
+   "type": "image"
+  },
+  "brand-posts/post49/Post49_Should_A_Chatbot_Ever_Say_I_Do_Not_Know_Slide-7.png": {
+   "id": "6b2a89897a980db8728cf01b",
+   "type": "image"
+  },
+  "brand-posts/pdf/honest-gap.pdf": {
+   "id": "6b2a898a3041f1dc7237347e",
+   "type": "document"
+  },
+  "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png": {
+   "id": "6b2a898d3d9f5fe32fe343c1",
+   "type": "image"
+  },
+  "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png": {
+   "id": "6b2a898e3faf05de2542d89a",
+   "type": "image"
+  },
+  "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png": {
+   "id": "6b2a898f3041f1dc7237348c",
+   "type": "image"
+  },
+  "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png": {
+   "id": "6b2a898f8fbb6710627a1cf0",
+   "type": "image"
+  },
+  "brand-posts/pdf/refund-update.pdf": {
+   "id": "6b2a89907a980db8728cf028",
+   "type": "document"
   }
  },
  "log": [
@@ -295,6 +355,14 @@
   "2026-12-21T15:59:44.312943+00:00 posted post42-mon28 linkedin",
   "2026-12-21T15:59:46.180365+00:00 posted quote07-tue29 linkedin",
   "2026-12-21T15:59:52.335559+00:00 posted post43-wed31 linkedin",
-  "2026-12-22T00:55:53.986435+00:00 posted video2-fri25 threads"
+  "2026-12-22T00:55:53.986435+00:00 posted video2-fri25 threads",
+  "2026-12-22T14:30:10.148305+00:00 posted post40-sat26 threads",
+  "2026-12-22T14:30:12.121272+00:00 posted post41-sun27 threads",
+  "2026-12-22T14:30:20.251198+00:00 posted post42-mon28 threads",
+  "2026-12-22T14:30:28.149393+00:00 posted quote07-tue29 twitter",
+  "2026-12-22T14:30:36.144152+00:00 posted post49-thu31 twitter",
+  "2026-12-22T14:30:37.259870+00:00 posted post49-thu31 linkedin",
+  "2026-12-22T14:30:42.024196+00:00 posted post44-thu01 twitter",
+  "2026-12-22T14:30:45.907692+00:00 posted post44-thu01 linkedin"
  ]
 }
