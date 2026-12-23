@@ -136,3 +136,9 @@ Day 4 (24 Dec) is now post43 "When does AI make a task slower?" (the old job see
 - Example (Abyan wrote this one) "I would be happy for the assistant to find the order and draft the update because both are easy to check. However, I would prefer the refund being handled by a person after checking delivery and policy because that step moves money."
 - Lesson learned lines follow the same rule (no "always" or "never").
 - The Sunday check must flag any strict opinion line and rewrite it in the kind pattern in Buffer and in queue/queue.json.
+
+## STRICT RULE, KIND OPINIONS (Abyan, 23 Dec 2026, saved as a strict rule, now and in future)
+This rule beats every other line in this file and in the playbook. It was broken on 23 Dec 13.00 (the barber post said "I check availability again before confirming", "it tells the second customer the truth" and "a quick yes that turns into a no costs more trust than a slower truth").
+- No strict or absolute opinion, claim or habit statement anywhere in a caption, Threads part, slide, alt text, video text or voiceover. Banned shapes include "I check", "I always", "I never", "I want", "must", "is the only", "is not a plan", "costs more", "tells the truth", "the best X is Y", and bare imperatives in a Lesson learned line.
+- Opinions use "I would be happy for X because Y. However, I would prefer Z because W." Other claims use "may", "can", "tends to", "could". Lesson learned lines use the shape "Lesson learned, doing X may help with Y."
+- Before any post is built, queued or scheduled, read EVERY part of EVERY channel copy (LinkedIn, X and each Threads part) and the Lesson learned line, and rewrite any hit. Never mark a post clean without reading it line by line.
