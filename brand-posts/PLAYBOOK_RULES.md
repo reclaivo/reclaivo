@@ -6,7 +6,7 @@ Abyan chose "Replace": the 14 day playbook "Practical AI and better customer exp
 - Every reply to Abyan starts with "Abyan!", has no em dashes, ends with a separate "Your next task" section. Posts and captions: no dashes, no apostrophes, full forms (no contractions), British English, digits for numbers, times and prices.
 - Never AI slop. No engagement bait, no "comment AI", no sales, no cost breakdowns for the first 2 weeks. No invented work experience, clients, results or screenshots. Never use the word "fictional" anywhere (captions, slides, tables, alt text, video text, voiceover). Just present the example normally; where a label is needed use "made up example", "worked example" or "thought experiment". Never claim a test that was not run.
 - NO HASHTAGS on LinkedIn, X or Threads. Threads topic field "AI Threads" stays (topic field, not a hashtag) on every 13:00 Threads post.
-- Buffer only. Never touch his own X and Threads posts from Wed 23 Dec 01:00 (he handles them). Buffer cap 10 per channel, always leave 3 free. GitHub queue (queue/queue.json, post-queue.yml 06:30 and 18:30 UTC) posts first.
+- Buffer only. Never touch his own X and Threads posts from Wed 23 Dec 01:00 (he handles them). STRICT CAP (Abyan, 23 Dec 2026): never more than 7 of my posts scheduled per channel in Buffer, the other 3 slots are for his own posts, never fill all 10. Always keep reserves: when my scheduled posts drop to about 3, refill back up to 7 (do not wait until 10 or until empty). GitHub queue (queue/queue.json, post-queue.yml 06:30 and 18:30 UTC) posts first.
 
 ## The 13:00 main post (London), one idea on all 3 channels
 Day: format and cover (dates: Day 1 = 21 Dec)

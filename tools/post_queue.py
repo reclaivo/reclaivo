@@ -10,6 +10,7 @@ KEY = os.environ.get('BUFFER_API_KEY', '')
 ORG = '6b171d3190b1909f40092dbd'
 CH = {'twitter': '6b171d525ead0a865d4b8992', 'threads': '6b1b45745ead0a865d8c9573', 'linkedin': '6b171d745ead0a865d4b8aaf'}
 WINDOW_DAYS = int(os.environ.get('WINDOW_DAYS', '10'))   # only post items due within this many days
+MAX_SCHEDULED = int(os.environ.get('MAX_SCHEDULED', '7'))  # never more than 7 of my posts scheduled per channel, the rest is Abyan's own room
 MAXLEN = {'twitter': 4000, 'threads': 500, 'linkedin': 3000}
 Q, S = 'queue/queue.json', 'queue/state.json'
 DRY = '--dry-run' in sys.argv
@@ -123,6 +124,15 @@ def create(item, ch, assets, with_topic):
         r = gql(CREATE, {'i': inp})
     return r
 
+def scheduled_count(ch):
+    """How many posts are scheduled in Buffer for this channel right now (his own included). None if unknown."""
+    try:
+        r = gql('query($i: PostsInput!){posts(first:100,input:$i){edges{node{id}}}}',
+                {'i': {'organizationId': ORG, 'filter': {'status': ['scheduled'], 'channelIds': [CH[ch]]}}})
+        return len(r['data']['posts']['edges'])
+    except Exception:
+        return None
+
 def check(items):
     ok = True
     for it in items:
@@ -142,7 +152,8 @@ def main():
     if DRY:
         print('items:', len(items), 'problems:', problems or 'none'); return 1 if problems else 0
     if not KEY: print('BUFFER_API_KEY is not set'); return 1
-    for it in items:
+    counts = {}
+    for it in sorted(items, key=lambda x: x['due']):
         due = parse(it['due'])
         pending = [c for c in it['channels'] if f"{it['id']}|{c}" not in state['done']]
         if not pending: continue
@@ -153,10 +164,18 @@ def main():
             amap = {c: [upload(m, state) for m in it.get('media_' + c, it['media'])] for c in pending}
         except Exception as e:
             problems.append(f"{it['id']}: {e}"); save(S, state); continue
+        for ch in list(pending):
+            used = counts.get(ch)
+            if used is None: used = counts[ch] = scheduled_count(ch)
+            if used is None:
+                notes.append(f"{it['id']} {ch}: could not count scheduled posts, not posted"); pending.remove(ch); continue
+            if used >= MAX_SCHEDULED:
+                notes.append(f"{it['id']} {ch}: {used} already scheduled, cap is {MAX_SCHEDULED}, waiting (room kept for Abyan)"); pending.remove(ch); continue
         for ch in pending:
             r = create(it, ch, amap[ch], True)
             res = (r.get('data') or {}).get('createPost') or {}
             if res.get('__typename') == 'PostActionSuccess':
+                counts[ch] = counts.get(ch, 0) + 1
                 state['done'][f"{it['id']}|{ch}"] = res['post']['id']; state['log'].append(f"{now().isoformat()} posted {it['id']} {ch}")
             else:
                 msg = res.get('message') or json.dumps(r.get('errors') or r)[:300]
