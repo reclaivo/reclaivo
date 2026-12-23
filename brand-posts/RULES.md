@@ -103,7 +103,7 @@ Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01JKT8NEXQRnJoaLc63ouMgM
 
 ## MODE
-MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. Never exceed 10 scheduled posts per channel.
+MODE = AUTO (set 7 Dec 2026 at Abyan's request). Schedule posts for real with create_post mode customScheduled and dueAt, no approval stops. Do NOT save drafts. STRICT (Abyan, 23 Dec 2026): never more than 7 of my posts scheduled per channel, the other 3 slots are his own posts, refill to 7 when mine drop to about 3.
 
 ## ACCURACY (research must be verified, never assumed)
 Abyan's rule: no guessing, no figures from memory, no "approximately" invented numbers.
@@ -165,7 +165,7 @@ Name every PDF and PNG descriptively and appropriately, for example Post07_<Shor
 ## Buffer rules
 - get_account first (timezone Europe/London, currentTime). list_channels for the LinkedIn and X channel IDs. Never guess IDs.
 - create_post per channel, schedulingType automatic, text, LinkedIn channel: assets = the PDF document (see MEDIA RULE). X channel: assets = 3 images (each with altText), same full text.
-- Free plan cap: 10 scheduled posts per channel. Count first with list_posts. Do not exceed.
+- Cap (Abyan, 23 Dec 2026, strict): never more than 7 of my scheduled posts per channel, never fill all 10, 3 slots are for his own posts. Count first with list_posts. Refill to 7 when mine drop to about 3.
 - If any call fails once: STOP and report. No trial and error, no retry variations.
 
 ## Posting rate and times (UK time)

@@ -10,7 +10,7 @@
 ## Saturday task
 - Top up the ENTIRE next week of posts, plus extra, following the cycle (rule SS): video, 3 carousels, quote, video, 3 carousels, quote, video.
 - LinkedIn: schedule as many as Buffer allows (13:00 UK).
-- X and Threads: Buffer cap is 10 per channel. Anything that does not fit goes into queue/queue.json (media in the repo). The GitHub workflow post-queue.yml posts it automatically at 06:30 and 18:30 UK, so a mid-week cap hit never stops posting.
+- X and Threads: Buffer cap is 7 of my posts per channel (Abyan, 23 Dec 2026, strict, the other 3 slots are his own). Anything that does not fit goes into queue/queue.json (media in the repo). The GitHub workflow post-queue.yml posts it automatically at 06:30 and 18:30 UK, so a mid-week cap hit never stops posting.
 - Keep at least 1 extra week of finished posts stored in queue/queue.json as a buffer.
 - Only the 13:00 pipeline posts are touched. Never touch his own posts at 08:30, 11:30, 15:30, 17:30, 19:30.
 
@@ -20,7 +20,7 @@
 - Report to him short: what was scheduled, what is stored in GitHub, what needs his approval.
 
 ## Buffer room rule (Abyan, 18 Dec 2026)
-- Buffer cap is 10 scheduled posts per channel. Never fill it. Always leave at least 3 free slots per channel so the GitHub queue has room.
+- Buffer cap is 7 of my scheduled posts per channel (Abyan, 23 Dec 2026, strict). Never fill all 10, the other 3 slots are for his own posts. When mine drop to about 3, refill back up to 7, never wait until 10 or empty. tools/post_queue.py enforces this (MAX_SCHEDULED).
 - GitHub (post-queue.yml) tries to post the stored items first. Only if it fails (issue opened or problems in queue/last_run.json) does Abyan come back to Claude. Claude does not fill Buffer to cover for it.
 - Quote 03 for Mon 28 is not made now. The Saturday task decides it as part of the top-up.
 
