@@ -47,7 +47,7 @@ Buffer Insights exports (Run A and B in the brief) are manual. Record shared ide
 ## Pipeline duties
 - Saturday task: top up the next week (13:00 post per playbook day, plus extra week in GitHub queue), no Monid based topic changes: trends are only used to choose practical wording, topic stays practical AI and customer experience.
 - Sunday task: verify the next 7 days exist on all 3 channels with correct media, X and Threads text matching LinkedIn, no hashtags, 2 part Threads where needed.
-- Friday task: make the video for the next video day following the template, with a new voiceover, and send it to Abyan for approval (do not schedule until approved).
+- Friday task: NO NEW VIDEOS (Abyan, 25 Dec 2026, see NO MORE NEW VIDEOS below). It prepares the next single image post instead.
 
 ## Playbook audit 21 Dec 2026
 - Done: alt text, Buffer tag per idea (D01-REFUND style, see MEASUREMENT_LOG.md), a "Next up" line before the final question on every caption, a public service line on Day 3, mix tally, review dates. post_queue.py sends alt text and tagIds from queue items (tag_id, alt_text) and retries without them if the API refuses.
@@ -142,3 +142,6 @@ This rule beats every other line in this file and in the playbook. It was broken
 - No strict or absolute opinion, claim or habit statement anywhere in a caption, Threads part, slide, alt text, video text or voiceover. Banned shapes include "I check", "I always", "I never", "I want", "must", "is the only", "is not a plan", "costs more", "tells the truth", "the best X is Y", and bare imperatives in a Lesson learned line.
 - Opinions use "I would be happy for X because Y. However, I would prefer Z because W." Other claims use "may", "can", "tends to", "could". Lesson learned lines use the shape "Lesson learned, doing X may help with Y."
 - Before any post is built, queued or scheduled, read EVERY part of EVERY channel copy (LinkedIn, X and each Threads part) and the Lesson learned line, and rewrite any hit. Never mark a post clean without reading it line by line.
+
+## NO MORE NEW VIDEOS (Abyan, 25 Dec 2026, STRICT)
+Abyan made 5 videos in total. 2 are posted and 3 are still waiting. Never make, generate or schedule any new video, and never ask him for video approval or voiceover permission. The 3 waiting videos stay exactly as they are. Once they are posted, the feed is carousels and single image posts only. Every playbook slot marked Video that is not one of those 3 waiting videos (Day 10, 15, 20, 25, 30 and later cycles) becomes a single image post on an on niche brief from the playbook, following all caption, kind opinion, no colon and Buffer cap rules. The cycle becomes 3 carousels and 2 single image posts. The Friday task prepares the next single image post and does the weekly research only.
