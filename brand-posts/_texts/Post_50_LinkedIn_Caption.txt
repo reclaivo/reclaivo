@@ -1,0 +1,9 @@
+Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.
+
+This is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.
+
+The awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.
+
+Lesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.
+
+Which of the three would you hand over first?

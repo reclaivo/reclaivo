@@ -1,0 +1,7 @@
+Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.
+
+This is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.
+
+Lesson learned, a disagreement between assistants may point to a policy that needs clearer wording.
+
+Which answer would you trust, and why?

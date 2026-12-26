@@ -1,0 +1,7 @@
+Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.
+
+This is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.
+
+Lesson learned, counting the time spent checking may show whether an assistant is really worth keeping.
+
+Which of the three questions matters most to you?

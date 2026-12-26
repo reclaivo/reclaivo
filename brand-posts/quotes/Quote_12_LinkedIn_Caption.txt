@@ -1,0 +1,9 @@
+A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.
+
+On 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.
+
+I would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.
+
+Lesson learned, giving a time for the next update may reassure a customer more than another apology.
+
+Which reply would reassure you more?

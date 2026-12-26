@@ -37,3 +37,16 @@ Useful reply = question about applying the idea, a genuine experience, objection
 - Day 7 (27 Dec): who can enter the conversation (students and professionals), which examples prompted a story, objection or question.
 - Day 14 (3 Jan): one recurring subject, one format to improve, one thing to retire.
 - Day 16 (5 Jan): 48 hour review. Day 21 (10 Jan): seven day review.
+
+## Added 26 Dec 2026 (Saturday top-up). Days 10 and 15 are now single images (NO MORE NEW VIDEOS), mix tally is by primary purpose.
+| Idea ID | Day | Date 13:00 | Format | Topic | Primary purpose (mix) |
+|---|---|---|---|---|---|
+| D10-TRAIN | 10 | 30 Dec | image | time you reach the platform | CX breakdown |
+| D15-RETURN | 15 | 4 Jan | image | offer a person after the second wrong answer | personal judgement |
+| D19-NOAI | 19 | 8 Jan | image | automations that need no AI | practical AI |
+| D20-REPLY | 20 | 9 Jan | image | reply that names who, what next, when (EXP02) | CX breakdown |
+| D21-SHOPDAY | 21 | 10 Jan | C1 | could AI run a shop for one day | practical AI |
+| D22-ALLERGY | 22 | 11 Jan | C2 | restaurant enquiries in circles | CX breakdown |
+| D23-DISAGREE | 23 | 12 Jan | C3 | two assistants disagree | comparison |
+| D24-RENEWAL | 24 | 13 Jan | image | reminder before a renewal | CX breakdown |
+| D25-KEEPER | 25 | 14 Jan | image | assistant worth keeping | practical AI |

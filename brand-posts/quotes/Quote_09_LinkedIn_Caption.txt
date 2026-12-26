@@ -1,0 +1,7 @@
+A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.
+
+This is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.
+
+Lesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.
+
+Which travel detail would you ask a planner to double check?

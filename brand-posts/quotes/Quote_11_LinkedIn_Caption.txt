@@ -1,0 +1,9 @@
+Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.
+
+A plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.
+
+Smarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.
+
+Lesson learned, trying a plain rule first may show how much of a problem needs AI.
+
+Which small automation has helped you most?

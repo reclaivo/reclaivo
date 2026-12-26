@@ -1,0 +1,9 @@
+A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.
+
+This is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.
+
+The walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.
+
+Lesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.
+
+Which detail do your customers repeat most?

@@ -195,8 +195,8 @@
   {
    "id": "post44-thu01",
    "due": "2027-01-01T13:00:00+00:00",
-   "text": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes \u201cYour refund was approved on 3 June and your bank usually shows it within 5 working days.\u201d The second becomes \u201cWe need a photo of the damaged item, and we will refund it the same day you reply.\u201d The third becomes \u201cA colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\u201d\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
-   "text_linkedin": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes \u201cYour refund was approved on 3 June and your bank usually shows it within 5 working days.\u201d The second becomes \u201cWe need a photo of the damaged item, and we will refund it the same day you reply.\u201d The third becomes \u201cA colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.\u201d\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
+   "text": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes “Your refund was approved on 3 June and your bank usually shows it within 5 working days.” The second becomes “We need a photo of the damaged item, and we will refund it the same day you reply.” The third becomes “A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.”\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
+   "text_linkedin": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes “Your refund was approved on 3 June and your bank usually shows it within 5 working days.” The second becomes “We need a photo of the damaged item, and we will refund it the same day you reply.” The third becomes “A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.”\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
    "media": [
     "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
     "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
@@ -364,8 +364,8 @@
   {
    "id": "post48-thu07",
    "due": "2027-01-07T13:00:00+00:00",
-   "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
-   "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option is not always the one you can trust. A person is slow but easy to check, a chatbot is fast but cannot change the booking, and an agent changes it for the customer, so a wrong change has to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
+   "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
+   "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
    "media": [
     "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
     "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
@@ -396,6 +396,243 @@
     "Slide 3 of 5, The scores. Table. Is it fast? Manual slow, chatbot fast, agent fast. Is it correct? Manual yes, chatbot cannot change it, agent yes if caught. Easy to check? Manual yes, chatbot yes, agent only if you look.",
     "Slide 4 of 5, The awkward case. The new date clashes with another booking. Who notices?",
     "Slide 5 of 5, The judgement. Chatbot for questions. A person checks the change. Which would you pick?"
+   ]
+  },
+  {
+   "id": "quote09-wed30",
+   "due": "2026-12-30T13:00:00+00:00",
+   "text": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
+   "text_linkedin": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
+   "media": [
+    "brand-posts/quotes/Quote_09_The_Time_You_Reach_The_Platform.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a158e5e3a1422b48e176",
+   "alt_text": [
+    "Quote card. The time you reach the platform may matter more than the time you land."
+   ]
+  },
+  {
+   "id": "quote10-mon04",
+   "due": "2027-01-04T13:00:00+00:00",
+   "text": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
+   "text_linkedin": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
+   "media": [
+    "brand-posts/quotes/Quote_10_A_Person_After_The_Second_Wrong_Answer.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15b69ca630ae26e7fa7",
+   "alt_text": [
+    "Quote card. A chatbot may earn more trust by offering a person after the second wrong answer."
+   ]
+  },
+  {
+   "id": "quote11-fri08",
+   "due": "2027-01-08T13:00:00+00:00",
+   "text": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
+   "text_linkedin": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
+   "media": [
+    "brand-posts/quotes/Quote_11_Some_Automations_Need_No_AI.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969cb240e18b87e3f65a",
+   "alt_text": [
+    "Quote card. Calendar alerts, form checks and inbox rules may solve a problem before any AI is needed."
+   ]
+  },
+  {
+   "id": "quote12-sat09",
+   "due": "2027-01-09T13:00:00+00:00",
+   "text": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
+   "text_linkedin": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
+   "media": [
+    "brand-posts/quotes/Quote_12_A_Reply_That_Names_Who_What_And_When.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969d20526577bbbcbab5",
+   "alt_text": [
+    "Quote card. A reply that names who, what next and when may reassure more than an apology."
+   ]
+  },
+  {
+   "id": "post50-sun10",
+   "due": "2027-01-10T13:00:00+00:00",
+   "text": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
+   "text_linkedin": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
+   "media": [
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-1.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-2.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-3.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-4.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-5.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-6.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-7.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-1.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-2.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-3.png",
+    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/shop-day.pdf"
+   ],
+   "doc_title": "shop-day",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969d6a8dfd2bf72b3e5c",
+   "alt_text": [
+    "Slide 1 of 7, Could AI run a shop for one day? Three problems, three decisions",
+    "Slide 2 of 7, The situation. Thought experiment. A small online shop gives an assistant one day. Three things go wrong before lunch.",
+    "Slide 3 of 7, Problem 1, a stock error. The site shows 2 left and the shelf has none. The assistant could draft an apology, because a person can check it first.",
+    "Slide 4 of 7, Problem 2, a late parcel. A parcel is 3 days late. The assistant could send a status update with a clear next step.",
+    "Slide 5 of 7, Problem 3, a refund. A customer asks for the money back. This step moves money, so a person may prefer to approve it.",
+    "Slide 6 of 7, The exception. One customer hit by two of the problems. Two separate messages may feel confusing.",
+    "Slide 7 of 7, The conclusion. Simple, checkable jobs may suit an assistant first. Money and upset customers may suit a person. Which of the three would you hand over first? For enquiries connect@abyanhammad.com"
+   ]
+  },
+  {
+   "id": "post51-mon11",
+   "due": "2027-01-11T13:00:00+00:00",
+   "text": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
+   "text_linkedin": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
+   "media": [
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-1.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-2.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-3.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-4.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-5.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-6.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-7.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-1.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-2.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-3.png",
+    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/allergy-enquiry.pdf"
+   ],
+   "doc_title": "allergy-enquiry",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969eb240e18b87e3f65c",
+   "alt_text": [
+    "Slide 1 of 7, Why do restaurant enquiries go in circles? An allergy question, redesigned",
+    "Slide 2 of 7, The problem. Made up example. A guest asks a restaurant chat if the brownie contains nuts. The chat sends the whole menu. The guest asks again.",
+    "Slide 3 of 7, A table titled The enquiry. Row 1, Guest, asks Does the brownie contain nuts? I have an allergy. Row 2, Chat, answers Our menu lists allergens. Please ask a member of staff. Row 3, Guest, replies I am asking you. Can someone confirm? Note, made up chat, the question goes round in a circle.",
+    "Slide 4 of 7, A table titled The redesign with three steps. Step 1, Collect, the chat asks for the dish, the allergy and the date once, nothing is repeated. Step 2, Pass on, it sends all three to a member of staff, staff see the full question. Step 3, Confirm, staff reply in writing with a yes or a no, the guest has an answer.",
+    "Slide 5 of 7, The output. Made up reply. The kitchen confirms the brownie contains almond flour and suggests a sorbet. A named person has answered in writing.",
+    "Slide 6 of 7, The check. Did the guest repeat anything? Did a person confirm the allergen? If both answers look good, the circle may be broken.",
+    "Slide 7 of 7, Try this. Write down one enquiry in your business that goes round in circles. Mark the detail the next person would need. Which detail do your customers repeat most? For enquiries connect@abyanhammad.com"
+   ]
+  },
+  {
+   "id": "post52-tue12",
+   "due": "2027-01-12T13:00:00+00:00",
+   "text": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
+   "text_linkedin": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
+   "media": [
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-1.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-2.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-3.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-4.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-5.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-6.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-7.png"
+   ],
+   "media_twitter": [
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-1.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-2.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-3.png",
+    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-4.png"
+   ],
+   "media_linkedin": [
+    "brand-posts/pdf/two-assistants.pdf"
+   ],
+   "doc_title": "two-assistants",
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969f1190b2fe84fbc552",
+   "alt_text": [
+    "Slide 1 of 7, What if two AI assistants disagree? Same source, two answers",
+    "Slide 2 of 7, The task. Thought experiment. Two assistants read the same returns policy. The question is whether a sale jumper bought 20 days ago can be returned.",
+    "Slide 3 of 7, A table titled The policy extract. Line 1 says Items can be returned within 30 days of delivery. Line 2 says Sale items are final sale. Note, made up policy, the two lines pull in different directions.",
+    "Slide 4 of 7, A table titled The two answers. The answer, Assistant A says yes within 30 days, Assistant B says no because it was a sale item. Quotes the source, both tick, A quotes line 1 and B quotes line 2. Mentions the other line, both cross, neither does. Note, made up answers, no real assistant was tested.",
+    "Slide 5 of 7, The check. You could ask each assistant to quote the sentence it relied on. A quoted sentence is quick to compare.",
+    "Slide 6 of 7, The awkward case. Both quotes are real, and each answer is partly right. The shop may need to decide which line wins.",
+    "Slide 7 of 7, The judgement. A disagreement may be a useful warning that the policy is unclear. Which answer would you trust, and why? For enquiries connect@abyanhammad.com"
+   ]
+  },
+  {
+   "id": "quote13-wed13",
+   "due": "2027-01-13T13:00:00+00:00",
+   "text": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
+   "text_linkedin": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
+   "media": [
+    "brand-posts/quotes/Quote_13_A_Reminder_Before_A_Renewal.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969f20526577bbbcbabb",
+   "alt_text": [
+    "Quote card. A reminder before a renewal may feel kinder than a refund after it."
+   ]
+  },
+  {
+   "id": "quote14-thu14",
+   "due": "2027-01-14T13:00:00+00:00",
+   "text": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
+   "text_linkedin": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
+   "media": [
+    "brand-posts/quotes/Quote_14_An_Assistant_Worth_Keeping.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969f9150bd720aa2ad50",
+   "alt_text": [
+    "Quote card. An assistant may be worth keeping when its work is easy to check."
    ]
   }
  ]

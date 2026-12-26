@@ -30,3 +30,6 @@ photo_285.jpg
 photo_203.jpg
 photo_012.jpg
 photo_331.jpg
+photo_319.jpg
+photo_169.jpg
+photo_386.jpg

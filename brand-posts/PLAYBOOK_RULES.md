@@ -145,3 +145,7 @@ This rule beats every other line in this file and in the playbook. It was broken
 
 ## NO MORE NEW VIDEOS (Abyan, 25 Dec 2026, STRICT)
 Abyan made 5 videos in total. 2 are posted and 3 are still waiting. Never make, generate or schedule any new video, and never ask him for video approval or voiceover permission. The 3 waiting videos stay exactly as they are. Once they are posted, the feed is carousels and single image posts only. Every playbook slot marked Video that is not one of those 3 waiting videos (Day 10, 15, 20, 25, 30 and later cycles) becomes a single image post on an on niche brief from the playbook, following all caption, kind opinion, no colon and Buffer cap rules. The cycle becomes 3 carousels and 2 single image posts. The Friday task prepares the next single image post and does the weekly research only.
+
+## Status 26 Dec 2026 (Saturday task)
+- Built and queued Day 10 (quote09), Day 15 (quote10), Day 19 to 25 (quote11, quote12, post50 to post52, quote13, quote14), tags D19 to D25 created. Generator brand-posts/_builder/gen_playbook_week4.py (END slide written without a colon). EXP02 recorded in experiments/EXP02_late-parcel-reply.md and used in the Day 20 caption.
+- Next to build, Day 26 onward (15 Jan), cycle is 3 carousels then 2 single images. Old queue items with strict words in slide images (post41, post45, post49) are left for the Sunday check. post48 caption was softened.

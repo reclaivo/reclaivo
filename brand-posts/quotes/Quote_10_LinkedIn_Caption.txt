@@ -1,0 +1,7 @@
+Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.
+
+Picture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.
+
+Lesson learned, a clear route to a person after two failed answers may keep a small problem from growing.
+
+When would you want a chatbot to hand you over?
