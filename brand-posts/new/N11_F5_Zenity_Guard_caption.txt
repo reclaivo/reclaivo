@@ -1,0 +1,9 @@
+F5 announced on 3 December that it will buy Zenity, an AI agent security company, for about $700 million. Zenity learns what each agent is supposed to do, tracks what it can access and blocks actions that stray from that job.
+
+F5 chief product officer Kunal Anand wrote that a request can look valid and still be the wrong action. That may be a useful way to think about agents with real access to files and tools.
+
+I would be happy to give an agent broad access while testing, because it saves setup time. However, I would prefer to start with read only access and add permissions one at a time, because an agent with fewer permissions has less room to take a wrong action.
+
+Lesson learned, a short permissions list for each agent may be one of the cheapest security tools a team has.
+
+Which permission would you hesitate to give an agent first?

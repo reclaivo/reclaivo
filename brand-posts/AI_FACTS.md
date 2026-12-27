@@ -7,3 +7,10 @@
 - 22 Apr 2026 OpenAI workspace agents, Microsoft Foundry hosted agents, Google Gemini Enterprise Agent Platform (InfoWorld 23 Apr 2026).
 - Moffatt v Air Canada, BC tribunal 14 Feb 2024, CA$812.02.
 - Cursor support bot Sam, April 2025, Michael Truell statement.
+- Cloudflare 22 Dec 2026 blog, REACT calls up 3,000% since 1 Dec, no call count given (TechCrunch 23 Dec, StartupHub, Journal Arta).
+- Santander 1 Dec 2026 proposal of 2,308 redundancies at Spanish tech unit, revised to 1,952 on 15 Dec (Reuters via UGT), over 280 automation agents and 1 billion euro AI target (santander.com).
+- Nvidia and Cerebras multiyear partnership, GTC Washington 1 Dec 2026 (nvidianews, The Next Web, CryptoBriefing).
+- Meta Muse Network 21 Dec 2026 (about.fb.com, SiliconANGLE, TechCrunch 22 Dec).
+- F5 to buy Zenity for about $700 million, 3 Dec 2026 (SEC 8-K, SecurityWeek, CyberScoop, SDxCentral).
+- AMD 18 Dec 2026, DeepSeek V4.1 Flash 763B at up to 32 tokens per second on Ryzen AI Max+ PRO 495 (Igor's Lab, HWBusters, Guru3D, Tom's Hardware).
+- Robinhood 17 Dec 2026 agentic trading, 250,000 accounts since May (Robinhood newsroom, Cointelegraph via CryptoBriefing, FinanceFeeds).

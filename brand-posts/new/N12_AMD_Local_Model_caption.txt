@@ -1,0 +1,9 @@
+On 18 December AMD said it ran DeepSeek V4.1 Flash, a model of about 763 billion parameters, on a single Ryzen AI Max+ PRO 495 machine with 192GB of memory, at up to 32 tokens per second.
+
+There are limits worth reading. The model was compressed to 2 bits, about 135GB sat on an SSD, and the speed was an average of three runs of one short prompt asking for two SQL queries.
+
+Even so, it points to a future where a business may run a large model on its own desk. I would be happy to use a hosted model for everything, because it is simple to start. However, I would prefer to test a local model for sensitive tasks, because the data may stay inside the building.
+
+Lesson learned, a small local test with real but low risk tasks may show what is possible before a big commitment.
+
+Which task would you keep on your own hardware first?

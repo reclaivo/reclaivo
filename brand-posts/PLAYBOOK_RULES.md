@@ -186,3 +186,9 @@ CAROUSELS ARE RETIRED. Every image post is ONE single 1080x1350 PNG. The 13.00 m
 The CONTENT MIX V2 started TOMORROW, Mon 28 Dec 2026, not 1 Jan. Any prompt or note that says the cycle starts Fri 1 Jan is outdated. Built calendar, 28 Dec N01 card violet, 29 text, 30 quote, 31 text, 1 Jan iMessage, 2 Jan text, 3 Jan card blue, 4 Jan text, 5 Jan quote, 6 Jan text, 7 Jan iMessage, 8 Jan text, 9 Jan card lime, 10 Jan text. NEXT TO BUILD is Mon 11 Jan 2027, a quote image, then 12 Jan text, 13 Jan iMessage, 14 Jan text, 15 Jan Twitter card in violet, and so on. The retail posts that were in Buffer for 28 to 31 Dec were replaced by N01 to N04 on all channels.
 - BUFFER CAP REMINDER (Abyan, 27 Dec 2026). Never more than 7 of my posts scheduled out of the 10 slots per channel, counting his own posts inside the 10. post_queue.py counts all scheduled posts in the channel.
 - The N03 (30 Dec) X and Threads copies are posted by the queue when X and Threads have room under the cap.
+
+## ONE COMPANY ONCE RULE (Abyan, 27 Dec 2026 17.19, STRICT, now and in future)
+- Every company or source appears in ONE post only across the whole cycle, never reused (Gartner repeated and he was angry). Before writing, list the companies already used and pick new ones.
+- Find new current news from around the world each time (AI agents, AI automation, AI, big tech and AI brands), from the last 2 weeks, confirmed by two or more sources.
+- Companies used so far, Gartner (28 Dec), Cloudflare (29 Dec), Klarna (30 Dec), Anthropic, OpenAI, Block, Linux Foundation (31 Dec), Carnegie Mellon (1 Jan), Santander (2 Jan), Air Canada (3 Jan), Nvidia and Cerebras (4 Jan), Meta (5 Jan), F5 and Zenity (7 Jan), AMD and DeepSeek (8 Jan), Cursor (9 Jan), Robinhood (10 Jan). 6 Jan has no company.
+- Do not name a company in passing if it is used elsewhere, say "three AI assistants" instead.

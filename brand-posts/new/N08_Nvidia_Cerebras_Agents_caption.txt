@@ -1,0 +1,9 @@
+On 1 December at its GTC event in Washington, Nvidia and Cerebras announced a multiyear partnership to run AI agents faster. Nvidia GPUs will process the prompt and Cerebras chips will generate the answer, and the partnership is built around agentic AI.
+
+It is a notable shift because Cerebras has positioned itself as a rival to Nvidia. Two competitors splitting one job suggests that speed for agents may matter enough to change who works with whom.
+
+I would be happy to choose an AI agent by how smart it sounds, because quality matters. However, I would prefer to also test how fast it finishes a multi step task, because slow answers tend to add up when an agent makes many calls in a row.
+
+Lesson learned, timing a whole task from start to finish may tell a team more than timing a single reply.
+
+How long can your team wait for an agent to finish a job?

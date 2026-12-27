@@ -54,19 +54,19 @@ Useful reply = question about applying the idea, a genuine experience, objection
 ## New calendar from 28 Dec 2026 (27 Dec 2026, CONTENT MIX V2 in PLAYBOOK_RULES.md)
 | Tag | Date | Format | Topic |
 | N01-GARTNER40 | 28 Dec | Twitter card violet | Gartner 40% cancelled |
-| N02-AGENTWASH | 29 Dec | text | agent washing |
+| N02-CLOUDFLARE | 29 Dec | text | Cloudflare 3,000% calls |
 | N03-CLEARJOB | 30 Dec | quote | Klarna |
 | N04-MCPSTANDARD | 31 Dec | text | MCP open standard |
 | N05-CMUTEST | 1 Jan | iMessage | Carnegie Mellon test |
-| N06-HYPECYCLE | 2 Jan | text | Hype Cycle governance |
+| N06-SANTANDER | 2 Jan | text | Santander automation cuts |
 | N07-AIRCANADA | 3 Jan | Twitter card blue | Air Canada chatbot |
-| N08-GARTNER15 | 4 Jan | text | Gartner 15% decisions |
-| N09-ONEOWNER | 5 Jan | quote | one owner |
+| N08-NVIDIACEREBRAS | 4 Jan | text | Nvidia and Cerebras agents |
+| N09-MUSENETWORK | 5 Jan | quote | Meta Muse Network |
 | N10-JOBCARD | 6 Jan | text | agent job card |
-| N11-SAMEDAY | 7 Jan | iMessage | same day launches |
-| N12-AILABEL | 8 Jan | text | AI label and trust |
+| N11-F5ZENITY | 7 Jan | iMessage | F5 buys Zenity |
+| N12-AMD | 8 Jan | text | AMD local model |
 | N13-CURSORBOT | 9 Jan | Twitter card lime | Cursor support bot |
-| N14-FOURNUMBERS | 10 Jan | text | four numbers |
+| N14-ROBINHOOD | 10 Jan | text | Robinhood agent trading |
 
 ## Day 7 review (Sunday 27 Dec 2026, Claude, Buffer metrics as of 27 Dec about 10.45 London)
 Source, Buffer list_posts with metrics. No 48 hour snapshots were saved, so 48h values are "missing". The readings below are the latest Buffer values, ages 1 to 6 days. Follower totals, saves, shares on LinkedIn and X, profile visits and follows are "missing" (Buffer does not give them here). Comment text is not available from Buffer, so who commented and what they said is "missing".

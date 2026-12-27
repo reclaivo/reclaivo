@@ -19,18 +19,16 @@ I would be happy to see teams try ambitious agents, because that is how a field 
 Lesson learned, an agent project may last longer when its value can be measured in the first month.
 
 Which of the three reasons would worry you most in your own team?"""),
- dict(id="text01-sat02",due="2026-12-29",kind="text",file="N02_Agent_Washing",tag="N02-AGENTWASH",
-  text="""Gartner estimates that only about 130 of the thousands of agentic AI vendors are real.
+ dict(id="text01-sat02",due="2026-12-29",kind="text",file="N02_Cloudflare_Calls",tag="N02-CLOUDFLARE",
+  text="""Cloudflare said on 22 December that calls to its incident response unit have risen 3,000% since 1 December, and it links the jump to hackers using autonomous AI tools.
 
-It calls the rest agent washing, which means rebranding chatbots, assistants and older automation tools as agents without real agentic features.
+Cloudflare did not publish the number of calls, so this is a rise in demand for help and not a count of attacks across the industry. It also described attackers going after staging sites and APIs, which may be protected less carefully than a main website.
 
-I would be happy to try any tool that saves time, because the label matters less than the result. However, I would prefer to ask three questions before paying for an agent, because the answers may show what it really does.
+I would be happy to let an AI agent build and test quickly in a staging site, because speed helps a team learn. However, I would prefer to give test systems the same access controls as live ones, because attackers using AI tools may find the weaker door faster than a person would.
 
-Can it take an action in another tool, or does it only write text? Can it plan more than one step on its own? Can I see what it did afterwards?
+Lesson learned, a short list of every test site and API a team owns may be a useful first security step.
 
-Lesson learned, three questions before buying may save a lot of disappointment later.
-
-Which question would you add to the list?"""),
+If you run a website or build with AI agents, which test system would you check first?"""),
  dict(id="post45-fri02",due="2026-12-30",kind="quote",file="N03_Clear_Job_Clear_Return",tag="N03-CLEARJOB",
   quote="An AI agent may do best with **a clear job** and a clear return.",
   alt="An AI agent may do best with a clear job and a clear return.",
@@ -67,16 +65,18 @@ I would be happy to let an agent take over a task it passed in a public test, be
 Lesson learned, a one week test on real tasks may teach me more than a launch demo.
 
 What task would you test first?"""),
- dict(id="ai06-wed06",due="2027-01-02",kind="text",file="N06_Hype_Cycle_Governance",tag="N06-HYPECYCLE",
-  text="""Gartner placed agentic AI at the Peak of Inflated Expectations in its 2026 Hype Cycle.
+ dict(id="ai06-wed06",due="2027-01-02",kind="text",file="N06_Santander_Automation",tag="N06-SANTANDER",
+  text="""Santander proposed on 1 December that 2,308 people at its Spanish technology unit could be made redundant, and the union UGT said the bank cited automation and cost reduction. On 15 December the bank revised the figure to 1,952.
 
-What caught my eye is what appeared next to it. Gartner added entries for agentic AI governance, agentic AI security and FinOps for agentic AI, which means managing what agents cost.
+Santander also says it has more than 280 process automation agents in production and a target of over 1 billion euros of business value from AI between 2026 and 2028.
 
-I would be happy to see fast progress on what agents can do, because that is where the excitement comes from. However, I would prefer to plan governance, security and cost at the same time, because they tend to be harder to add after launch.
+The union said AI should not be presented as the only reason for the cuts, and I would read the story as a sign that automation is now a workforce question as well as a technology question.
 
-Lesson learned, three small questions, who approves, what is protected and what does it cost, may belong in the first plan.
+I would be happy to see banks use agents to speed up routine processes, because customers may get faster service. However, I would prefer a plan that says early which roles will change and what training or moves are offered, because people tend to support change they can prepare for.
 
-Which of the three would your team find hardest to answer?"""),
+Lesson learned, an automation plan may work better when it covers people as well as processes.
+
+How would your team explain an automation plan to the people it affects?"""),
  dict(id="ai07-thu07",due="2027-01-03",kind="card",pal="blue",file="N07_Air_Canada_Chatbot",tag="N07-AIRCANADA",
   card=[("A tribunal ruled that Air Canada was responsible for **what its chatbot told a customer**.",64,False)],
   alt="Card reading A tribunal ruled that Air Canada was responsible for what its chatbot told a customer.",
@@ -89,28 +89,28 @@ I would be happy to let a chatbot answer routine questions, because it can give 
 Lesson learned, an agent answer may carry the same weight as an answer from a member of staff.
 
 Would you let your bot answer policy questions today?"""),
- dict(id="ai08-fri08",due="2027-01-04",kind="text",file="N08_Gartner_15_Percent",tag="N08-GARTNER15",
-  text="""Gartner predicts that by 2028 at least 15% of day to day work decisions will be made autonomously by agentic AI, up from 0% in 2024. It also expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024.
+ dict(id="ai08-fri08",due="2027-01-04",kind="text",file="N08_Nvidia_Cerebras_Agents",tag="N08-NVIDIACEREBRAS",
+  text="""On 1 December at its GTC event in Washington, Nvidia and Cerebras announced a multiyear partnership to run AI agents faster. Nvidia GPUs will process the prompt and Cerebras chips will generate the answer, and the partnership is built around agentic AI.
 
-Notice that the first number is 15%, not 100%. If that forecast is right, many decisions may still involve a person.
+It is a notable shift because Cerebras has positioned itself as a rival to Nvidia. Two competitors splitting one job suggests that speed for agents may matter enough to change who works with whom.
 
-I would be happy to see agents take more routine decisions, because that frees time. However, I would prefer to decide early which decisions stay with a person, because a clear handover rule may be easier to design before launch than after a mistake.
+I would be happy to choose an AI agent by how smart it sounds, because quality matters. However, I would prefer to also test how fast it finishes a multi step task, because slow answers tend to add up when an agent makes many calls in a row.
 
-Lesson learned, planning the human part of an AI workflow may be as useful as planning the AI part.
+Lesson learned, timing a whole task from start to finish may tell a team more than timing a single reply.
 
-Which decision would you want to review yourself first?"""),
- dict(id="ai09-sat09",due="2027-01-05",kind="quote",file="N09_One_Owner",tag="N09-ONEOWNER",
-  quote="An AI agent may work best when **one person owns the result**.",
-  alt="An AI agent may work best when one person owns the result.",
-  text="""Imagine an agent that drafts replies to supplier emails. It saves time in week one, then a wrong delivery date goes out and no one is sure who should have caught it.
+How long can your team wait for an agent to finish a job?"""),
+ dict(id="ai09-sat09",due="2027-01-05",kind="quote",file="N09_Muse_Network_Approval",tag="N09-MUSENETWORK",
+  quote="AI agents may talk to each other best **when both people approve**.",
+  alt="AI agents may talk to each other best when both people approve.",
+  text="""Meta introduced Muse Network on 21 December, a feature that lets your personal Muse AI agent talk to the Muse agents of friends, family and colleagues to compare calendars and plan together.
 
-That is a made up example, but Gartner gave a similar reason for expecting over 40% of agentic AI projects to be cancelled by the end of 2027, which was inadequate risk controls.
+Both people have to approve the connection, invitations only go to Facebook friends or mutual Instagram followers, and you can read the conversation between the agents as it happens.
 
-I would be happy to share an agent across a team, because many people can benefit from it. However, I would prefer to name one owner who reads a sample of its work each week, because a named person may spot drift before customers do.
+I would be happy to let an agent handle the back and forth of finding a date, because group chats can take days. However, I would prefer to decide what my agent may share with each person and to read the first few chats, because agents may share more than expected.
 
-Lesson learned, an agent with an owner can be improved, while an agent without one may simply keep running.
+Lesson learned, approval and a readable log are two small features that may build trust in agent to agent work.
 
-Who would own your first agent?"""),
+What would you let your agent share with the agent of a colleague?"""),
  dict(id="ai10-sun10",due="2027-01-06",kind="text",file="N10_Agent_Job_Card",tag="N10-JOBCARD",
   text="""A first AI agent may need less than a page of instructions. I think of it as a job card with five lines.
 
@@ -125,29 +125,30 @@ I would be happy to start with a loose brief, because it is quick to write. Howe
 Lesson learned, a five line card may catch problems that a demo hides.
 
 Which line would be hardest to write for your own agent?"""),
- dict(id="ai11-mon11",due="2027-01-07",kind="imessage",file="N11_Same_Day_Launches",tag="N11-SAMEDAY",
-  msgs=[("r","OpenAI, Microsoft and Google all launched agent platforms on the same day in April."),("s","So which one should I pick?"),
-        ("r","Maybe start with the job and where your data lives, then compare."),("s","That sounds more useful than a feature list.")],
-  alt="Message thread about OpenAI, Microsoft and Google launching agent platforms on the same day in April 2026.",
-  text="""On 22 April 2026 OpenAI launched workspace agents in ChatGPT, Microsoft added hosted agents to its Foundry Agent Service and Google launched its Gemini Enterprise Agent Platform. InfoWorld described it as a race to reach critical mass.
+ dict(id="ai11-mon11",due="2027-01-07",kind="imessage",file="N11_F5_Zenity_Guard",tag="N11-F5ZENITY",
+  msgs=[("r","F5 is buying a company that only watches AI agents."),("s","Watches them for what?"),
+        ("r","Zenity learns what each agent should do and blocks actions that stray from it."),("s","Like a guard for the agent?"),
+        ("r","Yes, and F5 is paying about $700 million for it.")],
+  alt="Message thread about F5 buying AI agent security company Zenity for about $700 million.",
+  text="""F5 announced on 3 December that it will buy Zenity, an AI agent security company, for about $700 million. Zenity learns what each agent is supposed to do, tracks what it can access and blocks actions that stray from that job.
 
-When the largest vendors offer similar agents at the same time, the differences between them may shrink, and fit may matter more than features.
+F5 chief product officer Kunal Anand wrote that a request can look valid and still be the wrong action. That may be a useful way to think about agents with real access to files and tools.
 
-I would be happy to choose the platform my team already uses, because setup is easier. However, I would prefer to check where the data lives and how work can be exported, because that may decide how easy it is to change later.
+I would be happy to give an agent broad access while testing, because it saves setup time. However, I would prefer to start with read only access and add permissions one at a time, because an agent with fewer permissions has less room to take a wrong action.
 
-Lesson learned, choosing by job and data may age better than choosing by launch week.
+Lesson learned, a short permissions list for each agent may be one of the cheapest security tools a team has.
 
-What would decide your choice?"""),
- dict(id="ai12-tue12",due="2027-01-08",kind="text",file="N12_AI_Label_Trust",tag="N12-AILABEL",
-  text="""A Gartner survey of 335 US consumers, run in October and November 2025, found that 78% say explicit labelling of AI generated content is very important or the most important factor in keeping their trust.
+Which permission would you hesitate to give an agent first?"""),
+ dict(id="ai12-tue12",due="2027-01-08",kind="text",file="N12_AMD_Local_Model",tag="N12-AMD",
+  text="""On 18 December AMD said it ran DeepSeek V4.1 Flash, a model of about 763 billion parameters, on a single Ryzen AI Max+ PRO 495 machine with 192GB of memory, at up to 32 tokens per second.
 
-Gartner also predicts that by 2028, 60% of brands will use agentic AI for streamlined one to one interactions with customers.
+There are limits worth reading. The model was compressed to 2 bits, about 135GB sat on an SSD, and the speed was an average of three runs of one short prompt asking for two SQL queries.
 
-I would be happy to see brands use agents widely, because customers may enjoy quicker help. However, I would prefer a plain label such as AI assistant at the start of a chat, because trust may be easier to keep than to win back.
+Even so, it points to a future where a business may run a large model on its own desk. I would be happy to use a hosted model for everything, because it is simple to start. However, I would prefer to test a local model for sensitive tasks, because the data may stay inside the building.
 
-Lesson learned, telling people when AI is involved takes one line and may protect a lot of trust.
+Lesson learned, a small local test with real but low risk tasks may show what is possible before a big commitment.
 
-Would a label change how you feel about a chat with a brand?"""),
+Which task would you keep on your own hardware first?"""),
  dict(id="ai13-wed13",due="2027-01-09",kind="card",pal="lime",file="N13_Cursor_Support_Bot",tag="N13-CURSORBOT",
   card=[("An AI support bot told Cursor customers about **a login policy that did not exist**.",64,False)],
   alt="Card reading An AI support bot told Cursor customers about a login policy that did not exist.",
@@ -160,19 +161,16 @@ I would be happy to use AI for first line support, because it can reply at any h
 Lesson learned, a human route for policy questions may be worth keeping even when the bot is good.
 
 Would you trust a support bot with a policy question?"""),
- dict(id="ai14-thu14",due="2027-01-10",kind="text",file="N14_Four_Numbers",tag="N14-FOURNUMBERS",
-  text="""Gartner gave three reasons for expecting many agent projects to be cancelled, rising costs, unclear value and weak risk controls. I would turn those into four numbers to track in the first 30 days.
+ dict(id="ai14-thu14",due="2027-01-10",kind="text",file="N14_Robinhood_Agent_Trading",tag="N14-ROBINHOOD",
+  text="""Robinhood said on 17 December that customers can connect three AI assistants to its trading system, and that more than 250,000 customers have opened agentic trading accounts since May.
 
-Tasks finished without help, as a share of all tasks.
-Corrections a person had to make.
-Minutes saved per task, after checking time.
-Cost per finished task.
+Two of the three assistants need a human to approve every trade, while the third lets the customer choose whether to ask first. Agents trade in a dedicated account kept apart from the main portfolio, and Robinhood has not published performance data for these accounts.
 
-I would be happy to judge an agent by how impressive it feels, because a good demo is exciting. However, I would prefer a simple weekly table with these four numbers, because trends may be clearer than impressions when a budget decision comes.
+I would be happy to let an agent research and propose actions, because that can save hours. However, I would prefer to keep approval switched on for anything that moves money, because a mistake with money may be harder to undo than a mistake in a draft.
 
-Lesson learned, four numbers after 30 days may answer the question that a demo cannot.
+Lesson learned, a separate account with a clear limit and an approval step may be a useful pattern for other agent jobs.
 
-Which of the four would you track first?"""),
+Which action would you want to approve before an agent takes it?"""),
 ]
 
 BAD=[":",";","\u2014","\u2013","-","'","\u2019","#","Next up","fictional","always","never"," must "]

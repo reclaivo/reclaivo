@@ -1,9 +1,0 @@
-Gartner placed agentic AI at the Peak of Inflated Expectations in its 2026 Hype Cycle.
-
-What caught my eye is what appeared next to it. Gartner added entries for agentic AI governance, agentic AI security and FinOps for agentic AI, which means managing what agents cost.
-
-I would be happy to see fast progress on what agents can do, because that is where the excitement comes from. However, I would prefer to plan governance, security and cost at the same time, because they tend to be harder to add after launch.
-
-Lesson learned, three small questions, who approves, what is protected and what does it cost, may belong in the first plan.
-
-Which of the three would your team find hardest to answer?
