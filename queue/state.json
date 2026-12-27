@@ -406,6 +406,22 @@
   "brand-posts/pdf/human-approval.pdf": {
    "id": "6b2fc327c070b81a60d41ca0",
    "type": "document"
+  },
+  "brand-posts/new/N03_Clear_Job_Clear_Return.png": {
+   "id": "6b31925f31d7481c3e97c642",
+   "type": "image"
+  },
+  "brand-posts/new/N05_Carnegie_Mellon_Test.png": {
+   "id": "6b319260141a24e05fe40939",
+   "type": "image"
+  },
+  "brand-posts/new/N07_Air_Canada_Chatbot.png": {
+   "id": "6b31926099ac07dd4d3e4d21",
+   "type": "image"
+  },
+  "brand-posts/new/N09_Muse_Network_Approval.png": {
+   "id": "6b319261b732f321afa7ed0b",
+   "type": "image"
   }
  },
  "log": [
