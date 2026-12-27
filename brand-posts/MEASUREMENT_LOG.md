@@ -69,3 +69,34 @@ Useful reply = question about applying the idea, a genuine experience, objection
 | T06-FIRSTSTEP | 14 Jan | text | where a small shop could start |
 | D22-ALLERGY | 15 Jan | carousel | restaurant enquiries in circles |
 | D23-DISAGREE | 17 Jan | carousel | two assistants disagree |
+
+## Day 7 review (Sunday 27 Dec 2026, Claude, Buffer metrics as of 27 Dec about 10.45 London)
+Source, Buffer list_posts with metrics. No 48 hour snapshots were saved, so 48h values are "missing". The readings below are the latest Buffer values, ages 1 to 6 days. Follower totals, saves, shares on LinkedIn and X, profile visits and follows are "missing" (Buffer does not give them here). Comment text is not available from Buffer, so who commented and what they said is "missing".
+
+| Idea ID | Channel | Views or impressions | Reactions | Comments | Eng. rate (Buffer) | Note |
+|---|---|---|---|---|---|---|
+| D01-REFUND | LinkedIn | 28 impressions, reach 12 | 1 | 0 | 3.57 | |
+| D01-REFUND | X | 14 impressions | 0 | 0 | 21.43 | |
+| D01-REFUND | Threads | 5 views | 0 | 1 | 20 | |
+| D02-DEADLINE | LinkedIn | 39 impressions, reach 18 | 0 | 0 | 0 | |
+| D02-DEADLINE | X | 17 impressions | 0 | 0 | 0 | |
+| D02-DEADLINE | Threads | 6 views | 0 | 1 | 16.67 | |
+| D03-APPOINTMENT | LinkedIn | 23 impressions, reach 17 | 0 | 0 | 0 | |
+| D03-APPOINTMENT | X | 14 impressions | 0 | 0 | 0 | |
+| D03-APPOINTMENT | Threads | 3 views | 0 | 1 | 33.33 | |
+| D04-NEXTSTEP | LinkedIn | 14 impressions, reach 8 | 0 | 0 | 0 | post43 slower task |
+| D04-NEXTSTEP | X | 3 impressions | 0 | 0 | 0 | |
+| D04-NEXTSTEP | Threads | 8 views | 0 | 2 | 25 | |
+| D05-CHATBOT | LinkedIn | 6 impressions, reach 6, 3 video views | 1 | 0 | 16.67 | video |
+| D05-CHATBOT | X | 15 impressions | 0 | 0 | 0 | |
+| D05-CHATBOT | Threads | 4 views | 0 | 2 | 50 | |
+| D06-TRAVEL | LinkedIn | 13 impressions, reach 12 | 0 | 0 | 0 | |
+| D06-TRAVEL | X | 4 impressions | 0 | 0 | 0 | |
+| D06-TRAVEL | Threads | 13 views | 0 | 2 | 15.38 | |
+
+Day 7 review (facts, then interpretation)
+- Facts. LinkedIn 13.00 posts reached 6 to 39 impressions and drew 2 reactions and 0 comments in total. X 13.00 posts got 3 to 17 impressions and no replies. Threads 13.00 posts got 3 to 13 views and 1 or 2 comments each, but Buffer does not say who wrote them or whether any were Abyan replies. Native Threads opinion posts in the first two days reached far more views than the 13.00 shared post (for example 960, 361, 243 and 213 views against 3 to 13). On X the highest impressions were two native "5 ... ranked" list posts (87 and 18) and they also drew the only X reply.
+- Who can enter the conversation. Missing, comment text and commenter type are not in Buffer. Needs Abyan to read the Threads comments and say whether they came from students or professionals.
+- Which examples prompted a story, objection or question. Missing, same reason. The Threads comment counts are highest on D04 slower task, D05 chatbot and D06 travel (2 each), which is a lead and not a finding.
+- Interpretation (early signal only, fewer than 5 comparable posts per format). The 13.00 carousel on its own is reaching very few people on all three channels, while short native Threads opinion posts reach more. Worth testing a first line that states the useful detail more sharply, and keeping the question in the caption so Threads readers have something to answer.
+- Next. Day 14 review on Sunday 3 Jan, it will also compare text only posts, carousels and single images once the first text posts have run.

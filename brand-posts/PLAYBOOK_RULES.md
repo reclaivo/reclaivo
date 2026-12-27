@@ -164,3 +164,8 @@ The 13.00 main post follows this 7 day order, then repeats. From 1 Jan 2027 the 
 - Calendar now in the queue (27 Dec). 1 Jan carousel post44, 2 Jan text, 3 Jan carousel post45, 4 Jan text, 5 Jan carousel post46, 6 Jan image quote08, 7 Jan text, 8 Jan carousel post47, 9 Jan text, 10 Jan carousel post48, 11 Jan text, 12 Jan carousel post50, 13 Jan image quote10, 14 Jan text, 15 Jan carousel post51, 16 Jan text (to build), 17 Jan carousel post52, 18 Jan text (to build), 19 Jan carousel (to build), 20 Jan image quote11, 21 Jan text (to build), then the same order. Posts already in Buffer for 27 to 31 Dec stay as they are.
 - Queue item ids keep their old day names (for example post45-fri02), only the due date moved. Do not rename ids, the state file uses them.
 - The 3 already made videos stay untouched. NO MORE NEW VIDEOS still stands.
+
+## Status 27 Dec 2026 (Sunday check)
+- Softened strict wording in D09 (29 Dec, all 3 channels in Buffer and queue), post47, post48, quote08 and text06 in the queue. Rewrote text01 (2 Jan) around EXP03 (experiments/EXP03_sort-customer-questions.md) so this week has its experiment line. Day 7 review is in MEASUREMENT_LOG.md.
+- Open, slide image text with strict or imperative lines (post41 slide 5, post42 slide 4, post45 slide 5, post47 slide 4, post48 slide 5, post49 slides 6 and 7, quote07, quote08) needs a rebuild and re-upload, Abyan to decide.
+- post41 (27 Dec) and post44 (1 Jan) cannot fit a 2 part Threads split at paragraph breaks without cutting the shared copy, so they stay 3 parts.
