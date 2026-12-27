@@ -175,3 +175,9 @@ CAROUSELS ARE RETIRED. Every image post is ONE single 1080x1350 PNG. The 13.00 m
 - Softened strict wording in D09 (29 Dec, all 3 channels in Buffer and queue), post47, post48, quote08 and text06 in the queue. Rewrote text01 (2 Jan) around EXP03 (experiments/EXP03_sort-customer-questions.md) so this week has its experiment line. Day 7 review is in MEASUREMENT_LOG.md.
 - Open, slide image text with strict or imperative lines (post41 slide 5, post42 slide 4, post45 slide 5, post47 slide 4, post48 slide 5, post49 slides 6 and 7, quote07, quote08) needs a rebuild and re-upload, Abyan to decide.
 - post41 (27 Dec) and post44 (1 Jan) cannot fit a 2 part Threads split at paragraph breaks without cutting the shared copy, so they stay 3 parts.
+
+## KEYWORDS AND AUDIENCE (Abyan, 27 Dec 2026, STRICT)
+- Goal, the posts reach people who care about AI agents, AI automation and big tech AI (founders, operators, product and tech leaders).
+- Put the main keyword in the first line of every caption and on the image text where it fits (AI agents, agentic AI, AI automation, plus the brand name such as Gartner, Klarna, OpenAI, Google, Microsoft, Anthropic). Use 2 or 3 related keywords naturally in the body (for example AI agents, automation, enterprise AI, MCP, customer support, workflows). No hashtags, no keyword stuffing, it must read like a person.
+- Every post must teach something concrete and useful (what happened, why it matters, one step the reader can take) and follow the Lara Acosta style listing and hook rules in the playbook (short hook, white space, one idea per post, one question).
+- Name the audience in the hook or question where natural (for example "If you are building AI agents" or "Founders using AI automation").
