@@ -7,7 +7,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # brand-posts
 OUT=os.path.join(ROOT,"new")
 
 POSTS=[
- dict(id="post44-thu01",due="2027-01-01",kind="card",pal="violet",file="N01_Gartner_40_Percent",tag="N01-GARTNER40",
+ dict(id="post44-thu01",due="2026-12-28",kind="card",pal="violet",file="N01_Gartner_40_Percent",tag="N01-GARTNER40",
   card=[("Gartner predicts over **40% of agentic AI projects** will be cancelled by the end of 2027.",64,False)],
   alt="Card reading Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027.",
   text="""Gartner predicted in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027.
@@ -19,7 +19,7 @@ I would be happy to see teams try ambitious agents, because that is how a field 
 Lesson learned, an agent project may last longer when its value can be measured in the first month.
 
 Which of the three reasons would worry you most in your own team?"""),
- dict(id="text01-sat02",due="2027-01-02",kind="text",file="N02_Agent_Washing",tag="N02-AGENTWASH",
+ dict(id="text01-sat02",due="2026-12-29",kind="text",file="N02_Agent_Washing",tag="N02-AGENTWASH",
   text="""Gartner estimates that only about 130 of the thousands of agentic AI vendors are real.
 
 It calls the rest agent washing, which means rebranding chatbots, assistants and older automation tools as agents without real agentic features.
@@ -31,7 +31,7 @@ Can it take an action in another tool, or does it only write text? Can it plan m
 Lesson learned, three questions before buying may save a lot of disappointment later.
 
 Which question would you add to the list?"""),
- dict(id="post45-fri02",due="2027-01-03",kind="quote",file="N03_Clear_Job_Clear_Return",tag="N03-CLEARJOB",
+ dict(id="post45-fri02",due="2026-12-30",kind="quote",file="N03_Clear_Job_Clear_Return",tag="N03-CLEARJOB",
   quote="An AI agent may do best with **a clear job** and a clear return.",
   alt="An AI agent may do best with a clear job and a clear return.",
   text="""Klarna said in 2024 that its AI assistant was doing the work of 700 customer service agents.
@@ -43,7 +43,7 @@ I would be happy to see an agent judged on money saved, because that is simple t
 Lesson learned, a clear job and a clear return can include quality as well as cost.
 
 Which quality number would you add to your agent project?"""),
- dict(id="ai04-mon04",due="2027-01-04",kind="text",file="N04_MCP_Open_Standard",tag="N04-MCPSTANDARD",
+ dict(id="ai04-mon04",due="2026-12-31",kind="text",file="N04_MCP_Open_Standard",tag="N04-MCPSTANDARD",
   text="""Rivals rarely share a standard, yet in December 2025 Anthropic, OpenAI and Block founded the Agentic AI Foundation under the Linux Foundation, with support from Google, Microsoft and AWS.
 
 Its first projects were MCP, a standard way to connect AI models to tools and data, goose from Block and AGENTS.md from OpenAI.
@@ -53,7 +53,7 @@ I would be happy to pick the tool with the best features today, because results 
 Lesson learned, asking how a tool connects to other tools may matter as much as asking what it can do.
 
 Which tool in your stack would be hardest to replace?"""),
- dict(id="ai05-tue05",due="2027-01-05",kind="imessage",file="N05_Carnegie_Mellon_Test",tag="N05-CMUTEST",
+ dict(id="ai05-tue05",due="2027-01-01",kind="imessage",file="N05_Carnegie_Mellon_Test",tag="N05-CMUTEST",
   msgs=[("r","Did you see the Carnegie Mellon test where AI agents ran a fake company?"),("s","No, how did they do?"),
         ("r","The best one fully finished 24% of its tasks."),("s","That sounds low."),
         ("r","That was 2025, so a small test on your own work may tell you more.")],
@@ -67,7 +67,7 @@ I would be happy to let an agent take over a task it passed in a public test, be
 Lesson learned, a one week test on real tasks may teach me more than a launch demo.
 
 What task would you test first?"""),
- dict(id="ai06-wed06",due="2027-01-06",kind="text",file="N06_Hype_Cycle_Governance",tag="N06-HYPECYCLE",
+ dict(id="ai06-wed06",due="2027-01-02",kind="text",file="N06_Hype_Cycle_Governance",tag="N06-HYPECYCLE",
   text="""Gartner placed agentic AI at the Peak of Inflated Expectations in its 2026 Hype Cycle.
 
 What caught my eye is what appeared next to it. Gartner added entries for agentic AI governance, agentic AI security and FinOps for agentic AI, which means managing what agents cost.
@@ -77,7 +77,7 @@ I would be happy to see fast progress on what agents can do, because that is whe
 Lesson learned, three small questions, who approves, what is protected and what does it cost, may belong in the first plan.
 
 Which of the three would your team find hardest to answer?"""),
- dict(id="ai07-thu07",due="2027-01-07",kind="card",pal="blue",file="N07_Air_Canada_Chatbot",tag="N07-AIRCANADA",
+ dict(id="ai07-thu07",due="2027-01-03",kind="card",pal="blue",file="N07_Air_Canada_Chatbot",tag="N07-AIRCANADA",
   card=[("A tribunal ruled that Air Canada was responsible for **what its chatbot told a customer**.",64,False)],
   alt="Card reading A tribunal ruled that Air Canada was responsible for what its chatbot told a customer.",
   text="""In February 2024 a Canadian tribunal ruled that Air Canada was responsible for wrong information its website chatbot gave a customer about bereavement fares. The airline was ordered to pay CA$812.02 in total.
@@ -89,7 +89,7 @@ I would be happy to let a chatbot answer routine questions, because it can give 
 Lesson learned, an agent answer may carry the same weight as an answer from a member of staff.
 
 Would you let your bot answer policy questions today?"""),
- dict(id="ai08-fri08",due="2027-01-08",kind="text",file="N08_Gartner_15_Percent",tag="N08-GARTNER15",
+ dict(id="ai08-fri08",due="2027-01-04",kind="text",file="N08_Gartner_15_Percent",tag="N08-GARTNER15",
   text="""Gartner predicts that by 2028 at least 15% of day to day work decisions will be made autonomously by agentic AI, up from 0% in 2024. It also expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024.
 
 Notice that the first number is 15%, not 100%. If that forecast is right, many decisions may still involve a person.
@@ -99,7 +99,7 @@ I would be happy to see agents take more routine decisions, because that frees t
 Lesson learned, planning the human part of an AI workflow may be as useful as planning the AI part.
 
 Which decision would you want to review yourself first?"""),
- dict(id="ai09-sat09",due="2027-01-09",kind="quote",file="N09_One_Owner",tag="N09-ONEOWNER",
+ dict(id="ai09-sat09",due="2027-01-05",kind="quote",file="N09_One_Owner",tag="N09-ONEOWNER",
   quote="An AI agent may work best when **one person owns the result**.",
   alt="An AI agent may work best when one person owns the result.",
   text="""Imagine an agent that drafts replies to supplier emails. It saves time in week one, then a wrong delivery date goes out and no one is sure who should have caught it.
@@ -111,7 +111,7 @@ I would be happy to share an agent across a team, because many people can benefi
 Lesson learned, an agent with an owner can be improved, while an agent without one may simply keep running.
 
 Who would own your first agent?"""),
- dict(id="ai10-sun10",due="2027-01-10",kind="text",file="N10_Agent_Job_Card",tag="N10-JOBCARD",
+ dict(id="ai10-sun10",due="2027-01-06",kind="text",file="N10_Agent_Job_Card",tag="N10-JOBCARD",
   text="""A first AI agent may need less than a page of instructions. I think of it as a job card with five lines.
 
 Job, one sentence on what it does.
@@ -125,7 +125,7 @@ I would be happy to start with a loose brief, because it is quick to write. Howe
 Lesson learned, a five line card may catch problems that a demo hides.
 
 Which line would be hardest to write for your own agent?"""),
- dict(id="ai11-mon11",due="2027-01-11",kind="imessage",file="N11_Same_Day_Launches",tag="N11-SAMEDAY",
+ dict(id="ai11-mon11",due="2027-01-07",kind="imessage",file="N11_Same_Day_Launches",tag="N11-SAMEDAY",
   msgs=[("r","OpenAI, Microsoft and Google all launched agent platforms on the same day in April."),("s","So which one should I pick?"),
         ("r","Maybe start with the job and where your data lives, then compare."),("s","That sounds more useful than a feature list.")],
   alt="Message thread about OpenAI, Microsoft and Google launching agent platforms on the same day in April 2026.",
@@ -138,7 +138,7 @@ I would be happy to choose the platform my team already uses, because setup is e
 Lesson learned, choosing by job and data may age better than choosing by launch week.
 
 What would decide your choice?"""),
- dict(id="ai12-tue12",due="2027-01-12",kind="text",file="N12_AI_Label_Trust",tag="N12-AILABEL",
+ dict(id="ai12-tue12",due="2027-01-08",kind="text",file="N12_AI_Label_Trust",tag="N12-AILABEL",
   text="""A Gartner survey of 335 US consumers, run in October and November 2025, found that 78% say explicit labelling of AI generated content is very important or the most important factor in keeping their trust.
 
 Gartner also predicts that by 2028, 60% of brands will use agentic AI for streamlined one to one interactions with customers.
@@ -148,7 +148,7 @@ I would be happy to see brands use agents widely, because customers may enjoy qu
 Lesson learned, telling people when AI is involved takes one line and may protect a lot of trust.
 
 Would a label change how you feel about a chat with a brand?"""),
- dict(id="ai13-wed13",due="2027-01-13",kind="card",pal="lime",file="N13_Cursor_Support_Bot",tag="N13-CURSORBOT",
+ dict(id="ai13-wed13",due="2027-01-09",kind="card",pal="lime",file="N13_Cursor_Support_Bot",tag="N13-CURSORBOT",
   card=[("An AI support bot told Cursor customers about **a login policy that did not exist**.",64,False)],
   alt="Card reading An AI support bot told Cursor customers about a login policy that did not exist.",
   text="""In April 2025 users of the coding tool Cursor were logged out when switching devices. An email from support, signed Sam, said this was expected under a new policy.
@@ -160,7 +160,7 @@ I would be happy to use AI for first line support, because it can reply at any h
 Lesson learned, a human route for policy questions may be worth keeping even when the bot is good.
 
 Would you trust a support bot with a policy question?"""),
- dict(id="ai14-thu14",due="2027-01-14",kind="text",file="N14_Four_Numbers",tag="N14-FOURNUMBERS",
+ dict(id="ai14-thu14",due="2027-01-10",kind="text",file="N14_Four_Numbers",tag="N14-FOURNUMBERS",
   text="""Gartner gave three reasons for expecting many agent projects to be cancelled, rising costs, unclear value and weak risk controls. I would turn those into four numbers to track in the first 30 days.
 
 Tasks finished without help, as a share of all tasks.

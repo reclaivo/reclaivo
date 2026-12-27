@@ -51,22 +51,22 @@ Useful reply = question about applying the idea, a genuine experience, objection
 | D24-RENEWAL | 24 | 13 Jan | image | reminder before a renewal | CX breakdown |
 | D25-KEEPER | 25 | 14 Jan | image | assistant worth keeping | practical AI |
 
-## New calendar from 1 Jan 2027 (27 Dec 2026, CONTENT MIX V2 in PLAYBOOK_RULES.md)
+## New calendar from 28 Dec 2026 (27 Dec 2026, CONTENT MIX V2 in PLAYBOOK_RULES.md)
 | Tag | Date | Format | Topic |
-| N01-GARTNER40 | 1 Jan | Twitter card violet | Gartner 40% cancelled |
-| N02-AGENTWASH | 2 Jan | text | agent washing |
-| N03-CLEARJOB | 3 Jan | quote | Klarna |
-| N04-MCPSTANDARD | 4 Jan | text | MCP open standard |
-| N05-CMUTEST | 5 Jan | iMessage | Carnegie Mellon test |
-| N06-HYPECYCLE | 6 Jan | text | Hype Cycle governance |
-| N07-AIRCANADA | 7 Jan | Twitter card blue | Air Canada chatbot |
-| N08-GARTNER15 | 8 Jan | text | Gartner 15% decisions |
-| N09-ONEOWNER | 9 Jan | quote | one owner |
-| N10-JOBCARD | 10 Jan | text | agent job card |
-| N11-SAMEDAY | 11 Jan | iMessage | same day launches |
-| N12-AILABEL | 12 Jan | text | AI label and trust |
-| N13-CURSORBOT | 13 Jan | Twitter card lime | Cursor support bot |
-| N14-FOURNUMBERS | 14 Jan | text | four numbers |
+| N01-GARTNER40 | 28 Dec | Twitter card violet | Gartner 40% cancelled |
+| N02-AGENTWASH | 29 Dec | text | agent washing |
+| N03-CLEARJOB | 30 Dec | quote | Klarna |
+| N04-MCPSTANDARD | 31 Dec | text | MCP open standard |
+| N05-CMUTEST | 1 Jan | iMessage | Carnegie Mellon test |
+| N06-HYPECYCLE | 2 Jan | text | Hype Cycle governance |
+| N07-AIRCANADA | 3 Jan | Twitter card blue | Air Canada chatbot |
+| N08-GARTNER15 | 4 Jan | text | Gartner 15% decisions |
+| N09-ONEOWNER | 5 Jan | quote | one owner |
+| N10-JOBCARD | 6 Jan | text | agent job card |
+| N11-SAMEDAY | 7 Jan | iMessage | same day launches |
+| N12-AILABEL | 8 Jan | text | AI label and trust |
+| N13-CURSORBOT | 9 Jan | Twitter card lime | Cursor support bot |
+| N14-FOURNUMBERS | 10 Jan | text | four numbers |
 
 ## Day 7 review (Sunday 27 Dec 2026, Claude, Buffer metrics as of 27 Dec about 10.45 London)
 Source, Buffer list_posts with metrics. No 48 hour snapshots were saved, so 48h values are "missing". The readings below are the latest Buffer values, ages 1 to 6 days. Follower totals, saves, shares on LinkedIn and X, profile visits and follows are "missing" (Buffer does not give them here). Comment text is not available from Buffer, so who commented and what they said is "missing".
