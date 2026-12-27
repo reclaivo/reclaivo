@@ -50,3 +50,22 @@ Useful reply = question about applying the idea, a genuine experience, objection
 | D23-DISAGREE | 23 | 12 Jan | C3 | two assistants disagree | comparison |
 | D24-RENEWAL | 24 | 13 Jan | image | reminder before a renewal | CX breakdown |
 | D25-KEEPER | 25 | 14 Jan | image | assistant worth keeping | practical AI |
+
+## New calendar from 1 Jan 2027 (27 Dec 2026, CONTENT MIX in PLAYBOOK_RULES.md)
+| Tag | Date | Format | Topic |
+| D12-REFUNDMSG | 1 Jan | carousel | refund status |
+| T01-SORT | 2 Jan | text | which questions to hand to a person |
+| D13-POLICY | 3 Jan | carousel | outside policy |
+| T02-DRAFTREPLY | 4 Jan | text | three details for a drafted reply |
+| D16-APPROVAL | 5 Jan | carousel | five approvals |
+| quote08 | 6 Jan | image | single image quote |
+| T03-HANDOVERNOTE | 7 Jan | text | what to pass to a colleague |
+| D17-WAITLIST | 8 Jan | carousel | barber cancellation |
+| T04-CONFIRMATION | 9 Jan | text | booking confirmation answers five questions |
+| D18-COMPARE | 10 Jan | carousel | manual, chatbot, agent |
+| T05-NUMBERS | 11 Jan | text | wrong number in a confident answer |
+| D21-SHOPDAY | 12 Jan | carousel | could AI run a shop for one day |
+| quote10 | 13 Jan | image | single image quote |
+| T06-FIRSTSTEP | 14 Jan | text | where a small shop could start |
+| D22-ALLERGY | 15 Jan | carousel | restaurant enquiries in circles |
+| D23-DISAGREE | 17 Jan | carousel | two assistants disagree |

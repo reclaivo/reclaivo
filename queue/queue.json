@@ -152,6 +152,25 @@
    ]
   },
   {
+   "id": "quote09-wed30",
+   "due": "2026-12-30T13:00:00+00:00",
+   "text": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
+   "text_linkedin": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
+   "media": [
+    "brand-posts/quotes/Quote_09_The_Time_You_Reach_The_Platform.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a158e5e3a1422b48e176",
+   "alt_text": [
+    "Quote card. The time you reach the platform may matter more than the time you land."
+   ]
+  },
+  {
    "id": "post49-thu31",
    "due": "2026-12-31T13:00:00+00:00",
    "text": "Should a chatbot ever say “I do not know”?\n\nA customer asks a shop chatbot if a jacket is waterproof, and the product page does not say. A confident yes might be wrong, a flat refusal leaves them stuck, and an honest gap with a next step gives them something to act on.\n\nI would be happy for the bot to name the gap and then say what happens next, for example that a colleague will reply by 5 pm today.\n\nThis is a thought experiment, not a test of any product. The exception is a question with a checkable answer, such as opening hours, which I would prefer to see answered straight away.\n\nLesson learned, saying what you do not know and then what happens next may build more trust than a guess.\n\nWould you trust a bot more after it said “I do not know”?",
@@ -228,8 +247,22 @@
    ]
   },
   {
-   "id": "post45-fri02",
+   "id": "text01-sat02",
    "due": "2027-01-02T13:00:00+00:00",
+   "text": "Which customer questions can an AI assistant answer, and which ones may need a person?\n\nHere is a simple way to sort them. A question about opening hours, delivery times or a return window has one checkable answer. A question about a late refund, a complaint or an exception tends to need judgement and sometimes a decision about money.\n\nI would be happy for an assistant to answer the first kind straight away because the answer can be checked against the policy page. However, I would prefer the second kind to reach a person with the details attached because the customer then does not have to explain it twice.\n\nThis is a made up example, not a claim about any shop.\n\nLesson learned, sorting questions by whether the answer can be checked may help decide what to automate first.\n\nWhich kind of question would you hand over first?",
+   "text_linkedin": "Which customer questions can an AI assistant answer, and which ones may need a person?\n\nHere is a simple way to sort them. A question about opening hours, delivery times or a return window has one checkable answer. A question about a late refund, a complaint or an exception tends to need judgement and sometimes a decision about money.\n\nI would be happy for an assistant to answer the first kind straight away because the answer can be checked against the policy page. However, I would prefer the second kind to reach a person with the details attached because the customer then does not have to explain it twice.\n\nThis is a made up example, not a claim about any shop.\n\nLesson learned, sorting questions by whether the answer can be checked may help decide what to automate first.\n\nWhich kind of question would you hand over first?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b308b39c0bef71c690ae0fb"
+  },
+  {
+   "id": "post45-fri02",
+   "due": "2027-01-03T13:00:00+00:00",
    "text": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nThe bot can collect the order details and the reason. I would prefer the exception to go to a person, because a person is better placed to judge a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nLesson learned, giving the customer a next step may help, even when the answer is no.\n\nWhich exceptions deserve a person?",
    "text_linkedin": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nThe bot can collect the order details and the reason. I would prefer the exception to go to a person, because a person is better placed to judge a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nLesson learned, giving the customer a next step may help, even when the answer is no.\n\nWhich exceptions deserve a person?",
    "media": [
@@ -265,23 +298,18 @@
    ]
   },
   {
-   "id": "quote08-sun03",
-   "due": "2027-01-03T13:00:00+00:00",
-   "text": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date each time, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
-   "text_linkedin": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date each time, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
-   "media": [
-    "brand-posts/quotes/Quote_08_The_Best_Question_Is_One_You_Can_Check.png"
-   ],
+   "id": "text02-mon04",
+   "due": "2027-01-04T13:00:00+00:00",
+   "text": "Three details can make an AI drafted customer reply much more useful.\n\nThe first is the customer message, pasted in full. The second is the policy in a few plain sentences, such as the return window and who approves exceptions. The third is the tone, for example friendly and short, with no promises about dates.\n\nI would be happy to let an assistant draft the reply from those three details because a person can read it in seconds. However, I would prefer a person to press send on anything that mentions money or a deadline because a wrong promise is hard to take back.\n\nThis is a made up example, not a test of any tool.\n\nLesson learned, giving the assistant the policy as well as the message may reduce helpful sounding replies that say the wrong thing.\n\nWhat would you add to those three details?",
+   "text_linkedin": "Three details can make an AI drafted customer reply much more useful.\n\nThe first is the customer message, pasted in full. The second is the policy in a few plain sentences, such as the return window and who approves exceptions. The third is the tone, for example friendly and short, with no promises about dates.\n\nI would be happy to let an assistant draft the reply from those three details because a person can read it in seconds. However, I would prefer a person to press send on anything that mentions money or a deadline because a wrong promise is hard to take back.\n\nThis is a made up example, not a test of any tool.\n\nLesson learned, giving the assistant the policy as well as the message may reduce helpful sounding replies that say the wrong thing.\n\nWhat would you add to those three details?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15b544619e1605ab3be",
-   "alt_text": [
-    "A question you can check may be the better one to ask. Ask for the source sentence, not a confident answer."
-   ]
+   "tag_id": "6b308b3a3b7750b7ea49a588"
   },
   {
    "id": "post46-tue05",
@@ -327,8 +355,41 @@
    ]
   },
   {
-   "id": "post47-wed06",
+   "id": "quote08-sun03",
    "due": "2027-01-06T13:00:00+00:00",
+   "text": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date each time, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
+   "text_linkedin": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date each time, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
+   "media": [
+    "brand-posts/quotes/Quote_08_The_Best_Question_Is_One_You_Can_Check.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15b544619e1605ab3be",
+   "alt_text": [
+    "A question you can check may be the better one to ask. Ask for the source sentence, not a confident answer."
+   ]
+  },
+  {
+   "id": "text03-thu07",
+   "due": "2027-01-07T13:00:00+00:00",
+   "text": "What should a chatbot pass to a human colleague when it cannot solve the problem?\n\nA handover tends to feel smooth when the colleague receives the customer name, the booking or order reference, what the customer asked for and what has already been tried. It tends to feel slow when the customer has to repeat all of it.\n\nFor me, a short message saying a colleague is taking over and roughly when to expect a reply can work well because it tells the customer what happens next. A promised time that cannot be confirmed may do more harm than an honest, longer estimate.\n\nThis is a made up example, not a description of any shop.\n\nLesson learned, a handover note that already holds the key details may save both the customer and the colleague some time.\n\nWhat detail would you want passed on first?",
+   "text_linkedin": "What should a chatbot pass to a human colleague when it cannot solve the problem?\n\nA handover tends to feel smooth when the colleague receives the customer name, the booking or order reference, what the customer asked for and what has already been tried. It tends to feel slow when the customer has to repeat all of it.\n\nFor me, a short message saying a colleague is taking over and roughly when to expect a reply can work well because it tells the customer what happens next. A promised time that cannot be confirmed may do more harm than an honest, longer estimate.\n\nThis is a made up example, not a description of any shop.\n\nLesson learned, a handover note that already holds the key details may save both the customer and the colleague some time.\n\nWhat detail would you want passed on first?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b308b3aeecc05c0d3cc64d8"
+  },
+  {
+   "id": "post47-wed06",
+   "due": "2027-01-08T13:00:00+00:00",
    "text": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The order I would use is to offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, and move on to the next person if they do not, because that order helps keep anyone from being double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step may stop two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nLesson learned, offering the slot to one person at a time may prevent a double booking.\n\nWhere does your own booking process lose people?",
    "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The order I would use is to offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, and move on to the next person if they do not, because that order helps keep anyone from being double booked.\n\nThe check is that nobody is double booked and everyone hears the truth. A confirmation step may stop two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nLesson learned, offering the slot to one person at a time may prevent a double booking.\n\nWhere does your own booking process lose people?",
    "media": [
@@ -362,8 +423,22 @@
    ]
   },
   {
+   "id": "text04-sat09",
+   "due": "2027-01-09T13:00:00+00:00",
+   "text": "A booking confirmation can answer five questions before the customer has to ask.\n\nWhat is booked, when and where it is, how to change it, what happens if the customer is late, and who to contact. When those five are clear, the support inbox tends to receive fewer worried messages.\n\nI would be happy for an AI assistant to draft the confirmation wording from the booking details because the facts are already in the system. However, I would prefer a person to read the lines about changes and late arrivals once because those lines set expectations about money and time.\n\nThis is a made up example, not about any business.\n\nLesson learned, a confirmation that answers the obvious questions may be a simple customer experience improvement.\n\nWhich of the five gets missed most often?",
+   "text_linkedin": "A booking confirmation can answer five questions before the customer has to ask.\n\nWhat is booked, when and where it is, how to change it, what happens if the customer is late, and who to contact. When those five are clear, the support inbox tends to receive fewer worried messages.\n\nI would be happy for an AI assistant to draft the confirmation wording from the booking details because the facts are already in the system. However, I would prefer a person to read the lines about changes and late arrivals once because those lines set expectations about money and time.\n\nThis is a made up example, not about any business.\n\nLesson learned, a confirmation that answers the obvious questions may be a simple customer experience improvement.\n\nWhich of the five gets missed most often?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b308b3b7c55a0d32573b7e9"
+  },
+  {
    "id": "post48-thu07",
-   "due": "2027-01-07T13:00:00+00:00",
+   "due": "2027-01-10T13:00:00+00:00",
    "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
    "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
    "media": [
@@ -399,84 +474,22 @@
    ]
   },
   {
-   "id": "quote09-wed30",
-   "due": "2026-12-30T13:00:00+00:00",
-   "text": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
-   "text_linkedin": "A flight that lands at 10.10 pm may still miss a train that leaves at 10.40 pm. Add 20 minutes to leave the terminal and 15 to reach the platform, and you arrive at 10.45 pm.\n\nThis is a made up example, not a real journey. I would be happy for an AI planner to list the flight and train times because both are easy to look up. However, I would prefer to ask it for the time I reach the platform and a backup plan, because that is the step where a tidy itinerary may quietly fail.\n\nLesson learned, asking an AI planner for the time you reach the platform may reveal a gap that the landing time hides.\n\nWhich travel detail would you ask a planner to double check?",
-   "media": [
-    "brand-posts/quotes/Quote_09_The_Time_You_Reach_The_Platform.png"
-   ],
+   "id": "text05-mon11",
+   "due": "2027-01-11T13:00:00+00:00",
+   "text": "An AI assistant can write a confident answer that has the wrong number in it.\n\nA delivery date, a price or a refund amount is a small detail in a long reply, and it is the detail a customer is most likely to act on. A quick comparison with the order record can catch it.\n\nIt may help to let the assistant draft and format the reply while a person, or a simple check, compares the numbers and dates with the source record before sending, because a small error can lead to a long conversation.\n\nThis is a made up example, not a test of any product.\n\nLesson learned, a short checking step for numbers and dates may protect trust without slowing the whole process much.\n\nWhere would you add a check in your own workflow?",
+   "text_linkedin": "An AI assistant can write a confident answer that has the wrong number in it.\n\nA delivery date, a price or a refund amount is a small detail in a long reply, and it is the detail a customer is most likely to act on. A quick comparison with the order record can catch it.\n\nIt may help to let the assistant draft and format the reply while a person, or a simple check, compares the numbers and dates with the source record before sending, because a small error can lead to a long conversation.\n\nThis is a made up example, not a test of any product.\n\nLesson learned, a short checking step for numbers and dates may protect trust without slowing the whole process much.\n\nWhere would you add a check in your own workflow?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a158e5e3a1422b48e176",
-   "alt_text": [
-    "Quote card. The time you reach the platform may matter more than the time you land."
-   ]
-  },
-  {
-   "id": "quote10-mon04",
-   "due": "2027-01-04T13:00:00+00:00",
-   "text": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
-   "text_linkedin": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
-   "media": [
-    "brand-posts/quotes/Quote_10_A_Person_After_The_Second_Wrong_Answer.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b28a15b69ca630ae26e7fa7",
-   "alt_text": [
-    "Quote card. A chatbot may earn more trust by offering a person after the second wrong answer."
-   ]
-  },
-  {
-   "id": "quote11-fri08",
-   "due": "2027-01-08T13:00:00+00:00",
-   "text": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
-   "text_linkedin": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
-   "media": [
-    "brand-posts/quotes/Quote_11_Some_Automations_Need_No_AI.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969cb240e18b87e3f65a",
-   "alt_text": [
-    "Quote card. Calendar alerts, form checks and inbox rules may solve a problem before any AI is needed."
-   ]
-  },
-  {
-   "id": "quote12-sat09",
-   "due": "2027-01-09T13:00:00+00:00",
-   "text": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
-   "text_linkedin": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
-   "media": [
-    "brand-posts/quotes/Quote_12_A_Reply_That_Names_Who_What_And_When.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969d20526577bbbcbab5",
-   "alt_text": [
-    "Quote card. A reply that names who, what next and when may reassure more than an apology."
-   ]
+   "tag_id": "6b308b3cc0bef71c690ae102"
   },
   {
    "id": "post50-sun10",
-   "due": "2027-01-10T13:00:00+00:00",
+   "due": "2027-01-12T13:00:00+00:00",
    "text": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
    "text_linkedin": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
    "media": [
@@ -516,8 +529,41 @@
    ]
   },
   {
+   "id": "quote10-mon04",
+   "due": "2027-01-13T13:00:00+00:00",
+   "text": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
+   "text_linkedin": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
+   "media": [
+    "brand-posts/quotes/Quote_10_A_Person_After_The_Second_Wrong_Answer.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b28a15b69ca630ae26e7fa7",
+   "alt_text": [
+    "Quote card. A chatbot may earn more trust by offering a person after the second wrong answer."
+   ]
+  },
+  {
+   "id": "text06-thu14",
+   "due": "2027-01-14T13:00:00+00:00",
+   "text": "Where could a small shop start with AI in customer service?\n\nA sensible first step tends to be the one question that arrives again and again, for example “Where is my order?” or “Can I change my booking?”. Write the answer down once, in plain words, and let an assistant help draft replies from it.\n\nThat is a calm place to begin because the answer is known, the risk is low and the time saved is easy to notice. I would prefer to leave refunds, complaints and anything with legal or safety wording for a later step, once the first one feels reliable.\n\nThis is a made up example, not advice for any specific business.\n\nLesson learned, starting with one repeated question may build confidence before anything harder is automated.\n\nWhich question comes up most in your inbox?",
+   "text_linkedin": "Where could a small shop start with AI in customer service?\n\nA sensible first step tends to be the one question that arrives again and again, for example “Where is my order?” or “Can I change my booking?”. Write the answer down once, in plain words, and let an assistant help draft replies from it.\n\nThat is a calm place to begin because the answer is known, the risk is low and the time saved is easy to notice. I would prefer to leave refunds, complaints and anything with legal or safety wording for a later step, once the first one feels reliable.\n\nThis is a made up example, not advice for any specific business.\n\nLesson learned, starting with one repeated question may build confidence before anything harder is automated.\n\nWhich question comes up most in your inbox?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b308b3ceecc05c0d3cc64e0"
+  },
+  {
    "id": "post51-mon11",
-   "due": "2027-01-11T13:00:00+00:00",
+   "due": "2027-01-15T13:00:00+00:00",
    "text": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
    "text_linkedin": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
    "media": [
@@ -558,7 +604,7 @@
   },
   {
    "id": "post52-tue12",
-   "due": "2027-01-12T13:00:00+00:00",
+   "due": "2027-01-17T13:00:00+00:00",
    "text": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
    "text_linkedin": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
    "media": [
@@ -598,8 +644,46 @@
    ]
   },
   {
+   "id": "quote11-fri08",
+   "due": "2027-01-20T13:00:00+00:00",
+   "text": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
+   "text_linkedin": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
+   "media": [
+    "brand-posts/quotes/Quote_11_Some_Automations_Need_No_AI.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969cb240e18b87e3f65a",
+   "alt_text": [
+    "Quote card. Calendar alerts, form checks and inbox rules may solve a problem before any AI is needed."
+   ]
+  },
+  {
+   "id": "quote12-sat09",
+   "due": "2027-01-27T13:00:00+00:00",
+   "text": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
+   "text_linkedin": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
+   "media": [
+    "brand-posts/quotes/Quote_12_A_Reply_That_Names_Who_What_And_When.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b2f969d20526577bbbcbab5",
+   "alt_text": [
+    "Quote card. A reply that names who, what next and when may reassure more than an apology."
+   ]
+  },
+  {
    "id": "quote13-wed13",
-   "due": "2027-01-13T13:00:00+00:00",
+   "due": "2027-02-03T13:00:00+00:00",
    "text": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
    "text_linkedin": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
    "media": [
@@ -618,7 +702,7 @@
   },
   {
    "id": "quote14-thu14",
-   "due": "2027-01-14T13:00:00+00:00",
+   "due": "2027-02-10T13:00:00+00:00",
    "text": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
    "text_linkedin": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
    "media": [

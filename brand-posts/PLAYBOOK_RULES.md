@@ -24,7 +24,7 @@ Day: format and cover (dates: Day 1 = 21 Dec)
 12 C2 Where is my refund? (rewrite three status messages with clear next steps)
 13 C3 A customer asks for something outside policy (a gift return without a receipt; rigid refusal vs human handover)
 14 Image: The best question is the one you can check
-Then the cycle repeats: 3 carousels, 1 image, 1 video. Day 15 video "Would you let a bot approve this return?", 20 video "Which of these replies would reassure you?", 25 "Find the deadline that does not exist", 30 "What happens if the parcel arrives tomorrow?". Use the 20 editorial briefs and 8 curiosity ideas in the playbook for later cycles.
+(SUPERSEDED on 27 Dec 2026 by CONTENT MIX at the bottom of this file, which replaces this 5 day cycle and every video slot.) Then the cycle repeats: 3 carousels, 1 image, 1 video. Day 15 video "Would you let a bot approve this return?", 20 video "Which of these replies would reassure you?", 25 "Find the deadline that does not exist", 30 "What happens if the parcel arrives tomorrow?". Use the 20 editorial briefs and 8 curiosity ideas in the playbook for later cycles.
 C1 = text led (question, situation, three decisions, exception, conclusion). C2 = visual walkthrough (problem, sample input, marked up step, output, check, reader instruction). C3 = comparison (same task, criteria, option A, option B, awkward case, judgement). 6 to 9 slides each.
 
 ## Slide and caption format
@@ -144,8 +144,23 @@ This rule beats every other line in this file and in the playbook. It was broken
 - Before any post is built, queued or scheduled, read EVERY part of EVERY channel copy (LinkedIn, X and each Threads part) and the Lesson learned line, and rewrite any hit. Never mark a post clean without reading it line by line.
 
 ## NO MORE NEW VIDEOS (Abyan, 25 Dec 2026, STRICT)
-Abyan made 5 videos in total. 2 are posted and 3 are still waiting. Never make, generate or schedule any new video, and never ask him for video approval or voiceover permission. The 3 waiting videos stay exactly as they are. Once they are posted, the feed is carousels and single image posts only. Every playbook slot marked Video that is not one of those 3 waiting videos (Day 10, 15, 20, 25, 30 and later cycles) becomes a single image post on an on niche brief from the playbook, following all caption, kind opinion, no colon and Buffer cap rules. The cycle becomes 3 carousels and 2 single image posts. The Friday task prepares the next single image post and does the weekly research only.
+Abyan made 5 videos in total. 2 are posted and 3 are still waiting. Never make, generate or schedule any new video, and never ask him for video approval or voiceover permission. The 3 waiting videos stay exactly as they are. Once they are posted, the feed is carousels and single image posts only. Every playbook slot marked Video that is not one of those 3 waiting videos (Day 10, 15, 20, 25, 30 and later cycles) becomes a single image post on an on niche brief from the playbook, following all caption, kind opinion, no colon and Buffer cap rules. The cycle is now set by CONTENT MIX below. The Friday task prepares the next single image post and does the weekly research only.
 
 ## Status 26 Dec 2026 (Saturday task)
 - Built and queued Day 10 (quote09), Day 15 (quote10), Day 19 to 25 (quote11, quote12, post50 to post52, quote13, quote14), tags D19 to D25 created. Generator brand-posts/_builder/gen_playbook_week4.py (END slide written without a colon). EXP02 recorded in experiments/EXP02_late-parcel-reply.md and used in the Day 20 caption.
 - Next to build, Day 26 onward (15 Jan), cycle is 3 carousels then 2 single images. Old queue items with strict words in slide images (post41, post45, post49) are left for the Sunday check. post48 caption was softened.
+
+## CONTENT MIX (Abyan, 27 Dec 2026, STRICT, replaces the 5 day cycle and every video slot)
+The 13.00 main post follows this 7 day order, then repeats. From 1 Jan 2027 the first day of a cycle is a Friday, then every 7 days.
+1 Carousel (C1, C2 or C3 as before)
+2 Text only post (no image, no PDF, no media on any channel)
+3 Carousel
+4 Text only post
+5 Carousel
+6 Single image post (an on niche quote card or line, never general motivation)
+7 Text only post
+- Text only posts follow every caption rule (hook in the first 2 lines, full forms, no apostrophes, no dashes, no colons, no hashtags, British English, ONE kind opinion line, the Lesson learned line, one optional question, no Next up, no fictional). LinkedIn and X use the same text, Threads uses it as a 2 part thread of at most 500 characters per part (check with the queue tool dry run). They are made up examples only, never invented stories or numbers.
+- Queue item for a text post has media [] and no alt_text, plus a tag (T01, T02 and so on). Buffer tags for text posts are named T## and a short word.
+- Calendar now in the queue (27 Dec). 1 Jan carousel post44, 2 Jan text, 3 Jan carousel post45, 4 Jan text, 5 Jan carousel post46, 6 Jan image quote08, 7 Jan text, 8 Jan carousel post47, 9 Jan text, 10 Jan carousel post48, 11 Jan text, 12 Jan carousel post50, 13 Jan image quote10, 14 Jan text, 15 Jan carousel post51, 16 Jan text (to build), 17 Jan carousel post52, 18 Jan text (to build), 19 Jan carousel (to build), 20 Jan image quote11, 21 Jan text (to build), then the same order. Posts already in Buffer for 27 to 31 Dec stay as they are.
+- Queue item ids keep their old day names (for example post45-fri02), only the due date moved. Do not rename ids, the state file uses them.
+- The 3 already made videos stay untouched. NO MORE NEW VIDEOS still stands.
