@@ -1,0 +1,9 @@
+On 22 April 2026 OpenAI launched workspace agents in ChatGPT, Microsoft added hosted agents to its Foundry Agent Service and Google launched its Gemini Enterprise Agent Platform. InfoWorld described it as a race to reach critical mass.
+
+When the largest vendors offer similar agents at the same time, the differences between them may shrink, and fit may matter more than features.
+
+I would be happy to choose the platform my team already uses, because setup is easier. However, I would prefer to check where the data lives and how work can be exported, because that may decide how easy it is to change later.
+
+Lesson learned, choosing by job and data may age better than choosing by launch week.
+
+What would decide your choice?

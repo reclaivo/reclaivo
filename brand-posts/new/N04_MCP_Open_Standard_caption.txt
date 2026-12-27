@@ -1,0 +1,9 @@
+Rivals rarely share a standard, yet in December 2025 Anthropic, OpenAI and Block founded the Agentic AI Foundation under the Linux Foundation, with support from Google, Microsoft and AWS.
+
+Its first projects were MCP, a standard way to connect AI models to tools and data, goose from Block and AGENTS.md from OpenAI.
+
+I would be happy to pick the tool with the best features today, because results matter. However, I would prefer one that supports open standards such as MCP, because it may be easier to switch later.
+
+Lesson learned, asking how a tool connects to other tools may matter as much as asking what it can do.
+
+Which tool in your stack would be hardest to replace?

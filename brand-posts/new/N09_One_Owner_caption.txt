@@ -1,0 +1,9 @@
+Imagine an agent that drafts replies to supplier emails. It saves time in week one, then a wrong delivery date goes out and no one is sure who should have caught it.
+
+That is a made up example, but Gartner gave a similar reason for expecting over 40% of agentic AI projects to be cancelled by the end of 2027, which was inadequate risk controls.
+
+I would be happy to share an agent across a team, because many people can benefit from it. However, I would prefer to name one owner who reads a sample of its work each week, because a named person may spot drift before customers do.
+
+Lesson learned, an agent with an owner can be improved, while an agent without one may simply keep running.
+
+Who would own your first agent?

@@ -51,24 +51,22 @@ Useful reply = question about applying the idea, a genuine experience, objection
 | D24-RENEWAL | 24 | 13 Jan | image | reminder before a renewal | CX breakdown |
 | D25-KEEPER | 25 | 14 Jan | image | assistant worth keeping | practical AI |
 
-## New calendar from 1 Jan 2027 (27 Dec 2026, CONTENT MIX in PLAYBOOK_RULES.md)
+## New calendar from 1 Jan 2027 (27 Dec 2026, CONTENT MIX V2 in PLAYBOOK_RULES.md)
 | Tag | Date | Format | Topic |
-| D12-REFUNDMSG | 1 Jan | carousel | refund status |
-| T01-SORT | 2 Jan | text | which questions to hand to a person |
-| D13-POLICY | 3 Jan | carousel | outside policy |
-| T02-DRAFTREPLY | 4 Jan | text | three details for a drafted reply |
-| D16-APPROVAL | 5 Jan | carousel | five approvals |
-| quote08 | 6 Jan | image | single image quote |
-| T03-HANDOVERNOTE | 7 Jan | text | what to pass to a colleague |
-| D17-WAITLIST | 8 Jan | carousel | barber cancellation |
-| T04-CONFIRMATION | 9 Jan | text | booking confirmation answers five questions |
-| D18-COMPARE | 10 Jan | carousel | manual, chatbot, agent |
-| T05-NUMBERS | 11 Jan | text | wrong number in a confident answer |
-| D21-SHOPDAY | 12 Jan | carousel | could AI run a shop for one day |
-| quote10 | 13 Jan | image | single image quote |
-| T06-FIRSTSTEP | 14 Jan | text | where a small shop could start |
-| D22-ALLERGY | 15 Jan | carousel | restaurant enquiries in circles |
-| D23-DISAGREE | 17 Jan | carousel | two assistants disagree |
+| N01-GARTNER40 | 1 Jan | Twitter card violet | Gartner 40% cancelled |
+| N02-AGENTWASH | 2 Jan | text | agent washing |
+| N03-CLEARJOB | 3 Jan | quote | Klarna |
+| N04-MCPSTANDARD | 4 Jan | text | MCP open standard |
+| N05-CMUTEST | 5 Jan | iMessage | Carnegie Mellon test |
+| N06-HYPECYCLE | 6 Jan | text | Hype Cycle governance |
+| N07-AIRCANADA | 7 Jan | Twitter card blue | Air Canada chatbot |
+| N08-GARTNER15 | 8 Jan | text | Gartner 15% decisions |
+| N09-ONEOWNER | 9 Jan | quote | one owner |
+| N10-JOBCARD | 10 Jan | text | agent job card |
+| N11-SAMEDAY | 11 Jan | iMessage | same day launches |
+| N12-AILABEL | 12 Jan | text | AI label and trust |
+| N13-CURSORBOT | 13 Jan | Twitter card lime | Cursor support bot |
+| N14-FOURNUMBERS | 14 Jan | text | four numbers |
 
 ## Day 7 review (Sunday 27 Dec 2026, Claude, Buffer metrics as of 27 Dec about 10.45 London)
 Source, Buffer list_posts with metrics. No 48 hour snapshots were saved, so 48h values are "missing". The readings below are the latest Buffer values, ages 1 to 6 days. Follower totals, saves, shares on LinkedIn and X, profile visits and follows are "missing" (Buffer does not give them here). Comment text is not available from Buffer, so who commented and what they said is "missing".

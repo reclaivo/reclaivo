@@ -150,20 +150,26 @@ Abyan made 5 videos in total. 2 are posted and 3 are still waiting. Never make, 
 - Built and queued Day 10 (quote09), Day 15 (quote10), Day 19 to 25 (quote11, quote12, post50 to post52, quote13, quote14), tags D19 to D25 created. Generator brand-posts/_builder/gen_playbook_week4.py (END slide written without a colon). EXP02 recorded in experiments/EXP02_late-parcel-reply.md and used in the Day 20 caption.
 - Next to build, Day 26 onward (15 Jan), cycle is 3 carousels then 2 single images. Old queue items with strict words in slide images (post41, post45, post49) are left for the Sunday check. post48 caption was softened.
 
-## CONTENT MIX (Abyan, 27 Dec 2026, STRICT, replaces the 5 day cycle and every video slot)
-The 13.00 main post follows this 7 day order, then repeats. From 1 Jan 2027 the first day of a cycle is a Friday, then every 7 days.
-1 Carousel (C1, C2 or C3 as before)
-2 Text only post (no image, no PDF, no media on any channel)
-3 Carousel
+## CONTENT MIX V2 (Abyan, 27 Dec 2026 16.56, STRICT, replaces the carousel mix, the 5 day cycle and every video slot)
+CAROUSELS ARE RETIRED. Every image post is ONE single 1080x1350 PNG. The 13.00 main post follows this 6 day order, then repeats, starting Fri 1 Jan 2027.
+1 Twitter card (white tweet card on topo background, original design, NO subheading, short text, one **bold** key phrase)
+2 Text only post (no media on any channel)
+3 Quote image (text only on faint mono topo background, size 104)
 4 Text only post
-5 Carousel
-6 Single image post (an on niche quote card or line, never general motivation)
-7 Text only post
-- Text only posts follow every caption rule (hook in the first 2 lines, full forms, no apostrophes, no dashes, no colons, no hashtags, British English, ONE kind opinion line, the Lesson learned line, one optional question, no Next up, no fictional). LinkedIn and X use the same text, Threads uses it as a 2 part thread of at most 500 characters per part (check with the queue tool dry run). They are made up examples only, never invented stories or numbers.
-- Queue item for a text post has media [] and no alt_text, plus a tag (T01, T02 and so on). Buffer tags for text posts are named T## and a short word.
-- Calendar now in the queue (27 Dec). 1 Jan carousel post44, 2 Jan text, 3 Jan carousel post45, 4 Jan text, 5 Jan carousel post46, 6 Jan image quote08, 7 Jan text, 8 Jan carousel post47, 9 Jan text, 10 Jan carousel post48, 11 Jan text, 12 Jan carousel post50, 13 Jan image quote10, 14 Jan text, 15 Jan carousel post51, 16 Jan text (to build), 17 Jan carousel post52, 18 Jan text (to build), 19 Jan carousel (to build), 20 Jan image quote11, 21 Jan text (to build), then the same order. Posts already in Buffer for 27 to 31 Dec stay as they are.
-- Queue item ids keep their old day names (for example post45-fri02), only the due date moved. Do not rename ids, the state file uses them.
+5 iMessage image (cropped message thread, see below)
+6 Text only post
+- A text post sits between every image post. Never two image posts in a row.
+- Twitter card colours ALTERNATE in turn, violet then blue then lime then violet again, on every Twitter card post.
+- TEMPLATES (approved by Abyan 27 Dec 2026). Builder brand-posts/_builder/styles.py (twitter_card, quote_image, imessage_image). Samples brand-posts/templates (style1_twitter_card.png, style2_quote.png, style3_imessage.png, pfp.png is his profile picture for iMessage). Generator example brand-posts/_builder/gen_ai_posts.py. Always view the PNG with the Read tool before scheduling.
+- iMessage image rules. Looks like a cropped screenshot of a real thread, no status bar, no header, no name, no input bar. Received messages carry his profile picture, sent bubbles blue, a cut off bubble at the top, a time stamp such as Today 2:37 pm. The colon is allowed ONLY inside this image time stamp. Keep 4 or 5 short natural messages.
+- TOPICS (STRICT, 27 Dec 2026). Only AI agents, AI automation, AI, big tech and big AI brands (OpenAI, Google, Microsoft, Anthropic, Klarna, Air Canada style company cases). NEVER small everyday retail examples such as refunds, order numbers, shops or deliveries. Every post must be valuable, engaging and a reason to follow him, and follow the playbook (hook, verified facts, kind opinion, one Lesson learned line, one question).
+- RESEARCH RULE. Search the web first, use only facts confirmed by two or more sources, name the source and date of every figure. Keep a source list in brand-posts/AI_FACTS.md.
+- Text posts follow every caption rule (hook in the first 2 lines, full forms, no apostrophes, no dashes, no colons, no hashtags, British English, ONE kind opinion line, the Lesson learned line, one question). Up to about 1000 characters so Threads splits into 2 parts of at most 500.
+- Queue item for a text post has media [] and no alt_text. Each post gets its own Buffer tag named N## and a short word (N01 to N14 exist for 1 to 14 Jan 2027, continue N15 onward).
+- Queue item ids keep their old names for already scheduled posts (post44-thu01, text01-sat02, post45-fri02), the state file uses them.
 - The 3 already made videos stay untouched. NO MORE NEW VIDEOS still stands.
+- Calendar 1 to 14 Jan 2027 is built. 1 card (violet), 2 text, 3 quote, 4 text, 5 iMessage, 6 text, 7 card (blue), 8 text, 9 quote, 10 text, 11 iMessage, 12 text, 13 card (lime), 14 text. Next to build is 15 Jan, which restarts the order with a card in the next colour after lime, which is violet.
+- Posts already scheduled 25 to 31 Dec are left as they are.
 
 ## Status 27 Dec 2026 (Sunday check)
 - Softened strict wording in D09 (29 Dec, all 3 channels in Buffer and queue), post47, post48, quote08 and text06 in the queue. Rewrote text01 (2 Jan) around EXP03 (experiments/EXP03_sort-customer-questions.md) so this week has its experiment line. Day 7 review is in MEASUREMENT_LOG.md.

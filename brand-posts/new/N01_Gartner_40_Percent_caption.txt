@@ -1,0 +1,9 @@
+Gartner predicted in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027.
+
+The reasons it gave were rising costs, unclear business value and weak risk controls. Cost, value and risk are business questions as much as technical ones.
+
+I would be happy to see teams try ambitious agents, because that is how a field learns. However, I would prefer a first agent with one job, one owner and one number to improve, because a project with a clear return is easier to defend when budgets are reviewed.
+
+Lesson learned, an agent project may last longer when its value can be measured in the first month.
+
+Which of the three reasons would worry you most in your own team?

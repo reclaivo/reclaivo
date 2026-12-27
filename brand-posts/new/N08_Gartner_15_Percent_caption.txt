@@ -1,0 +1,9 @@
+Gartner predicts that by 2028 at least 15% of day to day work decisions will be made autonomously by agentic AI, up from 0% in 2024. It also expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024.
+
+Notice that the first number is 15%, not 100%. If that forecast is right, many decisions may still involve a person.
+
+I would be happy to see agents take more routine decisions, because that frees time. However, I would prefer to decide early which decisions stay with a person, because a clear handover rule may be easier to design before launch than after a mistake.
+
+Lesson learned, planning the human part of an AI workflow may be as useful as planning the AI part.
+
+Which decision would you want to review yourself first?

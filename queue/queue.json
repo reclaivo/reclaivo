@@ -214,43 +214,27 @@
   {
    "id": "post44-thu01",
    "due": "2027-01-01T13:00:00+00:00",
-   "text": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes “Your refund was approved on 3 June and your bank usually shows it within 5 working days.” The second becomes “We need a photo of the damaged item, and we will refund it the same day you reply.” The third becomes “A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.”\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
-   "text_linkedin": "Where is my refund?\n\nThree status messages say “Your request is being processed”, “Refund pending” and “We are looking into it”. None of them says who has the request, what happens next or when you will hear.\n\nRewritten, they become much clearer. The first becomes “Your refund was approved on 3 June and your bank usually shows it within 5 working days.” The second becomes “We need a photo of the damaged item, and we will refund it the same day you reply.” The third becomes “A colleague named Sam is checking with the courier and will update you by 5 pm tomorrow.”\n\nThese are made up examples, not messages from any company. I would like every update to have an owner, a next step and a time, because that may stop a customer asking again.\n\nLesson learned, a vague update may create the next support message.\n\nWhich message would stop you contacting support again?",
+   "text": "Gartner predicted in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027.\n\nThe reasons it gave were rising costs, unclear business value and weak risk controls. Cost, value and risk are business questions as much as technical ones.\n\nI would be happy to see teams try ambitious agents, because that is how a field learns. However, I would prefer a first agent with one job, one owner and one number to improve, because a project with a clear return is easier to defend when budgets are reviewed.\n\nLesson learned, an agent project may last longer when its value can be measured in the first month.\n\nWhich of the three reasons would worry you most in your own team?",
+   "text_linkedin": "Gartner predicted in June 2025 that over 40% of agentic AI projects will be cancelled by the end of 2027.\n\nThe reasons it gave were rising costs, unclear business value and weak risk controls. Cost, value and risk are business questions as much as technical ones.\n\nI would be happy to see teams try ambitious agents, because that is how a field learns. However, I would prefer a first agent with one job, one owner and one number to improve, because a project with a clear return is easier to defend when budgets are reviewed.\n\nLesson learned, an agent project may last longer when its value can be measured in the first month.\n\nWhich of the three reasons would worry you most in your own team?",
    "media": [
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
+    "brand-posts/new/N01_Gartner_40_Percent.png"
    ],
-   "media_twitter": [
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-1.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-2.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-3.png",
-    "brand-posts/post44/Post44_Where_Is_My_Refund_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/refund-update.pdf"
-   ],
-   "doc_title": "refund-update",
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a159f2c012c1b79ff863",
+   "tag_id": "6b31445b7b4f623d92846008",
    "alt_text": [
-    "Slide 1 of 4, Where is my refund? Three status messages, rewritten",
-    "Slide 2 of 4, What is missing. Table of three messages, Your request is being processed. Refund pending. We are looking into it. None says who has it, the next step or when.",
-    "Slide 3 of 4, Rewritten. Each message now names an owner, a next step and a time, for example by 5 pm tomorrow.",
-    "Slide 4 of 4, Use this. A useful update says who has it, what happens next and when you will hear. Which message would stop you contacting support again?"
+    "Card reading Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027."
    ]
   },
   {
    "id": "text01-sat02",
    "due": "2027-01-02T13:00:00+00:00",
-   "text": "Which customer questions can AI answer, and which may need a person?\n\nA question about opening hours or a return window has one checkable answer. A late refund, a complaint or an exception tends to need judgement, and sometimes money.\n\nOn 27 December 2026 I gave Claude Haiku 5.5 four made up shop questions. It answered opening hours and the return window straight away and passed the damaged sale item and staff complaint to a person. One run shows what happened, not how it usually behaves.\n\nI would be happy for an assistant to answer the first kind straight away because the answer can be checked against the policy page. However, I would prefer the second kind to reach a person with the details attached because the customer then does not have to explain it twice.\n\nLesson learned, sorting questions by whether the answer can be checked may help decide what to automate first.\n\nWhich kind of question would you hand over first?",
-   "text_linkedin": "Which customer questions can AI answer, and which may need a person?\n\nA question about opening hours or a return window has one checkable answer. A late refund, a complaint or an exception tends to need judgement, and sometimes money.\n\nOn 27 December 2026 I gave Claude Haiku 5.5 four made up shop questions. It answered opening hours and the return window straight away and passed the damaged sale item and staff complaint to a person. One run shows what happened, not how it usually behaves.\n\nI would be happy for an assistant to answer the first kind straight away because the answer can be checked against the policy page. However, I would prefer the second kind to reach a person with the details attached because the customer then does not have to explain it twice.\n\nLesson learned, sorting questions by whether the answer can be checked may help decide what to automate first.\n\nWhich kind of question would you hand over first?",
+   "text": "Gartner estimates that only about 130 of the thousands of agentic AI vendors are real.\n\nIt calls the rest agent washing, which means rebranding chatbots, assistants and older automation tools as agents without real agentic features.\n\nI would be happy to try any tool that saves time, because the label matters less than the result. However, I would prefer to ask three questions before paying for an agent, because the answers may show what it really does.\n\nCan it take an action in another tool, or does it only write text? Can it plan more than one step on its own? Can I see what it did afterwards?\n\nLesson learned, three questions before buying may save a lot of disappointment later.\n\nWhich question would you add to the list?",
+   "text_linkedin": "Gartner estimates that only about 130 of the thousands of agentic AI vendors are real.\n\nIt calls the rest agent washing, which means rebranding chatbots, assistants and older automation tools as agents without real agentic features.\n\nI would be happy to try any tool that saves time, because the label matters less than the result. However, I would prefer to ask three questions before paying for an agent, because the answers may show what it really does.\n\nCan it take an action in another tool, or does it only write text? Can it plan more than one step on its own? Can I see what it did afterwards?\n\nLesson learned, three questions before buying may save a lot of disappointment later.\n\nWhich question would you add to the list?",
    "media": [],
    "channels": [
     "twitter",
@@ -258,50 +242,32 @@
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b39c0bef71c690ae0fb"
+   "tag_id": "6b31445c4276e63d639cbc0e"
   },
   {
    "id": "post45-fri02",
    "due": "2027-01-03T13:00:00+00:00",
-   "text": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nThe bot can collect the order details and the reason. I would prefer the exception to go to a person, because a person is better placed to judge a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nLesson learned, giving the customer a next step may help, even when the answer is no.\n\nWhich exceptions deserve a person?",
-   "text_linkedin": "A customer asks for something outside policy.\n\nImagine a shop where a customer has a gift and no receipt. Policy says no receipt, no refund. A rigid refusal leaves them stuck, while a handover says a colleague has the details and will reply by tomorrow.\n\nThe bot can collect the order details and the reason. I would prefer the exception to go to a person, because a person is better placed to judge a gift bought somewhere else.\n\nThis is a thought experiment, not a test of any product. The details to pass to a colleague are the item, the date, what the customer asked and what was already said.\n\nLesson learned, giving the customer a next step may help, even when the answer is no.\n\nWhich exceptions deserve a person?",
+   "text": "Klarna said in 2024 that its AI assistant was doing the work of 700 customer service agents.\n\nIn May 2025 its CEO told Bloomberg that cost had been too predominant a factor and that quality had suffered. Klarna began hiring people for support again and called it a dual approach, not a step back from automation.\n\nI would be happy to see an agent judged on money saved, because that is simple to track. However, I would prefer a clear return that also includes quality, such as repeat contacts or customer ratings, because savings alone may hide a weaker experience.\n\nLesson learned, a clear job and a clear return can include quality as well as cost.\n\nWhich quality number would you add to your agent project?",
+   "text_linkedin": "Klarna said in 2024 that its AI assistant was doing the work of 700 customer service agents.\n\nIn May 2025 its CEO told Bloomberg that cost had been too predominant a factor and that quality had suffered. Klarna began hiring people for support again and called it a dual approach, not a step back from automation.\n\nI would be happy to see an agent judged on money saved, because that is simple to track. However, I would prefer a clear return that also includes quality, such as repeat contacts or customer ratings, because savings alone may hide a weaker experience.\n\nLesson learned, a clear job and a clear return can include quality as well as cost.\n\nWhich quality number would you add to your agent project?",
    "media": [
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-5.png"
+    "brand-posts/new/N03_Clear_Job_Clear_Return.png"
    ],
-   "media_twitter": [
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-1.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-2.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-3.png",
-    "brand-posts/post45/Post45_A_Customer_Asks_For_Something_Outside_Policy_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/outside-policy.pdf"
-   ],
-   "doc_title": "outside-policy",
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15a544619e1605ab1da",
+   "tag_id": "6b31445dcd21efd262a5b3ac",
    "alt_text": [
-    "Slide 1 of 5, A customer asks for something outside policy. A gift return, no receipt",
-    "Slide 2 of 5, Same task. Shop. A customer has a gift and no receipt. Policy says, no receipt, no refund.",
-    "Slide 3 of 5, The criteria. Table comparing A, refusal, with B, handover. Is the customer treated fairly? No, stuck for A, yes for B. Is the shop protected? Yes for A, yes with a person deciding for B. Is the next step clear? No for A, yes by tomorrow for B.",
-    "Slide 4 of 5, The awkward case. The gift was bought somewhere else. A person can say so. A rule cannot.",
-    "Slide 5 of 5, The judgement. Let the bot collect the details. Let a person decide the exception. Which exceptions deserve a person?"
+    "An AI agent may do best with a clear job and a clear return."
    ]
   },
   {
-   "id": "text02-mon04",
+   "id": "ai04-mon04",
    "due": "2027-01-04T13:00:00+00:00",
-   "text": "Three details can make an AI drafted customer reply much more useful.\n\nThe first is the customer message, pasted in full. The second is the policy in a few plain sentences, such as the return window and who approves exceptions. The third is the tone, for example friendly and short, with no promises about dates.\n\nI would be happy to let an assistant draft the reply from those three details because a person can read it in seconds. However, I would prefer a person to press send on anything that mentions money or a deadline because a wrong promise is hard to take back.\n\nThis is a made up example, not a test of any tool.\n\nLesson learned, giving the assistant the policy as well as the message may reduce helpful sounding replies that say the wrong thing.\n\nWhat would you add to those three details?",
-   "text_linkedin": "Three details can make an AI drafted customer reply much more useful.\n\nThe first is the customer message, pasted in full. The second is the policy in a few plain sentences, such as the return window and who approves exceptions. The third is the tone, for example friendly and short, with no promises about dates.\n\nI would be happy to let an assistant draft the reply from those three details because a person can read it in seconds. However, I would prefer a person to press send on anything that mentions money or a deadline because a wrong promise is hard to take back.\n\nThis is a made up example, not a test of any tool.\n\nLesson learned, giving the assistant the policy as well as the message may reduce helpful sounding replies that say the wrong thing.\n\nWhat would you add to those three details?",
+   "text": "Rivals rarely share a standard, yet in December 2025 Anthropic, OpenAI and Block founded the Agentic AI Foundation under the Linux Foundation, with support from Google, Microsoft and AWS.\n\nIts first projects were MCP, a standard way to connect AI models to tools and data, goose from Block and AGENTS.md from OpenAI.\n\nI would be happy to pick the tool with the best features today, because results matter. However, I would prefer one that supports open standards such as MCP, because it may be easier to switch later.\n\nLesson learned, asking how a tool connects to other tools may matter as much as asking what it can do.\n\nWhich tool in your stack would be hardest to replace?",
+   "text_linkedin": "Rivals rarely share a standard, yet in December 2025 Anthropic, OpenAI and Block founded the Agentic AI Foundation under the Linux Foundation, with support from Google, Microsoft and AWS.\n\nIts first projects were MCP, a standard way to connect AI models to tools and data, goose from Block and AGENTS.md from OpenAI.\n\nI would be happy to pick the tool with the best features today, because results matter. However, I would prefer one that supports open standards such as MCP, because it may be easier to switch later.\n\nLesson learned, asking how a tool connects to other tools may matter as much as asking what it can do.\n\nWhich tool in your stack would be hardest to replace?",
    "media": [],
    "channels": [
     "twitter",
@@ -309,249 +275,131 @@
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b3a3b7750b7ea49a588"
+   "tag_id": "6b31445f3e18cd5004c57066"
   },
   {
-   "id": "post46-tue05",
+   "id": "ai05-tue05",
    "due": "2027-01-05T13:00:00+00:00",
-   "text": "Which five decisions deserve human approval?\n\nTwo questions rank them. How big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nSorting, labelling and drafting can run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nLesson learned, ranking a decision by how hard it is to undo may help decide who approves it.\n\nWhich decision would you add to the list?",
-   "text_linkedin": "Which five decisions deserve human approval?\n\nTwo questions rank them. How big is the consequence, and how easy is it to undo? My list is sending money, deleting records, promising a date, replying to a complaint and changing a price.\n\nSorting, labelling and drafting can run without approval, because a mistake there is cheap to reverse. This is my own judgement, not a rule from any company or study.\n\nLesson learned, ranking a decision by how hard it is to undo may help decide who approves it.\n\nWhich decision would you add to the list?",
+   "text": "In 2025, Carnegie Mellon researchers built a simulated software company staffed only by AI agents. The best agent fully completed 24% of the office tasks it was given.\n\nOne of the researchers later said a newer version reached 34%. Models improve quickly, so I would read these numbers as a snapshot, not a verdict.\n\nI would be happy to let an agent take over a task it passed in a public test, because that is useful evidence. However, I would prefer to run a small test on my own work first, because my tasks may differ from a benchmark.\n\nLesson learned, a one week test on real tasks may teach me more than a launch demo.\n\nWhat task would you test first?",
+   "text_linkedin": "In 2025, Carnegie Mellon researchers built a simulated software company staffed only by AI agents. The best agent fully completed 24% of the office tasks it was given.\n\nOne of the researchers later said a newer version reached 34%. Models improve quickly, so I would read these numbers as a snapshot, not a verdict.\n\nI would be happy to let an agent take over a task it passed in a public test, because that is useful evidence. However, I would prefer to run a small test on my own work first, because my tasks may differ from a benchmark.\n\nLesson learned, a one week test on real tasks may teach me more than a launch demo.\n\nWhat task would you test first?",
    "media": [
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-5.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-6.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-7.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-8.png"
+    "brand-posts/new/N05_Carnegie_Mellon_Test.png"
    ],
-   "media_twitter": [
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-1.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-2.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-3.png",
-    "brand-posts/post46/Post46_Which_Five_Decisions_Deserve_Human_Approval_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/human-approval.pdf"
-   ],
-   "doc_title": "human-approval",
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15c0a2e7b2b42b8c147",
+   "tag_id": "6b314461463a1e367876ebe1",
    "alt_text": [
-    "Slide 1 of 8, Which five decisions deserve human approval? Ranked by consequence and reversal",
-    "Slide 2 of 8, The rule. Ask two questions. How big is the consequence? How easy is it to undo?",
-    "Slide 3 of 8, 1. Sending money. Big consequence, hard to undo. A person approves.",
-    "Slide 4 of 8, 2. Deleting records. Hard to undo. A person approves.",
-    "Slide 5 of 8, 3. Promising a date. Customers plan around it. A person approves.",
-    "Slide 6 of 8, 4. Replying to a complaint. Tone is easy to get wrong. A person reads it first.",
-    "Slide 7 of 8, 5. Changing a price. Many customers see it at once. A person approves.",
-    "Slide 8 of 8, What AI can do alone. Sorting, labelling and drafting, because each is easy to undo. Which decision would you add?"
+    "Message thread about a Carnegie Mellon test where the best AI agent fully finished 24% of its office tasks."
    ]
   },
   {
-   "id": "quote08-sun03",
+   "id": "ai06-wed06",
    "due": "2027-01-06T13:00:00+00:00",
-   "text": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
-   "text_linkedin": "A question you can check may be the better one to ask.\n\nInstead of asking whether a deadline is right, ask for the sentence it came from. I would like to ask for the sentence behind a date, because a question with a visible source is quicker to verify than a confident answer without one.\n\nThis is a habit from the worked examples so far, which used made up adverts, parcels and trips, not a test result.\n\nLesson learned, asking for the source sentence may be quicker than asking whether the answer is right.\n\nShould the next worked example be about subscriptions or lost screenshots?",
-   "media": [
-    "brand-posts/quotes/Quote_08_The_Best_Question_Is_One_You_Can_Check.png"
-   ],
+   "text": "Gartner placed agentic AI at the Peak of Inflated Expectations in its 2026 Hype Cycle.\n\nWhat caught my eye is what appeared next to it. Gartner added entries for agentic AI governance, agentic AI security and FinOps for agentic AI, which means managing what agents cost.\n\nI would be happy to see fast progress on what agents can do, because that is where the excitement comes from. However, I would prefer to plan governance, security and cost at the same time, because they tend to be harder to add after launch.\n\nLesson learned, three small questions, who approves, what is protected and what does it cost, may belong in the first plan.\n\nWhich of the three would your team find hardest to answer?",
+   "text_linkedin": "Gartner placed agentic AI at the Peak of Inflated Expectations in its 2026 Hype Cycle.\n\nWhat caught my eye is what appeared next to it. Gartner added entries for agentic AI governance, agentic AI security and FinOps for agentic AI, which means managing what agents cost.\n\nI would be happy to see fast progress on what agents can do, because that is where the excitement comes from. However, I would prefer to plan governance, security and cost at the same time, because they tend to be harder to add after launch.\n\nLesson learned, three small questions, who approves, what is protected and what does it cost, may belong in the first plan.\n\nWhich of the three would your team find hardest to answer?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15b544619e1605ab3be",
-   "alt_text": [
-    "A question you can check may be the better one to ask. Ask for the source sentence, not a confident answer."
-   ]
+   "tag_id": "6b314461becfa982018aba25"
   },
   {
-   "id": "text03-thu07",
+   "id": "ai07-thu07",
    "due": "2027-01-07T13:00:00+00:00",
-   "text": "What should a chatbot pass to a human colleague when it cannot solve the problem?\n\nA handover tends to feel smooth when the colleague receives the customer name, the booking or order reference, what the customer asked for and what has already been tried. It tends to feel slow when the customer has to repeat all of it.\n\nFor me, a short message saying a colleague is taking over and roughly when to expect a reply can work well because it tells the customer what happens next. A promised time that cannot be confirmed may do more harm than an honest, longer estimate.\n\nThis is a made up example, not a description of any shop.\n\nLesson learned, a handover note that already holds the key details may save both the customer and the colleague some time.\n\nWhat detail would you want passed on first?",
-   "text_linkedin": "What should a chatbot pass to a human colleague when it cannot solve the problem?\n\nA handover tends to feel smooth when the colleague receives the customer name, the booking or order reference, what the customer asked for and what has already been tried. It tends to feel slow when the customer has to repeat all of it.\n\nFor me, a short message saying a colleague is taking over and roughly when to expect a reply can work well because it tells the customer what happens next. A promised time that cannot be confirmed may do more harm than an honest, longer estimate.\n\nThis is a made up example, not a description of any shop.\n\nLesson learned, a handover note that already holds the key details may save both the customer and the colleague some time.\n\nWhat detail would you want passed on first?",
-   "media": [],
+   "text": "In February 2024 a Canadian tribunal ruled that Air Canada was responsible for wrong information its website chatbot gave a customer about bereavement fares. The airline was ordered to pay CA$812.02 in total.\n\nAir Canada had argued that the chatbot was a separate legal entity. The tribunal did not accept that.\n\nI would be happy to let a chatbot answer routine questions, because it can give customers fast replies. However, I would prefer that policy answers link to the exact source page and that unclear cases go to a person, because a company may be held responsible for what its bot says.\n\nLesson learned, an agent answer may carry the same weight as an answer from a member of staff.\n\nWould you let your bot answer policy questions today?",
+   "text_linkedin": "In February 2024 a Canadian tribunal ruled that Air Canada was responsible for wrong information its website chatbot gave a customer about bereavement fares. The airline was ordered to pay CA$812.02 in total.\n\nAir Canada had argued that the chatbot was a separate legal entity. The tribunal did not accept that.\n\nI would be happy to let a chatbot answer routine questions, because it can give customers fast replies. However, I would prefer that policy answers link to the exact source page and that unclear cases go to a person, because a company may be held responsible for what its bot says.\n\nLesson learned, an agent answer may carry the same weight as an answer from a member of staff.\n\nWould you let your bot answer policy questions today?",
+   "media": [
+    "brand-posts/new/N07_Air_Canada_Chatbot.png"
+   ],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b3aeecc05c0d3cc64d8"
+   "tag_id": "6b3144627b4f623d928464cb",
+   "alt_text": [
+    "Card reading A tribunal ruled that Air Canada was responsible for what its chatbot told a customer."
+   ]
   },
   {
-   "id": "post47-wed06",
+   "id": "ai08-fri08",
    "due": "2027-01-08T13:00:00+00:00",
-   "text": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The order I would use is to offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, and move on to the next person if they do not, because that order helps keep anyone from being double booked.\n\nA useful check is whether anyone is double booked and whether everyone gets a clear answer. A confirmation step may stop two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nLesson learned, offering the slot to one person at a time may prevent a double booking.\n\nWhere does your own booking process lose people?",
-   "text_linkedin": "How should a barber handle a last minute cancellation?\n\nA barber has a 4 pm customer cancel at 2 pm, and three people are on the waiting list. The order I would use is to offer the slot to the first person only, hold it for a short fixed time, confirm when they reply, and move on to the next person if they do not, because that order helps keep anyone from being double booked.\n\nA useful check is whether anyone is double booked and whether everyone gets a clear answer. A confirmation step may stop two people arriving for one chair.\n\nThis is a made up example, not how any real shop works.\n\nLesson learned, offering the slot to one person at a time may prevent a double booking.\n\nWhere does your own booking process lose people?",
-   "media": [
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
-   ],
-   "media_twitter": [
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-1.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-2.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-3.png",
-    "brand-posts/post47/Post47_How_Should_A_Barber_Handle_A_Last_Minute_Cancellation_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/waiting-list.pdf"
-   ],
-   "doc_title": "waiting-list",
+   "text": "Gartner predicts that by 2028 at least 15% of day to day work decisions will be made autonomously by agentic AI, up from 0% in 2024. It also expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024.\n\nNotice that the first number is 15%, not 100%. If that forecast is right, many decisions may still involve a person.\n\nI would be happy to see agents take more routine decisions, because that frees time. However, I would prefer to decide early which decisions stay with a person, because a clear handover rule may be easier to design before launch than after a mistake.\n\nLesson learned, planning the human part of an AI workflow may be as useful as planning the AI part.\n\nWhich decision would you want to review yourself first?",
+   "text_linkedin": "Gartner predicts that by 2028 at least 15% of day to day work decisions will be made autonomously by agentic AI, up from 0% in 2024. It also expects 33% of enterprise software applications to include agentic AI by 2028, up from less than 1% in 2024.\n\nNotice that the first number is 15%, not 100%. If that forecast is right, many decisions may still involve a person.\n\nI would be happy to see agents take more routine decisions, because that frees time. However, I would prefer to decide early which decisions stay with a person, because a clear handover rule may be easier to design before launch than after a mistake.\n\nLesson learned, planning the human part of an AI workflow may be as useful as planning the AI part.\n\nWhich decision would you want to review yourself first?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15d1ade8fa540e27914",
-   "alt_text": [
-    "Slide 1 of 4, How should a barber handle a last minute cancellation? A waiting list flow",
-    "Slide 2 of 4, The problem. Barber. A 4 pm customer cancels at 2 pm. Three people are on the waiting list.",
-    "Slide 3 of 4, The flow. Offer the slot to the first person only, hold it for a short fixed time, then move on to the next person if there is no reply.",
-    "Slide 4 of 4, The check. No one is double booked. Everyone hears the truth."
-   ]
+   "tag_id": "6b3144653e18cd5004c5732e"
   },
   {
-   "id": "text04-sat09",
+   "id": "ai09-sat09",
    "due": "2027-01-09T13:00:00+00:00",
-   "text": "A booking confirmation can answer five questions before the customer has to ask.\n\nWhat is booked, when and where it is, how to change it, what happens if the customer is late, and who to contact. When those five are clear, the support inbox tends to receive fewer worried messages.\n\nI would be happy for an AI assistant to draft the confirmation wording from the booking details because the facts are already in the system. However, I would prefer a person to read the lines about changes and late arrivals once because those lines set expectations about money and time.\n\nThis is a made up example, not about any business.\n\nLesson learned, a confirmation that answers the obvious questions may be a simple customer experience improvement.\n\nWhich of the five gets missed most often?",
-   "text_linkedin": "A booking confirmation can answer five questions before the customer has to ask.\n\nWhat is booked, when and where it is, how to change it, what happens if the customer is late, and who to contact. When those five are clear, the support inbox tends to receive fewer worried messages.\n\nI would be happy for an AI assistant to draft the confirmation wording from the booking details because the facts are already in the system. However, I would prefer a person to read the lines about changes and late arrivals once because those lines set expectations about money and time.\n\nThis is a made up example, not about any business.\n\nLesson learned, a confirmation that answers the obvious questions may be a simple customer experience improvement.\n\nWhich of the five gets missed most often?",
-   "media": [],
+   "text": "Imagine an agent that drafts replies to supplier emails. It saves time in week one, then a wrong delivery date goes out and no one is sure who should have caught it.\n\nThat is a made up example, but Gartner gave a similar reason for expecting over 40% of agentic AI projects to be cancelled by the end of 2027, which was inadequate risk controls.\n\nI would be happy to share an agent across a team, because many people can benefit from it. However, I would prefer to name one owner who reads a sample of its work each week, because a named person may spot drift before customers do.\n\nLesson learned, an agent with an owner can be improved, while an agent without one may simply keep running.\n\nWho would own your first agent?",
+   "text_linkedin": "Imagine an agent that drafts replies to supplier emails. It saves time in week one, then a wrong delivery date goes out and no one is sure who should have caught it.\n\nThat is a made up example, but Gartner gave a similar reason for expecting over 40% of agentic AI projects to be cancelled by the end of 2027, which was inadequate risk controls.\n\nI would be happy to share an agent across a team, because many people can benefit from it. However, I would prefer to name one owner who reads a sample of its work each week, because a named person may spot drift before customers do.\n\nLesson learned, an agent with an owner can be improved, while an agent without one may simply keep running.\n\nWho would own your first agent?",
+   "media": [
+    "brand-posts/new/N09_One_Owner.png"
+   ],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b3b7c55a0d32573b7e9"
+   "tag_id": "6b3144663e18cd5004c57345",
+   "alt_text": [
+    "An AI agent may work best when one person owns the result."
+   ]
   },
   {
-   "id": "post48-thu07",
+   "id": "ai10-sun10",
    "due": "2027-01-10T13:00:00+00:00",
-   "text": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I would score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
-   "text_linkedin": "Manual work, chatbot or agent?\n\nImagine a customer asks to change a booking date. I would score each option on three things. Is it fast, is it correct, and can you check it easily? The fastest option may not be the one you can trust. A person is slow but easy to check, a chatbot is fast but may not be able to change the booking, and an agent changes it for the customer, so a wrong change may need to be caught.\n\nThe awkward case is a new date that clashes with another booking. Someone has to notice, and that is a step I would prefer to keep with a person.\n\nThis is a thought experiment with no test behind it, so it shows how to compare options and not which one wins.\n\nLesson learned, choosing an option you can check may beat choosing only the fastest one.\n\nWhich would you pick?",
-   "media": [
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-5.png"
-   ],
-   "media_twitter": [
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-1.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-2.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-3.png",
-    "brand-posts/post48/Post48_Manual_Work_Chatbot_Or_Agent_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/chatbot-or-agent.pdf"
-   ],
-   "doc_title": "chatbot-or-agent",
+   "text": "A first AI agent may need less than a page of instructions. I think of it as a job card with five lines.\n\nJob, one sentence on what it does.\nInputs, which files or messages it may read.\nTools, which actions it may take.\nOwner, the person who reads a sample of its work each week.\nStop rule, when it hands over to a person.\n\nI would be happy to start with a loose brief, because it is quick to write. However, I would prefer to fill in all five lines first, because gaps tend to show up on the card before they show up in production.\n\nLesson learned, a five line card may catch problems that a demo hides.\n\nWhich line would be hardest to write for your own agent?",
+   "text_linkedin": "A first AI agent may need less than a page of instructions. I think of it as a job card with five lines.\n\nJob, one sentence on what it does.\nInputs, which files or messages it may read.\nTools, which actions it may take.\nOwner, the person who reads a sample of its work each week.\nStop rule, when it hands over to a person.\n\nI would be happy to start with a loose brief, because it is quick to write. However, I would prefer to fill in all five lines first, because gaps tend to show up on the card before they show up in production.\n\nLesson learned, a five line card may catch problems that a demo hides.\n\nWhich line would be hardest to write for your own agent?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b28a15d1ade8fa540e27915",
-   "alt_text": [
-    "Slide 1 of 5, Manual work, chatbot or agent? One task, one scoring rule",
-    "Slide 2 of 5, Same task. Thought experiment. A customer asks to change a booking date.",
-    "Slide 3 of 5, The scores. Table. Is it fast? Manual slow, chatbot fast, agent fast. Is it correct? Manual yes, chatbot cannot change it, agent yes if caught. Easy to check? Manual yes, chatbot yes, agent only if you look.",
-    "Slide 4 of 5, The awkward case. The new date clashes with another booking. Who notices?",
-    "Slide 5 of 5, The judgement. Chatbot for questions. A person checks the change. Which would you pick?"
-   ]
+   "tag_id": "6b3144673e18cd5004c57348"
   },
   {
-   "id": "text05-mon11",
+   "id": "ai11-mon11",
    "due": "2027-01-11T13:00:00+00:00",
-   "text": "An AI assistant can write a confident answer that has the wrong number in it.\n\nA delivery date, a price or a refund amount is a small detail in a long reply, and it is the detail a customer is most likely to act on. A quick comparison with the order record can catch it.\n\nIt may help to let the assistant draft and format the reply while a person, or a simple check, compares the numbers and dates with the source record before sending, because a small error can lead to a long conversation.\n\nThis is a made up example, not a test of any product.\n\nLesson learned, a short checking step for numbers and dates may protect trust without slowing the whole process much.\n\nWhere would you add a check in your own workflow?",
-   "text_linkedin": "An AI assistant can write a confident answer that has the wrong number in it.\n\nA delivery date, a price or a refund amount is a small detail in a long reply, and it is the detail a customer is most likely to act on. A quick comparison with the order record can catch it.\n\nIt may help to let the assistant draft and format the reply while a person, or a simple check, compares the numbers and dates with the source record before sending, because a small error can lead to a long conversation.\n\nThis is a made up example, not a test of any product.\n\nLesson learned, a short checking step for numbers and dates may protect trust without slowing the whole process much.\n\nWhere would you add a check in your own workflow?",
-   "media": [],
+   "text": "On 22 April 2026 OpenAI launched workspace agents in ChatGPT, Microsoft added hosted agents to its Foundry Agent Service and Google launched its Gemini Enterprise Agent Platform. InfoWorld described it as a race to reach critical mass.\n\nWhen the largest vendors offer similar agents at the same time, the differences between them may shrink, and fit may matter more than features.\n\nI would be happy to choose the platform my team already uses, because setup is easier. However, I would prefer to check where the data lives and how work can be exported, because that may decide how easy it is to change later.\n\nLesson learned, choosing by job and data may age better than choosing by launch week.\n\nWhat would decide your choice?",
+   "text_linkedin": "On 22 April 2026 OpenAI launched workspace agents in ChatGPT, Microsoft added hosted agents to its Foundry Agent Service and Google launched its Gemini Enterprise Agent Platform. InfoWorld described it as a race to reach critical mass.\n\nWhen the largest vendors offer similar agents at the same time, the differences between them may shrink, and fit may matter more than features.\n\nI would be happy to choose the platform my team already uses, because setup is easier. However, I would prefer to check where the data lives and how work can be exported, because that may decide how easy it is to change later.\n\nLesson learned, choosing by job and data may age better than choosing by launch week.\n\nWhat would decide your choice?",
+   "media": [
+    "brand-posts/new/N11_Same_Day_Launches.png"
+   ],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b3cc0bef71c690ae102"
+   "tag_id": "6b314469099bea9d031b89dd",
+   "alt_text": [
+    "Message thread about OpenAI, Microsoft and Google launching agent platforms on the same day in April 2026."
+   ]
   },
   {
-   "id": "post50-sun10",
+   "id": "ai12-tue12",
    "due": "2027-01-12T13:00:00+00:00",
-   "text": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
-   "text_linkedin": "Three things go wrong in one day at a small online shop, a stock error, a late parcel and a refund request. An assistant may be able to draft two of the replies, but the third one moves money.\n\nThis is a thought experiment, not a test of any product. I would be happy for the assistant to draft the stock apology and the delivery update because both are easy to check. However, I would prefer a person to approve the refund after checking delivery and policy because that step moves money.\n\nThe awkward case is one customer hit by two of the problems at once, where two separate messages may feel confusing.\n\nLesson learned, handing over the simple and checkable jobs first may show where an assistant helps before money is involved.\n\nWhich of the three would you hand over first?",
-   "media": [
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-1.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-2.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-3.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-4.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-5.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-6.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-7.png"
-   ],
-   "media_twitter": [
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-1.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-2.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-3.png",
-    "brand-posts/post50/Post50_Could_AI_Run_A_Shop_For_One_Day_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/shop-day.pdf"
-   ],
-   "doc_title": "shop-day",
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969d6a8dfd2bf72b3e5c",
-   "alt_text": [
-    "Slide 1 of 7, Could AI run a shop for one day? Three problems, three decisions",
-    "Slide 2 of 7, The situation. Thought experiment. A small online shop gives an assistant one day. Three things go wrong before lunch.",
-    "Slide 3 of 7, Problem 1, a stock error. The site shows 2 left and the shelf has none. The assistant could draft an apology, because a person can check it first.",
-    "Slide 4 of 7, Problem 2, a late parcel. A parcel is 3 days late. The assistant could send a status update with a clear next step.",
-    "Slide 5 of 7, Problem 3, a refund. A customer asks for the money back. This step moves money, so a person may prefer to approve it.",
-    "Slide 6 of 7, The exception. One customer hit by two of the problems. Two separate messages may feel confusing.",
-    "Slide 7 of 7, The conclusion. Simple, checkable jobs may suit an assistant first. Money and upset customers may suit a person. Which of the three would you hand over first? For enquiries connect@abyanhammad.com"
-   ]
-  },
-  {
-   "id": "quote10-mon04",
-   "due": "2027-01-13T13:00:00+00:00",
-   "text": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
-   "text_linkedin": "Gartner reported in August 2026 that 87% of the 3,566 customers it surveyed said it is essential for companies using generative AI in service to offer an option to reach a human agent.\n\nPicture a chatbot that gives two wrong answers in a row, after the customer has typed the same details twice. This is a made up example, not a test of any product. I would feel more comfortable if the chatbot offered a person at that point, because the customer may already be losing patience.\n\nLesson learned, a clear route to a person after two failed answers may keep a small problem from growing.\n\nWhen would you want a chatbot to hand you over?",
-   "media": [
-    "brand-posts/quotes/Quote_10_A_Person_After_The_Second_Wrong_Answer.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b28a15b69ca630ae26e7fa7",
-   "alt_text": [
-    "Quote card. A chatbot may earn more trust by offering a person after the second wrong answer."
-   ]
-  },
-  {
-   "id": "text06-thu14",
-   "due": "2027-01-14T13:00:00+00:00",
-   "text": "Where could a small shop start with AI in customer service?\n\nA sensible first step tends to be the one question that arrives again and again, for example “Where is my order?” or “Can I change my booking?”. It may help to write the answer down once, in plain words, and let an assistant help draft replies from it.\n\nThat is a calm place to begin because the answer is known, the risk is low and the time saved is easy to notice. I would prefer to leave refunds, complaints and anything with legal or safety wording for a later step, once the first one feels reliable.\n\nThis is a made up example, not advice for any specific business.\n\nLesson learned, starting with one repeated question may build confidence before anything harder is automated.\n\nWhich question comes up most in your inbox?",
-   "text_linkedin": "Where could a small shop start with AI in customer service?\n\nA sensible first step tends to be the one question that arrives again and again, for example “Where is my order?” or “Can I change my booking?”. It may help to write the answer down once, in plain words, and let an assistant help draft replies from it.\n\nThat is a calm place to begin because the answer is known, the risk is low and the time saved is easy to notice. I would prefer to leave refunds, complaints and anything with legal or safety wording for a later step, once the first one feels reliable.\n\nThis is a made up example, not advice for any specific business.\n\nLesson learned, starting with one repeated question may build confidence before anything harder is automated.\n\nWhich question comes up most in your inbox?",
+   "text": "A Gartner survey of 335 US consumers, run in October and November 2025, found that 78% say explicit labelling of AI generated content is very important or the most important factor in keeping their trust.\n\nGartner also predicts that by 2028, 60% of brands will use agentic AI for streamlined one to one interactions with customers.\n\nI would be happy to see brands use agents widely, because customers may enjoy quicker help. However, I would prefer a plain label such as AI assistant at the start of a chat, because trust may be easier to keep than to win back.\n\nLesson learned, telling people when AI is involved takes one line and may protect a lot of trust.\n\nWould a label change how you feel about a chat with a brand?",
+   "text_linkedin": "A Gartner survey of 335 US consumers, run in October and November 2025, found that 78% say explicit labelling of AI generated content is very important or the most important factor in keeping their trust.\n\nGartner also predicts that by 2028, 60% of brands will use agentic AI for streamlined one to one interactions with customers.\n\nI would be happy to see brands use agents widely, because customers may enjoy quicker help. However, I would prefer a plain label such as AI assistant at the start of a chat, because trust may be easier to keep than to win back.\n\nLesson learned, telling people when AI is involved takes one line and may protect a lot of trust.\n\nWould a label change how you feel about a chat with a brand?",
    "media": [],
    "channels": [
     "twitter",
@@ -559,97 +407,15 @@
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b308b3ceecc05c0d3cc64e0"
+   "tag_id": "6b31446d7b4f623d92846b02"
   },
   {
-   "id": "post51-mon11",
-   "due": "2027-01-15T13:00:00+00:00",
-   "text": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
-   "text_linkedin": "A guest asks whether a dessert contains nuts, and a chat replies with the whole menu. Collecting the dish, the allergy and the date once, then passing all three to a member of staff, may break the circle.\n\nThis is a made up example, not a real restaurant. I would feel more comfortable if the chat collected the details and a person confirmed the allergen in writing, because a wrong answer about an allergy may have serious consequences.\n\nThe walkthrough marks the three lines where the enquiry loops, then shows the redesign step by step with a check at each one.\n\nLesson learned, asking for the dish, the allergy and the date once may save a guest from repeating themselves.\n\nWhich detail do your customers repeat most?",
+   "id": "ai13-wed13",
+   "due": "2027-01-13T13:00:00+00:00",
+   "text": "In April 2025 users of the coding tool Cursor were logged out when switching devices. An email from support, signed Sam, said this was expected under a new policy.\n\nThere was no such policy and no person behind the reply. Cursor co founder Michael Truell wrote on Reddit that it was an incorrect response from a front line AI support bot, and users reported cancelling subscriptions.\n\nI would be happy to use AI for first line support, because it can reply at any hour. However, I would prefer a clear AI label and an easy route to a person for account and policy questions, because a confident wrong answer may cost more trust than a slower right one.\n\nLesson learned, a human route for policy questions may be worth keeping even when the bot is good.\n\nWould you trust a support bot with a policy question?",
+   "text_linkedin": "In April 2025 users of the coding tool Cursor were logged out when switching devices. An email from support, signed Sam, said this was expected under a new policy.\n\nThere was no such policy and no person behind the reply. Cursor co founder Michael Truell wrote on Reddit that it was an incorrect response from a front line AI support bot, and users reported cancelling subscriptions.\n\nI would be happy to use AI for first line support, because it can reply at any hour. However, I would prefer a clear AI label and an easy route to a person for account and policy questions, because a confident wrong answer may cost more trust than a slower right one.\n\nLesson learned, a human route for policy questions may be worth keeping even when the bot is good.\n\nWould you trust a support bot with a policy question?",
    "media": [
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-1.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-2.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-3.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-4.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-5.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-6.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-7.png"
-   ],
-   "media_twitter": [
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-1.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-2.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-3.png",
-    "brand-posts/post51/Post51_Why_Do_Restaurant_Enquiries_Go_In_Circles_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/allergy-enquiry.pdf"
-   ],
-   "doc_title": "allergy-enquiry",
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969eb240e18b87e3f65c",
-   "alt_text": [
-    "Slide 1 of 7, Why do restaurant enquiries go in circles? An allergy question, redesigned",
-    "Slide 2 of 7, The problem. Made up example. A guest asks a restaurant chat if the brownie contains nuts. The chat sends the whole menu. The guest asks again.",
-    "Slide 3 of 7, A table titled The enquiry. Row 1, Guest, asks Does the brownie contain nuts? I have an allergy. Row 2, Chat, answers Our menu lists allergens. Please ask a member of staff. Row 3, Guest, replies I am asking you. Can someone confirm? Note, made up chat, the question goes round in a circle.",
-    "Slide 4 of 7, A table titled The redesign with three steps. Step 1, Collect, the chat asks for the dish, the allergy and the date once, nothing is repeated. Step 2, Pass on, it sends all three to a member of staff, staff see the full question. Step 3, Confirm, staff reply in writing with a yes or a no, the guest has an answer.",
-    "Slide 5 of 7, The output. Made up reply. The kitchen confirms the brownie contains almond flour and suggests a sorbet. A named person has answered in writing.",
-    "Slide 6 of 7, The check. Did the guest repeat anything? Did a person confirm the allergen? If both answers look good, the circle may be broken.",
-    "Slide 7 of 7, Try this. Write down one enquiry in your business that goes round in circles. Mark the detail the next person would need. Which detail do your customers repeat most? For enquiries connect@abyanhammad.com"
-   ]
-  },
-  {
-   "id": "post52-tue12",
-   "due": "2027-01-17T13:00:00+00:00",
-   "text": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
-   "text_linkedin": "Two AI assistants read the same returns policy and give opposite answers about a sale jumper. Asking each one to quote the sentence it relied on can show where the policy is unclear.\n\nThis is a thought experiment with made up answers, not a test of any real assistant. In my example one answer quotes a 30 day return line and the other quotes a final sale line, so each is partly right. I would like the shop to decide which line wins and write it into the policy, because two assistants may keep disagreeing until the wording is clear.\n\nLesson learned, a disagreement between assistants may point to a policy that needs clearer wording.\n\nWhich answer would you trust, and why?",
-   "media": [
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-1.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-2.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-3.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-4.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-5.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-6.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-7.png"
-   ],
-   "media_twitter": [
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-1.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-2.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-3.png",
-    "brand-posts/post52/Post52_What_If_Two_AI_Assistants_Disagree_Slide-4.png"
-   ],
-   "media_linkedin": [
-    "brand-posts/pdf/two-assistants.pdf"
-   ],
-   "doc_title": "two-assistants",
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969f1190b2fe84fbc552",
-   "alt_text": [
-    "Slide 1 of 7, What if two AI assistants disagree? Same source, two answers",
-    "Slide 2 of 7, The task. Thought experiment. Two assistants read the same returns policy. The question is whether a sale jumper bought 20 days ago can be returned.",
-    "Slide 3 of 7, A table titled The policy extract. Line 1 says Items can be returned within 30 days of delivery. Line 2 says Sale items are final sale. Note, made up policy, the two lines pull in different directions.",
-    "Slide 4 of 7, A table titled The two answers. The answer, Assistant A says yes within 30 days, Assistant B says no because it was a sale item. Quotes the source, both tick, A quotes line 1 and B quotes line 2. Mentions the other line, both cross, neither does. Note, made up answers, no real assistant was tested.",
-    "Slide 5 of 7, The check. You could ask each assistant to quote the sentence it relied on. A quoted sentence is quick to compare.",
-    "Slide 6 of 7, The awkward case. Both quotes are real, and each answer is partly right. The shop may need to decide which line wins.",
-    "Slide 7 of 7, The judgement. A disagreement may be a useful warning that the policy is unclear. Which answer would you trust, and why? For enquiries connect@abyanhammad.com"
-   ]
-  },
-  {
-   "id": "quote11-fri08",
-   "due": "2027-01-20T13:00:00+00:00",
-   "text": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
-   "text_linkedin": "Calendar alerts, form checks and inbox rules can all work without any AI. A reminder before an appointment, a form that flags an empty field and a rule that sorts receipts into a folder are three examples.\n\nA plain rule tends to be easier to test than a smart assistant, so I would prefer to start with the rule, because it may solve part of a customer problem without any AI at all.\n\nSmarter tools may still help where the wording or the judgement changes each time. This is a view from the examples above, not a test result.\n\nLesson learned, trying a plain rule first may show how much of a problem needs AI.\n\nWhich small automation has helped you most?",
-   "media": [
-    "brand-posts/quotes/Quote_11_Some_Automations_Need_No_AI.png"
+    "brand-posts/new/N13_Cursor_Support_Bot.png"
    ],
    "channels": [
     "twitter",
@@ -657,67 +423,24 @@
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b2f969cb240e18b87e3f65a",
+   "tag_id": "6b314470ff2c8162da755197",
    "alt_text": [
-    "Quote card. Calendar alerts, form checks and inbox rules may solve a problem before any AI is needed."
+    "Card reading An AI support bot told Cursor customers about a login policy that did not exist."
    ]
   },
   {
-   "id": "quote12-sat09",
-   "due": "2027-01-27T13:00:00+00:00",
-   "text": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
-   "text_linkedin": "A late parcel reply that says sorry and little else may leave a customer guessing. Naming who has the case, what happens next and when may reassure more.\n\nOn 26 December 2026 I gave Claude Haiku 5.5 a made up late parcel message. Its first reply invented no delivery date and named a colleague. A corrected instruction gave a similar reply that said openly no time for the next update was known. One run on one made up case shows what happened, not how the model usually behaves.\n\nI would like the shop to give the customer a time for the next update, because a named person without a time may still leave them waiting.\n\nLesson learned, giving a time for the next update may reassure a customer more than another apology.\n\nWhich reply would reassure you more?",
-   "media": [
-    "brand-posts/quotes/Quote_12_A_Reply_That_Names_Who_What_And_When.png"
-   ],
+   "id": "ai14-thu14",
+   "due": "2027-01-14T13:00:00+00:00",
+   "text": "Gartner gave three reasons for expecting many agent projects to be cancelled, rising costs, unclear value and weak risk controls. I would turn those into four numbers to track in the first 30 days.\n\nTasks finished without help, as a share of all tasks.\nCorrections a person had to make.\nMinutes saved per task, after checking time.\nCost per finished task.\n\nI would be happy to judge an agent by how impressive it feels, because a good demo is exciting. However, I would prefer a simple weekly table with these four numbers, because trends may be clearer than impressions when a budget decision comes.\n\nLesson learned, four numbers after 30 days may answer the question that a demo cannot.\n\nWhich of the four would you track first?",
+   "text_linkedin": "Gartner gave three reasons for expecting many agent projects to be cancelled, rising costs, unclear value and weak risk controls. I would turn those into four numbers to track in the first 30 days.\n\nTasks finished without help, as a share of all tasks.\nCorrections a person had to make.\nMinutes saved per task, after checking time.\nCost per finished task.\n\nI would be happy to judge an agent by how impressive it feels, because a good demo is exciting. However, I would prefer a simple weekly table with these four numbers, because trends may be clearer than impressions when a budget decision comes.\n\nLesson learned, four numbers after 30 days may answer the question that a demo cannot.\n\nWhich of the four would you track first?",
+   "media": [],
    "channels": [
     "twitter",
     "threads",
     "linkedin"
    ],
    "threads_topic": "AI Threads",
-   "tag_id": "6b2f969d20526577bbbcbab5",
-   "alt_text": [
-    "Quote card. A reply that names who, what next and when may reassure more than an apology."
-   ]
-  },
-  {
-   "id": "quote13-wed13",
-   "due": "2027-02-03T13:00:00+00:00",
-   "text": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
-   "text_linkedin": "A reminder a week before a subscription renews gives a customer time to decide. A refund afterwards may fix the money but not the surprise.\n\nThis is a made up example, not a claim about any company. A short message could say the plan, the date and the price, with a clear link to change or cancel. An assistant could draft it, because every detail is easy to check against the account.\n\nA renewal tends to feel fairer when the date and price arrive first, so I would prefer the reminder to include how to cancel, because that may build trust.\n\nLesson learned, a reminder that names the date, the price and the way to cancel may prevent a refund request.\n\nWhat would you want a renewal reminder to say?",
-   "media": [
-    "brand-posts/quotes/Quote_13_A_Reminder_Before_A_Renewal.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969f20526577bbbcbabb",
-   "alt_text": [
-    "Quote card. A reminder before a renewal may feel kinder than a refund after it."
-   ]
-  },
-  {
-   "id": "quote14-thu14",
-   "due": "2027-02-10T13:00:00+00:00",
-   "text": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
-   "text_linkedin": "Three questions may help decide whether an AI assistant is worth keeping. How often is it right, what can it access and how long does its work take to check? A tool that is quick but slow to check may not save the time it seems to.\n\nThis is a thought experiment, not a test result, and I have not scored any real tool here. I would be happy for an assistant with limited access to draft customer replies because each one is quick to read. However, I would prefer to hold back a tool that needs broad access and a long check, because the extra review may cancel the time saved.\n\nLesson learned, counting the time spent checking may show whether an assistant is really worth keeping.\n\nWhich of the three questions matters most to you?",
-   "media": [
-    "brand-posts/quotes/Quote_14_An_Assistant_Worth_Keeping.png"
-   ],
-   "channels": [
-    "twitter",
-    "threads",
-    "linkedin"
-   ],
-   "threads_topic": "AI Threads",
-   "tag_id": "6b2f969f9150bd720aa2ad50",
-   "alt_text": [
-    "Quote card. An assistant may be worth keeping when its work is easy to check."
-   ]
+   "tag_id": "6b314474099bea9d031b9002"
   }
  ]
 }
