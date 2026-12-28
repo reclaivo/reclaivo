@@ -76,7 +76,22 @@ def strip_tags(t):
 
 def caption(item, ch):
     t = item.get('text_' + ch) or item.get('text_linkedin') or item['text']
-    return strip_tags(t) if ch in ('twitter', 'threads') else t
+    t = strip_tags(t) if ch in ('twitter', 'threads') else t
+    if ch == 'twitter':
+        # verified official X handles only (Abyan, 28 Dec 2026); Threads never tagged
+        for m in item.get('mentions', []):
+            if m.get('x') and m['x'] not in t: t = t.replace(m['name'], m['x'], 1)
+    return t
+
+def li_annotations(item, txt):
+    out = []
+    for m in item.get('mentions', []):
+        s = txt.find(m['name'])
+        if s < 0: continue
+        out.append({'id': m['li_id'], 'link': 'https://www.linkedin.com/company/' + m['li_vanity'] + '/',
+                    'entity': 'urn:li:organization:' + m['li_id'], 'vanityName': m['li_vanity'],
+                    'localizedName': m['name'], 'start': s, 'length': len(m['name'])})
+    return out
 
 def split500(t):
     parts, cur = [], ''
@@ -107,6 +122,8 @@ def create(item, ch, assets, with_topic):
            'dueAt': parse(item['due']).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
            'assets': [asset_obj(item, a, k) for k, a in enumerate(assets)]}
     if item.get('tag_id'): inp['tagIds'] = [item['tag_id']]
+    if ch == 'linkedin' and li_annotations(item, parts[0]):
+        inp['metadata'] = {'linkedin': {'annotations': li_annotations(item, parts[0])}}
     if ch == 'threads':
         md = {'type': 'post'}
         if with_topic: md['topic'] = item.get('threads_topic', 'AI Threads')
@@ -117,6 +134,7 @@ def create(item, ch, assets, with_topic):
     if r.get('errors') and (inp.get('tagIds') or any('metadata' in x.get('image', {}) for x in inp['assets'])):
         # extras (tag, alt text) are never allowed to block a post: retry plain
         inp.pop('tagIds', None)
+        inp.pop('metadata', None) if ch == 'linkedin' else None
         for x in inp['assets']:
             if 'image' in x: x['image'].pop('metadata', None)
         if ch == 'threads' and 'thread' in inp.get('metadata', {}).get('threads', {}):

@@ -215,3 +215,22 @@ HOOK VARIETY, RESEARCH AND MIX (Abyan, 28 Dec 2026 21.52 and 21.53, STRICT, from
 - About 90 percent of the 1 PM posts must be properly researched, with proper named and dated references (primary sources first, WebSearch before writing, add to AI_FACTS.md). The other posts can be educational on a variety of topics.
 - Tag the company or source where relevant. On LinkedIn use a proper company mention (annotation with the real organisation id), on X and Threads use the official handle, verified by search, never guessed. If the tag cannot be verified, name the company in plain words and do not tag.
 - Content mix over all posts is about 60 percent AI agents and AI automation, the rest can be AI and wider tech (how LLMs work, GPUs, data centres, GitHub and similar). This replaces the earlier 3 in 4 figure. The 1 PM posts lean towards AI agents and AI automation.
+
+## TAGGING METHOD AND VERIFIED TABLE (Abyan, 28 Dec 2026 22.00, STRICT)
+Tag the company or source named in every 1 PM post. Never guess a handle or id. Threads is never tagged (no verified handles), name the company in plain words.
+LinkedIn Buffer edit_post metadata.linkedin.annotations item {id, link, entity "urn:li:organization:<id>", vanityName, localizedName, start, length}. localizedName MUST equal the exact text at start (for example "IEA" not "International Energy Agency (IEA)", "McKinsey" not "McKinsey & Company"), or Buffer rejects it.
+X mention is "@handle" typed into the text. In the GitHub queue add "mentions" to the item, post_queue.py adds the @handle on X and the LinkedIn annotation by itself.
+Verified table (name, X handle, LinkedIn id, vanity)
+IEA, @IEA, 26952, international-energy-agency
+OpenAI, @OpenAI, 11130470, openai
+Anthropic, @AnthropicAI, 74126343, anthropicresearch
+McKinsey, X not verified so plain, 1371, mckinsey
+Google, X not verified so plain, 1441, google
+Google Cloud, X not verified so plain, 3648281, google-cloud
+Linux Foundation, @linuxfoundation, 1912012, linux-foundation
+Nvidia, @NVIDIA, 3608, nvidia
+Zapier, @zapier, 2418251, zapier
+AWS, @awscloud, 2382910, amazon-web-services
+AMD, @AMD, 1497, amd
+Facebook AI Research, no Company page found, plain words.
+Any new company must be verified first (LinkedIn company page organizationId, X handle from its own site or a trusted source) and added to this table.
