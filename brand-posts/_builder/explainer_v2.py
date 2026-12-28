@@ -4,13 +4,13 @@ sys.path.insert(0,"tools")
 T={}
 T["text01-sat02"]="""Where does an AI answer actually come from?
 
-Let me explain. It comes from a data centre, a building full of servers, storage and networking, plus the power and cooling that keep them running. The IEA says data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.
+Let me explain. It is computed in a data centre, a building full of servers plus the power and cooling that keep them running. The IEA says data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.
 
-For example, the IEA says a typical AI focused data centre can use as much electricity as 100,000 households.
+For example, you press send. Your prompt is split into tokens, travels to a data centre, a server predicts the reply one token at a time, and the answer streams back within seconds.
 
-Lesson learned, power and cooling may shape what AI can do next.
+Lesson learned, every answer uses real hardware, so shorter prompts and fewer calls may cut cost and waiting time.
 
-Which part of a data centre would you like explained next?"""
+Which step of that journey would you like explained in more detail?"""
 T["post45-fri02"]="""Ever noticed that an AI does not read words the way you do?
 
 Let me explain. It does not read words. It reads tokens, small pieces of text. OpenAI says that in English one token is about 4 characters, or about three quarters of a word.
