@@ -2,7 +2,7 @@
 import json,re,sys
 sys.path.insert(0,"tools")
 T={}
-T["text01-sat02"]="""Have you ever wondered where an AI answer actually comes from?
+T["text01-sat02"]="""Where does an AI answer actually come from?
 
 Let me explain. It comes from a data centre, a building full of servers, storage and networking, plus the power and cooling that keep them running. The IEA says data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.
 
@@ -11,7 +11,7 @@ For example, the IEA says a typical AI focused data centre can use as much elect
 Lesson learned, power and cooling may shape what AI can do next.
 
 Which part of a data centre would you like explained next?"""
-T["post45-fri02"]="""Have you ever wondered how an AI actually reads your message?
+T["post45-fri02"]="""Ever noticed that an AI does not read words the way you do?
 
 Let me explain. It does not read words. It reads tokens, small pieces of text. OpenAI says that in English one token is about 4 characters, or about three quarters of a word.
 
@@ -20,7 +20,7 @@ For example, a short sentence may be split into a handful of tokens, and the mod
 Lesson learned, knowing about tokens may explain why long prompts cost more, and why an agent that makes many calls can add up fast.
 
 Would you like to see how your last prompt breaks into tokens?"""
-T["ai04-mon04"]="""Have you ever wondered how an AI can answer from your own documents?
+T["ai04-mon04"]="""Can an AI really answer from your own documents?
 
 Let me explain. One common method is retrieval augmented generation, or RAG. Researchers at Facebook AI Research introduced the name in a paper submitted on 22 May 2020. The system first retrieves relevant documents, then the model uses them to write its answer.
 
@@ -29,7 +29,7 @@ For example, if you ask about a policy, the system can fetch the right page firs
 Lesson learned, RAG may be one reason a company assistant can answer from fresh files without being retrained.
 
 Which document would you want an assistant to read first?"""
-T["ai05-tue05"]="""Have you ever wondered if an AI agent is just a chatbot with a new name?
+T["ai05-tue05"]="""Is an AI agent just a chatbot with a new name?
 
 Let me explain. Anthropic describes workflows as systems where models and tools follow predefined code paths. Agents are systems where the model directs its own process and tool use.
 
@@ -38,7 +38,7 @@ For example, an automation that always summarises a document and saves it to a f
 Lesson learned, a task with fixed steps may not need an agent at all.
 
 Which task in your week has fixed steps, and which does not?"""
-T["ai06-wed06"]="""Have you ever wondered why an AI assistant forgets the start of a long chat?
+T["ai06-wed06"]="""Why does an AI assistant forget the start of a long chat?
 
 Let me explain. McKinsey describes a context window as the amount of information a model can process in one prompt, a bit like short term memory. It notes that an early large model could handle only 2,048 tokens at a time, about 1,500 words.
 
@@ -47,7 +47,7 @@ For example, when a chat grows past the limit, the oldest messages may fall out 
 Lesson learned, a long chat may work better when the key facts are repeated near the end.
 
 What is the longest document you have asked an AI to read?"""
-T["ai07-thu07"]="""Have you ever wondered how an AI agent actually uses a tool?
+T["ai07-thu07"]="""What actually happens when an AI agent uses a tool?
 
 Let me explain. Google says in its Gemini API documentation that the model does not run the function itself. It returns the name of the function and the details to use, the application runs it, and the result goes back to the model so it can write the final answer.
 
@@ -56,7 +56,7 @@ For example, you ask for a forecast, the model asks for a weather function, your
 Lesson learned, this split may be why an agent can only do what the app around it allows.
 
 Which tool would you let an agent call first?"""
-T["ai08-fri08"]="""Have you ever wondered how one AI tool can plug into so many apps?
+T["ai08-fri08"]="""What is MCP and why do so many AI tools plug into it?
 
 Let me explain. The Linux Foundation said on 9 December 2025 that MCP, the Model Context Protocol, is a universal standard for connecting AI models to tools, data and applications, with more than 10,000 published MCP servers. It works like a shared plug.
 
@@ -65,7 +65,7 @@ For example, a calendar tool built once with MCP could be used by several AI app
 Lesson learned, a shared plug may save teams from building the same connection again for every AI app.
 
 What would you connect to an AI app first?"""
-T["ai09-sat09"]="""Have you ever wondered why AI models run on GPUs and not ordinary processors?
+T["ai09-sat09"]="""Why do AI models run on GPUs and not ordinary processors?
 
 Let me explain. Nvidia explains that a GPU packs thousands of cores, tiny calculators working in parallel to get through the maths that makes up an AI model. An ordinary processor has a few powerful cores, while a GPU does many small sums at the same time.
 
@@ -74,7 +74,7 @@ For example, one person solving a thousand small sums takes a long time, but a t
 Lesson learned, that parallel design may be why AI is built in data centres full of GPUs.
 
 Would you like a plain explanation of what those sums actually are?"""
-T["ai10-sun10"]="""Have you ever wondered what a first AI agent actually needs?
+T["ai10-sun10"]="""Thinking of building a first AI agent? Here is what it needs.
 
 Let me explain. It may need only five lines of instructions.
 
@@ -89,7 +89,7 @@ For example, the job line could be sort new emails into three groups and flag an
 Lesson learned, a five line card may catch problems that a demo hides.
 
 Which line would be hardest to write?"""
-T["ai11-mon11"]="""Have you ever wondered how an AI automation runs by itself?
+T["ai11-mon11"]="""How does an AI automation run without anyone pressing a button?
 
 Let me explain. Zapier describes a workflow as a trigger, the event that starts it, followed by one or more actions that run each time the trigger happens. An AI step can sit in the middle to read, sort or write.
 
@@ -98,7 +98,7 @@ For example, a new email arrives (the trigger), an AI step sorts it, and an acti
 Lesson learned, naming the trigger and the action first may make an automation easier to plan.
 
 What event in your week would you make a trigger?"""
-T["ai12-tue12"]="""Have you ever wondered why an AI sometimes sounds sure and is still wrong?
+T["ai12-tue12"]="""Ever seen an AI sound completely sure and still be wrong?
 
 Let me explain. Google Cloud defines an AI hallucination as an incorrect or misleading result that a model generates. It lists causes such as incomplete or biased training data and a lack of grounding in real world facts, which can even lead to made up links to pages that never existed.
 
@@ -107,7 +107,7 @@ For example, an assistant may give you a confident looking web address that lead
 Lesson learned, checking a source link before using an AI answer may catch this early.
 
 When did an AI last give you a link that did not work?"""
-T["ai13-wed13"]="""Have you ever wondered what the difference is between training and inference?
+T["ai13-wed13"]="""Training and inference sound similar, so what is the difference?
 
 Let me explain. An AWS builder article says training an AI model and running it in production are very different workloads, which is why AWS built separate chips, Trainium mainly for training and Inferentia for inference. Training teaches the model. Inference happens each time someone asks it something.
 
@@ -116,7 +116,7 @@ For example, years of study are training, and answering one exam question is inf
 Lesson learned, each question to an AI assistant is a small inference job running in a data centre.
 
 Which of the two would you like explained next?"""
-T["ai14-thu14"]="""Have you ever wondered what parameters mean in an AI model?
+T["ai14-thu14"]="""What do parameters in an AI model really tell you?
 
 Let me explain. Parameters are the numbers a model learns during training. On 18 December AMD said it ran a model of about 763 billion parameters on one Ryzen AI Max+ PRO 495 machine, compressed to 2 bits per number, at up to 32 tokens per second, an average of three runs of one short prompt.
 
