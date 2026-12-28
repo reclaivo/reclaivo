@@ -32,7 +32,8 @@
   "ai04-mon04|threads": "6b2b06f2e4cc67a486cb3c16",
   "ai05-tue05|linkedin": "6b2d292e610abbf9523ee103",
   "ai06-wed06|linkedin": "6b3117f4099bea9d03095f86",
-  "ai07-thu07|linkedin": "6b2e79ee20526577bb5e6712"
+  "ai07-thu07|linkedin": "6b2e79ee20526577bb5e6712",
+  "ai08-fri08|linkedin": "6b3297d0fc98c371423c5ca4"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -422,6 +423,10 @@
   "brand-posts/new/N09_Muse_Network_Approval.png": {
    "id": "6b319261b732f321afa7ed0b",
    "type": "image"
+  },
+  "brand-posts/new/N11_F5_Zenity_Guard.png": {
+   "id": "6b3297d078da8b23802321af",
+   "type": "image"
   }
  },
  "log": [
@@ -464,6 +469,7 @@
   "2026-12-24T14:16:14.309254+00:00 posted post44-thu01 linkedin",
   "2026-12-25T14:13:02.590367+00:00 posted post45-fri02 linkedin",
   "2026-12-26T13:37:38.553430+00:00 posted quote09-wed30 linkedin",
-  "2026-12-27T13:51:48.666598+00:00 posted text01-sat02 linkedin"
+  "2026-12-27T13:51:48.666598+00:00 posted text01-sat02 linkedin",
+  "2026-12-28T17:09:36.872371+00:00 posted ai08-fri08 linkedin"
  ]
 }
