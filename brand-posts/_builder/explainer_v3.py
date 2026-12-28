@@ -17,7 +17,7 @@ The answer streams back to your screen.
 
 Lesson learned, every answer runs on real hardware, so fewer and shorter calls may cut cost and waiting time.
 
-Which step would you like explained next?"""
+Which step would you like explained in more detail?"""
 T["post45-fri02"]="""Ever noticed that an AI does not read words the way you do?
 
 It reads tokens.
