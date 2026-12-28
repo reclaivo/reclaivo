@@ -176,7 +176,7 @@ Inference is answering one exam question, done every time someone asks.
 
 Lesson learned, each question you send to an AI assistant is a small inference job running in a data centre.
 
-Which of the two would you like explained next?"""
+Which of the two would you like explained in more detail?"""
 T["ai14-thu14"]="""What do parameters in an AI model really tell you?
 
 The numbers it learned.
