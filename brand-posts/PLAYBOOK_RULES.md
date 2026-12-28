@@ -195,3 +195,6 @@ The CONTENT MIX V2 started TOMORROW, Mon 28 Dec 2026, not 1 Jan. Any prompt or n
 
 ## NO ENQUIRIES LINE (Abyan, 28 Dec 2026, STRICT, from now on)
 Never add "For enquiries" or the connect@abyanhammad.com contact line to any post, image, caption or Threads part. It is removed everywhere going forward (the old carousel last slide rule is retired).
+
+## LOWERCASE EXPERIMENT REVERSED (Abyan, 28 Dec 2026 19.57, STRICT)
+Normal capitalisation is back on every post, caption, Threads part, image text and alt text. The all lowercase rule from earlier on 28 Dec is cancelled and must not be applied. The image builders capitalise as before. The NO ENQUIRIES LINE rule above stays.
