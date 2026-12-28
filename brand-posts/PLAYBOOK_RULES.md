@@ -234,3 +234,7 @@ AWS, @awscloud, 2382910, amazon-web-services
 AMD, @AMD, 1497, amd
 Facebook AI Research, no Company page found, plain words.
 Any new company must be verified first (LinkedIn company page organizationId, X handle from its own site or a trusted source) and added to this table.
+
+## RESEARCH WITHOUT APPROVALS AND REFERENCES (Abyan, 28 Dec 2026 22.12, STRICT)
+Scheduled runs must never wait for an approval prompt. Research with WebSearch first, it needs no approval. Use WebFetch only on a page that a WebSearch result already returned. If a fetch or a tool is refused, asks for approval or fails once, do not retry and do not stop. Use what WebSearch already gave, or pick another source, or name the company in plain words without a tag, and carry on. Never use the browser, shell downloads or any tool that asks the user to press allow for research.
+References, about 90 percent of 1 PM posts carry a real reference. Every fact names its source and date inside the post text (for example "The Linux Foundation said on 9 December 2025"). Record each source with its web address and date in brand-posts/AI_FACTS.md. If the post has a link it goes in a reply, never in the post itself.
