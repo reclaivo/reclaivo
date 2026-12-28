@@ -192,3 +192,6 @@ The CONTENT MIX V2 started TOMORROW, Mon 28 Dec 2026, not 1 Jan. Any prompt or n
 - Find new current news from around the world each time (AI agents, AI automation, AI, big tech and AI brands), from the last 2 weeks, confirmed by two or more sources.
 - Companies used so far, Gartner (28 Dec), Cloudflare (29 Dec), Klarna (30 Dec), Anthropic, OpenAI, Block, Linux Foundation (31 Dec), Carnegie Mellon (1 Jan), Santander (2 Jan), Air Canada (3 Jan), Nvidia and Cerebras (4 Jan), Meta (5 Jan), F5 and Zenity (7 Jan), AMD and DeepSeek (8 Jan), Cursor (9 Jan), Robinhood (10 Jan). 6 Jan has no company.
 - Do not name a company in passing if it is used elsewhere, say "three AI assistants" instead.
+
+## NO ENQUIRIES LINE (Abyan, 28 Dec 2026, STRICT, from now on)
+Never add "For enquiries" or the connect@abyanhammad.com contact line to any post, image, caption or Threads part. It is removed everywhere going forward (the old carousel last slide rule is retired).
