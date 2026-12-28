@@ -198,3 +198,6 @@ Never add "For enquiries" or the connect@abyanhammad.com contact line to any pos
 
 ## LOWERCASE EXPERIMENT REVERSED (Abyan, 28 Dec 2026 19.57, STRICT)
 Normal capitalisation is back on every post, caption, Threads part, image text and alt text. The all lowercase rule from earlier on 28 Dec is cancelled and must not be applied. The image builders capitalise as before. The NO ENQUIRIES LINE rule above stays.
+
+## SHORT STANDALONE 1 PM POSTS (Abyan, 28 Dec 2026 21.17, STRICT, from now on)
+Every 1 PM post must be short, standalone and about ONE idea only. Open with a strong, specific first line (a result, a number or a clear problem). Never continue a series and never refer to an earlier post. Stay strictly on AI automation, AI agents, AI agencies, AI and tech. Normal capitals. Any link goes in a reply, never in the post itself. Target about 450 to 600 characters (the old 700 to 1000 character captions are retired): hook, one or two fact sentences with the source named and dated, one kind opinion line, one Lesson learned line, one question. Keep Threads parts at 500 characters or less. All 13 unposted posts (29 Dec to 10 Jan) were rewritten this way, see brand-posts/_builder/short_posts.py.
