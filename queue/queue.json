@@ -185,7 +185,7 @@
    "text": "89% of developers use AI, yet only 24% design their APIs for AI agents.\n\nPostman surveyed more than 5,700 developers, architects and executives for its State of the API report, published on 8 October 2025. The gap suggests many tools were built for people to read, not for agents to call.\n\nWhich of your tools could an agent use today?",
    "text_linkedin": "89% of developers use AI, yet only 24% design their APIs for AI agents.\n\nPostman surveyed more than 5,700 developers, architects and executives for its State of the API report, published on 8 October 2025. The gap suggests many tools were built for people to read, not for agents to call.\n\nWhich of your tools could an agent use today?",
    "media": [
-    "brand-posts/new/N05_Agent_vs_Workflow.png"
+    "brand-posts/new/N05_Agent_Gap_Postman.png"
    ],
    "channels": [
     "twitter",
@@ -195,7 +195,7 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b314461463a1e367876ebe1",
    "alt_text": [
-    "Message thread explaining the difference between an AI workflow and an AI agent."
+    "Message thread about why only 24% of developers design their APIs for AI agents."
    ],
    "mentions": []
   },
@@ -276,7 +276,7 @@
    "text": "Which five patterns do AI agents and AI workflows use?\n\nAnthropic described them in its Building Effective Agents guide, published in December 2024. They are prompt chaining, routing, parallelization, orchestrator workers and evaluator optimizer.\n\nEach one splits a job differently, from simple steps in a row to one model checking the work of another.\n\nWould you start with a simple chain or a second model that checks the first?",
    "text_linkedin": "Which five patterns do AI agents and AI workflows use?\n\nAnthropic described them in its Building Effective Agents guide, published in December 2024. They are prompt chaining, routing, parallelization, orchestrator workers and evaluator optimizer.\n\nEach one splits a job differently, from simple steps in a row to one model checking the work of another.\n\nWould you start with a simple chain or a second model that checks the first?",
    "media": [
-    "brand-posts/new/N09_Thousands_Of_Calculators.png"
+    "brand-posts/new/N09_Five_Agent_Patterns.png"
    ],
    "channels": [
     "twitter",
@@ -286,7 +286,7 @@
    "threads_topic": "AI Threads",
    "tag_id": "6b314921becfa982018ccef5",
    "alt_text": [
-    "A GPU is thousands of tiny calculators working at once."
+    "AI agents use five patterns to split a job."
    ],
    "mentions": [
     {

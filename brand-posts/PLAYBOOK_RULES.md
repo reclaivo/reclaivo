@@ -203,7 +203,7 @@ Normal capitalisation is back on every post, caption, Threads part, image text a
 Every 1 PM post must be short, standalone and about ONE idea only. Open with a strong, specific first line (a result, a number or a clear problem). Never continue a series and never refer to an earlier post. Stay strictly on AI automation, AI agents, AI agencies, AI and tech. Normal capitals. Any link goes in a reply, never in the post itself. Target about 450 to 600 characters (the old 700 to 1000 character captions are retired): hook, one or two fact sentences with the source named and dated, one kind opinion line, one Lesson learned line, one question. Keep Threads parts at 500 characters or less. All 13 unposted posts (29 Dec to 10 Jan) were rewritten this way, see brand-posts/_builder/short_posts.py.
 
 ## EXPLAINER 1 PM POSTS, NO PERSONAL VIEWS (Abyan, 28 Dec 2026 21.28, STRICT, from now on)
-Focus is AI automation, AI agents, AI and technology explainers (how do LLMs work, tokens, RAG, MCP, context windows, how an agent works and similar, only examples, never a fixed list), in plain words. Do NOT write personal opinion or view lines, no "I would be happy ... However I would prefer ..." and nothing that claims a view as his. Structure, a strong specific hook, one or two sourced fact sentences (source named and dated), one soft Lesson learned line, one question. Same image order and styles. Posts 29 Dec to 10 Jan were all rewritten this way, see brand-posts/_builder/explainer_posts.py. The weekly tasks must follow this rule.
+Focus is AI automation, AI agents, AI and technology explainers (how do LLMs work, tokens, RAG, MCP, context windows, how an agent works and similar, only examples, never a fixed list), in plain words. Do NOT write personal opinion or view lines, no "I would be happy ... However I would prefer ..." and nothing that claims a view as his. (SUPERSEDED for 1 PM posts by the section 1 PM POSTS, CATEGORIES AND WORDING, no Lesson learned line there.) Structure, a strong specific hook, one or two sourced fact sentences (source named and dated), one question. Same image order and styles. Posts 29 Dec to 10 Jan were all rewritten this way, see brand-posts/_builder/explainer_posts.py. The weekly tasks must follow this rule.
 
 NICHE MIX (Abyan, 28 Dec 2026 21.35 and 21.38, STRICT). Mainly AI agents and AI automation, about 3 posts in 4. Only occasionally, about 1 in 4, a wider tech explainer. Topics such as GPUs or data centres are only examples, never required. Never receptionist, retail or small everyday examples.
 
@@ -273,3 +273,8 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 - RANKING POSTS have NO "Lesson learned," line and NO "Let me explain." Only PERCENTAGE POSTS carry one soft "Lesson learned," line.
 - PERCENTAGE POSTS open with a real percentage, named dated source, one soft "Lesson learned," line, one question. Every percentage must be real.
 - After every Buffer edit, check the post again with get_post. Never report done before checking.
+
+
+## 1 PM IMAGE MATCH (28 Dec 2026 23.19)
+- The image on a 1 PM image day (quote, iMessage or card, with text only days between) must show the SAME topic and facts as that day's post text. When a post topic changes, rebuild the image (brand-posts/_builder/styles.py), view it with Read, update media and alt_text in queue.json and replace the asset in Buffer.
+- Current order from 29 Dec. text, quote, text, iMessage, text, card, text, quote, text, iMessage, text, card, text.
