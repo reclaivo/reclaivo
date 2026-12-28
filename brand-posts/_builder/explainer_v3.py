@@ -15,9 +15,9 @@ Your prompt is split into tokens.
 A server in a data centre predicts the reply one token at a time.
 The answer streams back to your screen.
 
-Lesson learned, every answer runs on real hardware, so fewer and shorter calls may cut cost and waiting time.
+Lesson learned, every answer runs on real hardware, so shorter prompts and fewer calls can cut cost and waiting time.
 
-Which step would you like explained in more detail?"""
+Would you like the tokens step broken down further?"""
 T["post45-fri02"]="""Ever noticed that an AI does not read words the way you do?
 
 It reads tokens.
@@ -32,9 +32,9 @@ In numbers.
 
 A model splits your text into these small pieces and predicts the next piece, one at a time.
 
-Lesson learned, knowing about tokens may explain why long prompts cost more, and why an agent that makes many calls can add up fast.
+Lesson learned, tokens tend to explain why long prompts cost more, and why an agent making many calls adds up fast.
 
-Would you like to see how your last prompt breaks into tokens?"""
+Want to see how your last prompt splits into tokens?"""
 T["ai04-mon04"]="""Can an AI really answer from your own documents?
 
 Yes, with RAG.
@@ -48,9 +48,9 @@ With it, the system first fetches the most relevant pages, then the model writes
 
 Ask about a policy and it pulls the right page first, with no retraining.
 
-Lesson learned, putting your latest documents behind the assistant may matter more than changing the model.
+Lesson learned, fresh documents behind an assistant can matter more than swapping the model.
 
-Which document would you want an assistant to read first?"""
+What is the first document you would hand over?"""
 T["ai05-tue05"]="""Is an AI agent just a chatbot with a new name?
 
 Not quite.
@@ -63,9 +63,9 @@ Agents let the model direct its own process and tool use.
 
 A tool that always summarises a document and files it is a workflow. An assistant that picks its own tools to reach a goal is closer to an agent.
 
-Lesson learned, a task with fixed steps may not need an agent at all.
+Lesson learned, a task with fixed steps might not need an agent at all.
 
-Which task in your week has fixed steps, and which does not?"""
+Looking at your week, which tasks follow fixed steps?"""
 T["ai06-wed06"]="""Why does an AI assistant forget the start of a long chat?
 
 The context window.
@@ -76,9 +76,9 @@ McKinsey explains that a context window is the amount of information a model can
 
 Past the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.
 
-Lesson learned, a long chat may work better when the key facts are repeated near the end.
+Lesson learned, repeating the key facts near the end tends to help in a long chat.
 
-What is the longest document you have asked an AI to read?"""
+How long was the longest document you gave an AI?"""
 T["ai07-thu07"]="""What actually happens when an AI agent uses a tool?
 
 Your app runs it, not the model.
@@ -89,9 +89,9 @@ Many people picture the model pressing the buttons itself. Google says otherwise
 
 Ask for a forecast and your app, not the model, fetches the weather data.
 
-Lesson learned, this split may be why an agent can only do what the app around it allows.
+Lesson learned, this split can explain why an agent only does what the app around it allows.
 
-Which tool would you let an agent call first?"""
+If an agent could call one tool tomorrow, which would it be?"""
 T["ai08-fri08"]="""What is MCP and why do so many AI tools plug into it?
 
 A shared standard for connecting tools.
@@ -102,9 +102,9 @@ The Linux Foundation said on 9 December 2025 that MCP, the Model Context Protoco
 
 Before a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.
 
-Lesson learned, a shared plug may save teams from rebuilding the same connection for every AI app.
+Lesson learned, one shared plug tends to save teams from rebuilding the same connection for each app.
 
-What would you connect to an AI app first?"""
+What would you plug in first?"""
 T["ai09-sat09"]="""Why do AI models run on GPUs and not ordinary processors?
 
 GPUs do many sums at once.
