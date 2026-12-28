@@ -83,11 +83,13 @@ The Linux Foundation said on 9 December 2025 that MCP, the Model Context Protoco
 Before a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.
 
 What would you plug in first?"""
-T["ai09-sat09"]="""Which five things should a person be able to do with a high risk AI system?
+T["ai09-sat09"]="""Which five patterns do AI agents and AI workflows use?
 
-Article 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.
+Anthropic described them in its Building Effective Agents guide, published in December 2024. They are prompt chaining, routing, parallelization, orchestrator workers and evaluator optimizer.
 
-Which of the five would be hardest to add to an agent?"""
+Each one splits a job differently, from simple steps in a row to one model checking the work of another.
+
+Which of the five would suit your next automation?"""
 T["ai10-sun10"]="""Thinking of building a first AI agent? Here is what it needs.
 
 Five simple parts.

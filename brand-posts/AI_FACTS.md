@@ -15,4 +15,4 @@
 - AMD 18 Dec 2026, DeepSeek V4.1 Flash 763B at up to 32 tokens per second on Ryzen AI Max+ PRO 495 (Igor's Lab, HWBusters, Guru3D, Tom's Hardware).
 - Robinhood 17 Dec 2026 agentic trading, 250,000 accounts since May (Robinhood newsroom, Cointelegraph via CryptoBriefing, FinanceFeeds).
 - Postman State of the API 8 Oct 2025, over 5,700 respondents, 89% of developers use generative AI daily, 24% design APIs for AI agents (postman.com, BusinessWire).
-- EU AI Act Article 14, Regulation 2024/1689, July 2024, human oversight of high risk AI.
+- Anthropic Building Effective Agents Dec 2024, five workflow patterns (prompt chaining, routing, parallelization, orchestrator workers, evaluator optimizer).

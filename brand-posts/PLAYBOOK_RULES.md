@@ -257,4 +257,5 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 - Hooks are mixed, not all questions. Use statements, numbers and lists as well.
 - Wording, body shape and closing question must not repeat across 1 PM posts.
 - Never retail, returns, refund, receptionist, order or hotel topics.
-- Generator is brand-posts/_builder/explainer_v3.py. New sources used 28 Dec 2026, Postman State of the API 8 Oct 2025 (5,700 respondents, 89% of developers use AI, 24% design APIs for agents), EU AI Act Article 14 (Regulation 2024/1689, July 2024).
+- Generator is brand-posts/_builder/explainer_v3.py. New sources used 28 Dec 2026, Postman State of the API 8 Oct 2025 (5,700 respondents, 89% of developers use AI, 24% design APIs for agents), Anthropic Building Effective Agents (Dec 2024, five workflow patterns).
+- NEVER country based or law based topics (no EU, UK, US, India or any country, no acts, laws or regulations). Never refunds, returns or sales. Topics are only AI agents, AI automation, AI and tech (how things work, tools, companies, research). Abyan, 28 Dec 2026 23.00, STRICT, from now on, all posts.

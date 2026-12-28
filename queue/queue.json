@@ -273,8 +273,8 @@
   {
    "id": "ai09-sat09",
    "due": "2027-01-05T13:00:00+00:00",
-   "text": "Which five things should a person be able to do with a high risk AI system?\n\nArticle 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.\n\nWhich of the five would be hardest to add to an agent?",
-   "text_linkedin": "Which five things should a person be able to do with a high risk AI system?\n\nArticle 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.\n\nWhich of the five would be hardest to add to an agent?",
+   "text": "Which five patterns do AI agents and AI workflows use?\n\nAnthropic described them in its Building Effective Agents guide, published in December 2024. They are prompt chaining, routing, parallelization, orchestrator workers and evaluator optimizer.\n\nEach one splits a job differently, from simple steps in a row to one model checking the work of another.\n\nWhich of the five would suit your next automation?",
+   "text_linkedin": "Which five patterns do AI agents and AI workflows use?\n\nAnthropic described them in its Building Effective Agents guide, published in December 2024. They are prompt chaining, routing, parallelization, orchestrator workers and evaluator optimizer.\n\nEach one splits a job differently, from simple steps in a row to one model checking the work of another.\n\nWhich of the five would suit your next automation?",
    "media": [
     "brand-posts/new/N09_Thousands_Of_Calculators.png"
    ],
@@ -288,7 +288,14 @@
    "alt_text": [
     "A GPU is thousands of tiny calculators working at once."
    ],
-   "mentions": []
+   "mentions": [
+    {
+     "name": "Anthropic",
+     "x": "@AnthropicAI",
+     "li_id": "74126343",
+     "li_vanity": "anthropicresearch"
+    }
+   ]
   },
   {
    "id": "ai10-sun10",
