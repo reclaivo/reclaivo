@@ -133,10 +133,10 @@
     {
       "id": "post45-fri02",
       "due": "2026-12-30T13:00:00+00:00",
-      "text": "Klarna said in 2024 that its AI assistant did the work of 700 customer service agents.\n\nIn May 2025 its CEO told Bloomberg that cost had been too predominant a factor and quality had suffered, and Klarna began hiring people for support again.\n\nI would be happy to judge an agent on money saved, because it is easy to track. However, I would prefer a return that includes quality, such as repeat contacts, because savings alone may hide a weaker experience.\n\nLesson learned, a clear job and a clear return can include quality as well as cost.\n\nWhich quality number would you track?",
-      "text_linkedin": "Klarna said in 2024 that its AI assistant did the work of 700 customer service agents.\n\nIn May 2025 its CEO told Bloomberg that cost had been too predominant a factor and quality had suffered, and Klarna began hiring people for support again.\n\nI would be happy to judge an agent on money saved, because it is easy to track. However, I would prefer a return that includes quality, such as repeat contacts, because savings alone may hide a weaker experience.\n\nLesson learned, a clear job and a clear return can include quality as well as cost.\n\nWhich quality number would you track?",
+      "text": "Do you know how an LLM reads your prompt?\n\nIt does not read words. It reads tokens, small pieces of text. OpenAI says that in English one token is about 4 characters, or about three quarters of a word. The model then predicts the next token, one at a time, to build its answer.\n\nLesson learned, knowing about tokens may explain why long prompts cost more, and why an agent that makes many calls can add up fast.\n\nWould you like to see how your last prompt breaks into tokens?",
+      "text_linkedin": "Do you know how an LLM reads your prompt?\n\nIt does not read words. It reads tokens, small pieces of text. OpenAI says that in English one token is about 4 characters, or about three quarters of a word. The model then predicts the next token, one at a time, to build its answer.\n\nLesson learned, knowing about tokens may explain why long prompts cost more, and why an agent that makes many calls can add up fast.\n\nWould you like to see how your last prompt breaks into tokens?",
       "media": [
-        "brand-posts/new/N03_Clear_Job_Clear_Return.png"
+        "brand-posts/new/N03_LLM_Reads_Tokens.png"
       ],
       "channels": [
         "twitter",
@@ -146,7 +146,7 @@
       "threads_topic": "AI Threads",
       "tag_id": "6b31445dcd21efd262a5b3ac",
       "alt_text": [
-        "An AI agent may do best with a clear job and a clear return."
+        "An LLM does not read words. It reads tokens."
       ]
     },
     {
