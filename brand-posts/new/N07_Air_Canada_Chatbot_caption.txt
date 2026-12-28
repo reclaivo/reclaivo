@@ -1,9 +1,9 @@
-in february 2024 a canadian tribunal ruled that air canada was responsible for wrong information its website chatbot gave a customer about bereavement fares. the airline was ordered to pay ca$812.02 in total.
+In February 2024 a Canadian tribunal ruled that Air Canada was responsible for wrong information its website chatbot gave a customer about bereavement fares. The airline was ordered to pay CA$812.02 in total.
 
-air canada had argued that the chatbot was a separate legal entity. the tribunal did not accept that.
+Air Canada had argued that the chatbot was a separate legal entity. The tribunal did not accept that.
 
-i would be happy to let a chatbot answer routine questions, because it can give customers fast replies. however, i would prefer that policy answers link to the exact source page and that unclear cases go to a person, because a company may be held responsible for what its bot says.
+I would be happy to let a chatbot answer routine questions, because it can give customers fast replies. However, I would prefer that policy answers link to the exact source page and that unclear cases go to a person, because a company may be held responsible for what its bot says.
 
-lesson learned, an agent answer may carry the same weight as an answer from a member of staff.
+Lesson learned, an agent answer may carry the same weight as an answer from a member of staff.
 
-would you let your bot answer policy questions today?
+Would you let your bot answer policy questions today?

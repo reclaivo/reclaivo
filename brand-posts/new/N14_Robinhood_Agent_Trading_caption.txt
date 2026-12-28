@@ -1,9 +1,9 @@
-robinhood said on 17 december that customers can connect three ai assistants to its trading system, and that more than 250,000 customers have opened agentic trading accounts since may.
+Robinhood said on 17 December that customers can connect three AI assistants to its trading system, and that more than 250,000 customers have opened agentic trading accounts since May.
 
-two of the three assistants need a human to approve every trade, while the third lets the customer choose whether to ask first. agents trade in a dedicated account kept apart from the main portfolio, and robinhood has not published performance data for these accounts.
+Two of the three assistants need a human to approve every trade, while the third lets the customer choose whether to ask first. Agents trade in a dedicated account kept apart from the main portfolio, and Robinhood has not published performance data for these accounts.
 
-i would be happy to let an agent research and propose actions, because that can save hours. however, i would prefer to keep approval switched on for anything that moves money, because a mistake with money may be harder to undo than a mistake in a draft.
+I would be happy to let an agent research and propose actions, because that can save hours. However, I would prefer to keep approval switched on for anything that moves money, because a mistake with money may be harder to undo than a mistake in a draft.
 
-lesson learned, a separate account with a clear limit and an approval step may be a useful pattern for other agent jobs.
+Lesson learned, a separate account with a clear limit and an approval step may be a useful pattern for other agent jobs.
 
-which action would you want to approve before an agent takes it?
+Which action would you want to approve before an agent takes it?

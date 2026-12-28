@@ -1,9 +1,9 @@
-in 2025, carnegie mellon researchers built a simulated software company staffed only by ai agents. the best agent fully completed 24% of the office tasks it was given.
+In 2025, Carnegie Mellon researchers built a simulated software company staffed only by AI agents. The best agent fully completed 24% of the office tasks it was given.
 
-one of the researchers later said a newer version reached 34%. models improve quickly, so i would read these numbers as a snapshot, not a verdict.
+One of the researchers later said a newer version reached 34%. Models improve quickly, so I would read these numbers as a snapshot, not a verdict.
 
-i would be happy to let an agent take over a task it passed in a public test, because that is useful evidence. however, i would prefer to run a small test on my own work first, because my tasks may differ from a benchmark.
+I would be happy to let an agent take over a task it passed in a public test, because that is useful evidence. However, I would prefer to run a small test on my own work first, because my tasks may differ from a benchmark.
 
-lesson learned, a one week test on real tasks may teach me more than a launch demo.
+Lesson learned, a one week test on real tasks may teach me more than a launch demo.
 
-what task would you test first?
+What task would you test first?

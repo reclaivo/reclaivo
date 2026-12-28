@@ -1,9 +1,9 @@
-in april 2025 users of the coding tool cursor were logged out when switching devices. an email from support, signed sam, said this was expected under a new policy.
+In April 2025 users of the coding tool Cursor were logged out when switching devices. An email from support, signed Sam, said this was expected under a new policy.
 
-there was no such policy and no person behind the reply. cursor co founder michael truell wrote on reddit that it was an incorrect response from a front line ai support bot, and users reported cancelling subscriptions.
+There was no such policy and no person behind the reply. Cursor co founder Michael Truell wrote on Reddit that it was an incorrect response from a front line AI support bot, and users reported cancelling subscriptions.
 
-i would be happy to use ai for first line support, because it can reply at any hour. however, i would prefer a clear ai label and an easy route to a person for account and policy questions, because a confident wrong answer may cost more trust than a slower right one.
+I would be happy to use AI for first line support, because it can reply at any hour. However, I would prefer a clear AI label and an easy route to a person for account and policy questions, because a confident wrong answer may cost more trust than a slower right one.
 
-lesson learned, a human route for policy questions may be worth keeping even when the bot is good.
+Lesson learned, a human route for policy questions may be worth keeping even when the bot is good.
 
-would you trust a support bot with a policy question?
+Would you trust a support bot with a policy question?
