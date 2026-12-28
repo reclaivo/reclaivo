@@ -119,8 +119,8 @@
   {
    "id": "text01-sat02",
    "due": "2026-12-29T13:00:00+00:00",
-   "text": "Where does an AI answer actually come from?\n\nA data centre.\n\nLet me explain.\n\nThe IEA Energy and AI report, published in April 2025, found that data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.\n\nThe journey in three steps.\nYour prompt is split into tokens.\nA server in a data centre predicts the reply one token at a time.\nThe answer streams back to your screen.\n\nLesson learned, every answer runs on real hardware, so shorter prompts and fewer calls can cut cost and waiting time.\n\nWould you like the tokens step broken down further?",
-   "text_linkedin": "Where does an AI answer actually come from?\n\nA data centre.\n\nLet me explain.\n\nThe IEA Energy and AI report, published in April 2025, found that data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.\n\nThe journey in three steps.\nYour prompt is split into tokens.\nA server in a data centre predicts the reply one token at a time.\nThe answer streams back to your screen.\n\nLesson learned, every answer runs on real hardware, so shorter prompts and fewer calls can cut cost and waiting time.\n\nWould you like the tokens step broken down further?",
+   "text": "Where does an AI answer actually come from?\n\nA data centre.\n\nLet me explain.\n\nThe IEA Energy and AI report, published in April 2025, found that data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.\n\nThe journey in three steps.\nYour prompt is split into tokens.\nA server in a data centre predicts the reply one token at a time.\nThe answer streams back to your screen.\n\nWould you like the tokens step broken down further?",
+   "text_linkedin": "Where does an AI answer actually come from?\n\nA data centre.\n\nLet me explain.\n\nThe IEA Energy and AI report, published in April 2025, found that data centres used about 415 TWh of electricity in 2024, around 1.5% of the world total.\n\nThe journey in three steps.\nYour prompt is split into tokens.\nA server in a data centre predicts the reply one token at a time.\nThe answer streams back to your screen.\n\nWould you like the tokens step broken down further?",
    "media": [],
    "channels": [
     "twitter",
@@ -141,8 +141,8 @@
   {
    "id": "post45-fri02",
    "due": "2026-12-30T13:00:00+00:00",
-   "text": "Ever noticed that an AI does not read words the way you do?\n\nIt reads tokens.\n\nLet me explain.\n\nOpenAI says in its help guide on tokens that one token is about 4 characters of English text, roughly three quarters of a word.\n\nIn numbers.\n100 tokens is about 75 words.\n2,048 tokens is about 1,500 words.\n\nA model splits your text into these small pieces and predicts the next piece, one at a time.\n\nLesson learned, tokens tend to explain why long prompts cost more, and why an agent making many calls adds up fast.\n\nWant to see how your last prompt splits into tokens?",
-   "text_linkedin": "Ever noticed that an AI does not read words the way you do?\n\nIt reads tokens.\n\nLet me explain.\n\nOpenAI says in its help guide on tokens that one token is about 4 characters of English text, roughly three quarters of a word.\n\nIn numbers.\n100 tokens is about 75 words.\n2,048 tokens is about 1,500 words.\n\nA model splits your text into these small pieces and predicts the next piece, one at a time.\n\nLesson learned, tokens tend to explain why long prompts cost more, and why an agent making many calls adds up fast.\n\nWant to see how your last prompt splits into tokens?",
+   "text": "Ever noticed that an AI does not read words the way you do?\n\nIt reads tokens.\n\nLet me explain.\n\nOpenAI says in its help guide on tokens that one token is about 4 characters of English text, roughly three quarters of a word.\n\nIn numbers.\n100 tokens is about 75 words.\n2,048 tokens is about 1,500 words.\n\nA model splits your text into these small pieces and predicts the next piece, one at a time.\n\nWant to see how your last prompt splits into tokens?",
+   "text_linkedin": "Ever noticed that an AI does not read words the way you do?\n\nIt reads tokens.\n\nLet me explain.\n\nOpenAI says in its help guide on tokens that one token is about 4 characters of English text, roughly three quarters of a word.\n\nIn numbers.\n100 tokens is about 75 words.\n2,048 tokens is about 1,500 words.\n\nA model splits your text into these small pieces and predicts the next piece, one at a time.\n\nWant to see how your last prompt splits into tokens?",
    "media": [
     "brand-posts/new/N03_LLM_Reads_Tokens.png"
    ],
@@ -168,8 +168,8 @@
   {
    "id": "ai04-mon04",
    "due": "2026-12-31T13:00:00+00:00",
-   "text": "Can an AI really answer from your own documents?\n\nYes, with RAG.\n\nLet me explain.\n\nResearchers at Facebook AI Research and university partners submitted a paper on 22 May 2020 that named retrieval augmented generation, or RAG.\n\nWithout it, a model answers from memory and may guess.\nWith it, the system first fetches the most relevant pages, then the model writes its answer from them.\n\nAsk about a policy and it pulls the right page first, with no retraining.\n\nLesson learned, fresh documents behind an assistant can matter more than swapping the model.\n\nWhat is the first document you would hand over?",
-   "text_linkedin": "Can an AI really answer from your own documents?\n\nYes, with RAG.\n\nLet me explain.\n\nResearchers at Facebook AI Research and university partners submitted a paper on 22 May 2020 that named retrieval augmented generation, or RAG.\n\nWithout it, a model answers from memory and may guess.\nWith it, the system first fetches the most relevant pages, then the model writes its answer from them.\n\nAsk about a policy and it pulls the right page first, with no retraining.\n\nLesson learned, fresh documents behind an assistant can matter more than swapping the model.\n\nWhat is the first document you would hand over?",
+   "text": "Your own documents can sit behind an AI assistant.\n\nThrough RAG.\n\nLet me explain.\n\nResearchers at Facebook AI Research and university partners submitted a paper on 22 May 2020 that named retrieval augmented generation, or RAG.\n\nWithout it, a model answers from memory and may guess.\nWith it, the system first fetches the most relevant pages, then the model writes its answer from them.\n\nAsk about a policy and it pulls the right page first, with no retraining.\n\nWhat is the first document you would hand over?",
+   "text_linkedin": "Your own documents can sit behind an AI assistant.\n\nThrough RAG.\n\nLet me explain.\n\nResearchers at Facebook AI Research and university partners submitted a paper on 22 May 2020 that named retrieval augmented generation, or RAG.\n\nWithout it, a model answers from memory and may guess.\nWith it, the system first fetches the most relevant pages, then the model writes its answer from them.\n\nAsk about a policy and it pulls the right page first, with no retraining.\n\nWhat is the first document you would hand over?",
    "media": [],
    "channels": [
     "twitter",
@@ -182,8 +182,8 @@
   {
    "id": "ai05-tue05",
    "due": "2027-01-01T13:00:00+00:00",
-   "text": "Is an AI agent just a chatbot with a new name?\n\nNot quite.\n\nLet me explain.\n\nIn its Building Effective Agents guide, published in December 2024, Anthropic separates two designs.\nWorkflows follow predefined code paths that use models and tools.\nAgents let the model direct its own process and tool use.\n\nA tool that always summarises a document and files it is a workflow. An assistant that picks its own tools to reach a goal is closer to an agent.\n\nLesson learned, a task with fixed steps might not need an agent at all.\n\nLooking at your week, which tasks follow fixed steps?",
-   "text_linkedin": "Is an AI agent just a chatbot with a new name?\n\nNot quite.\n\nLet me explain.\n\nIn its Building Effective Agents guide, published in December 2024, Anthropic separates two designs.\nWorkflows follow predefined code paths that use models and tools.\nAgents let the model direct its own process and tool use.\n\nA tool that always summarises a document and files it is a workflow. An assistant that picks its own tools to reach a goal is closer to an agent.\n\nLesson learned, a task with fixed steps might not need an agent at all.\n\nLooking at your week, which tasks follow fixed steps?",
+   "text": "89% of developers use AI, yet only 24% design their APIs for AI agents.\n\nPostman surveyed more than 5,700 developers, architects and executives for its State of the API report, published on 8 October 2025. The gap suggests many tools were built for people to read, not for agents to call.\n\nWhich of your tools could an agent use today?",
+   "text_linkedin": "89% of developers use AI, yet only 24% design their APIs for AI agents.\n\nPostman surveyed more than 5,700 developers, architects and executives for its State of the API report, published on 8 October 2025. The gap suggests many tools were built for people to read, not for agents to call.\n\nWhich of your tools could an agent use today?",
    "media": [
     "brand-posts/new/N05_Agent_vs_Workflow.png"
    ],
@@ -197,20 +197,13 @@
    "alt_text": [
     "Message thread explaining the difference between an AI workflow and an AI agent."
    ],
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "x": "@AnthropicAI",
-     "li_id": "74126343",
-     "li_vanity": "anthropicresearch"
-    }
-   ]
+   "mentions": []
   },
   {
    "id": "ai06-wed06",
    "due": "2027-01-02T13:00:00+00:00",
-   "text": "Why does an AI assistant forget the start of a long chat?\n\nThe context window.\n\nLet me explain.\n\nMcKinsey explains that a context window is the amount of information a model can process in one prompt, a bit like short term memory. An early large model could handle only 2,048 tokens at a time, about 1,500 words.\n\nPast the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.\n\nLesson learned, repeating the key facts near the end tends to help in a long chat.\n\nHow long was the longest document you gave an AI?",
-   "text_linkedin": "Why does an AI assistant forget the start of a long chat?\n\nThe context window.\n\nLet me explain.\n\nMcKinsey explains that a context window is the amount of information a model can process in one prompt, a bit like short term memory. An early large model could handle only 2,048 tokens at a time, about 1,500 words.\n\nPast the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.\n\nLesson learned, repeating the key facts near the end tends to help in a long chat.\n\nHow long was the longest document you gave an AI?",
+   "text": "An AI assistant can forget the start of a long chat.\n\nThe context window is why.\n\nLet me explain.\n\nMcKinsey explains that a context window is the amount of information a model can process in one prompt, a bit like short term memory. An early large model could handle only 2,048 tokens at a time, about 1,500 words.\n\nPast the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.\n\nHow long was the longest document you gave an AI?",
+   "text_linkedin": "An AI assistant can forget the start of a long chat.\n\nThe context window is why.\n\nLet me explain.\n\nMcKinsey explains that a context window is the amount of information a model can process in one prompt, a bit like short term memory. An early large model could handle only 2,048 tokens at a time, about 1,500 words.\n\nPast the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.\n\nHow long was the longest document you gave an AI?",
    "media": [],
    "channels": [
     "twitter",
@@ -231,8 +224,8 @@
   {
    "id": "ai07-thu07",
    "due": "2027-01-03T13:00:00+00:00",
-   "text": "What actually happens when an AI agent uses a tool?\n\nYour app runs it, not the model.\n\nLet me explain.\n\nMany people picture the model pressing the buttons itself. Google says otherwise in its Gemini API function calling documentation. The model only returns the function name and the details to use. Your application runs it and sends the result back so the model can write the answer.\n\nAsk for a forecast and your app, not the model, fetches the weather data.\n\nLesson learned, this split can explain why an agent only does what the app around it allows.\n\nIf an agent could call one tool tomorrow, which would it be?",
-   "text_linkedin": "What actually happens when an AI agent uses a tool?\n\nYour app runs it, not the model.\n\nLet me explain.\n\nMany people picture the model pressing the buttons itself. Google says otherwise in its Gemini API function calling documentation. The model only returns the function name and the details to use. Your application runs it and sends the result back so the model can write the answer.\n\nAsk for a forecast and your app, not the model, fetches the weather data.\n\nLesson learned, this split can explain why an agent only does what the app around it allows.\n\nIf an agent could call one tool tomorrow, which would it be?",
+   "text": "What actually happens when an AI agent uses a tool?\n\nYour app runs it, not the model.\n\nLet me explain.\n\nMany people picture the model pressing the buttons itself. Google says otherwise in its Gemini API function calling documentation. The model only returns the function name and the details to use. Your application runs it and sends the result back so the model can write the answer.\n\nAsk for a forecast and your app, not the model, fetches the weather data.\n\nIf an agent could call one tool tomorrow, which would it be?",
+   "text_linkedin": "What actually happens when an AI agent uses a tool?\n\nYour app runs it, not the model.\n\nLet me explain.\n\nMany people picture the model pressing the buttons itself. Google says otherwise in its Gemini API function calling documentation. The model only returns the function name and the details to use. Your application runs it and sends the result back so the model can write the answer.\n\nAsk for a forecast and your app, not the model, fetches the weather data.\n\nIf an agent could call one tool tomorrow, which would it be?",
    "media": [
     "brand-posts/new/N07_Model_Does_Not_Run_Tool.png"
    ],
@@ -258,8 +251,8 @@
   {
    "id": "ai08-fri08",
    "due": "2027-01-04T13:00:00+00:00",
-   "text": "What is MCP and why do so many AI tools plug into it?\n\nA shared standard for connecting tools.\n\nLet me explain.\n\nThe Linux Foundation said on 9 December 2025 that MCP, the Model Context Protocol, is a universal standard for connecting AI models to tools, data and applications, with more than 10,000 published MCP servers.\n\nBefore a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.\n\nLesson learned, one shared plug tends to save teams from rebuilding the same connection for each app.\n\nWhat would you plug in first?",
-   "text_linkedin": "What is MCP and why do so many AI tools plug into it?\n\nA shared standard for connecting tools.\n\nLet me explain.\n\nThe Linux Foundation said on 9 December 2025 that MCP, the Model Context Protocol, is a universal standard for connecting AI models to tools, data and applications, with more than 10,000 published MCP servers.\n\nBefore a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.\n\nLesson learned, one shared plug tends to save teams from rebuilding the same connection for each app.\n\nWhat would you plug in first?",
+   "text": "So many AI tools now plug into one standard.\n\nIt is called MCP.\n\nLet me explain.\n\nThe Linux Foundation said on 9 December 2025 that MCP, the Model Context Protocol, is a universal standard for connecting AI models to tools, data and applications, with more than 10,000 published MCP servers.\n\nBefore a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.\n\nWhat would you plug in first?",
+   "text_linkedin": "So many AI tools now plug into one standard.\n\nIt is called MCP.\n\nLet me explain.\n\nThe Linux Foundation said on 9 December 2025 that MCP, the Model Context Protocol, is a universal standard for connecting AI models to tools, data and applications, with more than 10,000 published MCP servers.\n\nBefore a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.\n\nWhat would you plug in first?",
    "media": [],
    "channels": [
     "twitter",
@@ -280,8 +273,8 @@
   {
    "id": "ai09-sat09",
    "due": "2027-01-05T13:00:00+00:00",
-   "text": "Why do AI models run on GPUs and not ordinary processors?\n\nGPUs do many sums at once.\n\nLet me explain.\n\nNvidia explains that a GPU packs thousands of cores, tiny calculators that work in parallel on the maths inside an AI model. An ordinary processor has a few powerful cores.\n\nOne person solving a thousand small sums takes a long time. A thousand people each solving one finish together.\n\nAI maths is a huge pile of small sums, so many small workers win.\n\nLesson learned, that parallel design may be why AI is built in data centres full of GPUs.\n\nWould you like a plain explanation of what those sums actually are?",
-   "text_linkedin": "Why do AI models run on GPUs and not ordinary processors?\n\nGPUs do many sums at once.\n\nLet me explain.\n\nNvidia explains that a GPU packs thousands of cores, tiny calculators that work in parallel on the maths inside an AI model. An ordinary processor has a few powerful cores.\n\nOne person solving a thousand small sums takes a long time. A thousand people each solving one finish together.\n\nAI maths is a huge pile of small sums, so many small workers win.\n\nLesson learned, that parallel design may be why AI is built in data centres full of GPUs.\n\nWould you like a plain explanation of what those sums actually are?",
+   "text": "Which five things should a person be able to do with a high risk AI system?\n\nArticle 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.\n\nWhich of the five would be hardest to add to an agent?",
+   "text_linkedin": "Which five things should a person be able to do with a high risk AI system?\n\nArticle 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.\n\nWhich of the five would be hardest to add to an agent?",
    "media": [
     "brand-posts/new/N09_Thousands_Of_Calculators.png"
    ],
@@ -295,20 +288,13 @@
    "alt_text": [
     "A GPU is thousands of tiny calculators working at once."
    ],
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "x": "@NVIDIA",
-     "li_id": "3608",
-     "li_vanity": "nvidia"
-    }
-   ]
+   "mentions": []
   },
   {
    "id": "ai10-sun10",
    "due": "2027-01-06T13:00:00+00:00",
-   "text": "Thinking of building a first AI agent? Here is what it needs.\n\nFive simple parts.\n\nLet me explain.\n\nThink of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.\n\nWithout the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.\n\nLesson learned, a five line card may catch problems that a demo hides.\n\nWhich line would be hardest to write?",
-   "text_linkedin": "Thinking of building a first AI agent? Here is what it needs.\n\nFive simple parts.\n\nLet me explain.\n\nThink of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.\n\nWithout the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.\n\nLesson learned, a five line card may catch problems that a demo hides.\n\nWhich line would be hardest to write?",
+   "text": "Thinking of building a first AI agent? Here is what it needs.\n\nFive simple parts.\n\nLet me explain.\n\nThink of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.\n\nWithout the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.\n\nWhich line would be hardest to write?",
+   "text_linkedin": "Thinking of building a first AI agent? Here is what it needs.\n\nFive simple parts.\n\nLet me explain.\n\nThink of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.\n\nWithout the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.\n\nWhich line would be hardest to write?",
    "media": [],
    "channels": [
     "twitter",
@@ -321,8 +307,8 @@
   {
    "id": "ai11-mon11",
    "due": "2027-01-07T13:00:00+00:00",
-   "text": "How does an AI automation run without anyone pressing a button?\n\nA trigger starts it.\n\nLet me explain.\n\nZapier describes a workflow as a trigger, the event that starts it, followed by one or more actions that run each time the trigger happens. An AI step can sit in the middle to read, sort or write.\n\nTrigger, a new email arrives.\nAI step, it sorts the email.\nAction, it adds it to the right folder.\n\nLesson learned, naming the trigger and the action first may make an automation easier to plan.\n\nWhat event in your week would you make a trigger?",
-   "text_linkedin": "How does an AI automation run without anyone pressing a button?\n\nA trigger starts it.\n\nLet me explain.\n\nZapier describes a workflow as a trigger, the event that starts it, followed by one or more actions that run each time the trigger happens. An AI step can sit in the middle to read, sort or write.\n\nTrigger, a new email arrives.\nAI step, it sorts the email.\nAction, it adds it to the right folder.\n\nLesson learned, naming the trigger and the action first may make an automation easier to plan.\n\nWhat event in your week would you make a trigger?",
+   "text": "How does an AI automation run without anyone pressing a button?\n\nA trigger starts it.\n\nLet me explain.\n\nZapier describes a workflow as a trigger, the event that starts it, followed by one or more actions that run each time the trigger happens. An AI step can sit in the middle to read, sort or write.\n\nTrigger, a new email arrives.\nAI step, it sorts the email.\nAction, it adds it to the right folder.\n\nWhat event in your week would you make a trigger?",
+   "text_linkedin": "How does an AI automation run without anyone pressing a button?\n\nA trigger starts it.\n\nLet me explain.\n\nZapier describes a workflow as a trigger, the event that starts it, followed by one or more actions that run each time the trigger happens. An AI step can sit in the middle to read, sort or write.\n\nTrigger, a new email arrives.\nAI step, it sorts the email.\nAction, it adds it to the right folder.\n\nWhat event in your week would you make a trigger?",
    "media": [
     "brand-posts/new/N11_What_Is_A_Trigger.png"
    ],
@@ -348,8 +334,8 @@
   {
    "id": "ai12-tue12",
    "due": "2027-01-08T13:00:00+00:00",
-   "text": "Ever seen an AI sound completely sure and still be wrong?\n\nThat is called a hallucination.\n\nLet me explain.\n\nGoogle Cloud defines an AI hallucination as an incorrect or misleading result that a model generates. It lists causes such as incomplete or biased training data and a lack of grounding in real world facts.\n\nTwo quick checks.\nOpen any link the AI gives you, because it may point to a page that never existed.\nAsk for the source of any number before you use it.\n\nLesson learned, checking a source link before using an AI answer may catch this early.\n\nWhen did an AI last give you a link that did not work?",
-   "text_linkedin": "Ever seen an AI sound completely sure and still be wrong?\n\nThat is called a hallucination.\n\nLet me explain.\n\nGoogle Cloud defines an AI hallucination as an incorrect or misleading result that a model generates. It lists causes such as incomplete or biased training data and a lack of grounding in real world facts.\n\nTwo quick checks.\nOpen any link the AI gives you, because it may point to a page that never existed.\nAsk for the source of any number before you use it.\n\nLesson learned, checking a source link before using an AI answer may catch this early.\n\nWhen did an AI last give you a link that did not work?",
+   "text": "Ever seen an AI sound completely sure and still be wrong?\n\nThat is called a hallucination.\n\nLet me explain.\n\nGoogle Cloud defines an AI hallucination as an incorrect or misleading result that a model generates. It lists causes such as incomplete or biased training data and a lack of grounding in real world facts.\n\nTwo quick checks.\nOpen any link the AI gives you, because it may point to a page that never existed.\nAsk for the source of any number before you use it.\n\nWhen did an AI last give you a link that did not work?",
+   "text_linkedin": "Ever seen an AI sound completely sure and still be wrong?\n\nThat is called a hallucination.\n\nLet me explain.\n\nGoogle Cloud defines an AI hallucination as an incorrect or misleading result that a model generates. It lists causes such as incomplete or biased training data and a lack of grounding in real world facts.\n\nTwo quick checks.\nOpen any link the AI gives you, because it may point to a page that never existed.\nAsk for the source of any number before you use it.\n\nWhen did an AI last give you a link that did not work?",
    "media": [],
    "channels": [
     "twitter",
@@ -370,8 +356,8 @@
   {
    "id": "ai13-wed13",
    "due": "2027-01-09T13:00:00+00:00",
-   "text": "Training and inference sound similar, so what is the difference?\n\nOne teaches the model, the other uses it.\n\nLet me explain.\n\nAn AWS builder article says training an AI model and running it in production are very different workloads, which is why AWS built separate chips. Trainium is mainly for training and Inferentia is for inference.\n\nTraining is years of study, done once at great cost.\nInference is answering one exam question, done every time someone asks.\n\nLesson learned, each question you send to an AI assistant is a small inference job running in a data centre.\n\nWhich of the two would you like explained in more detail?",
-   "text_linkedin": "Training and inference sound similar, so what is the difference?\n\nOne teaches the model, the other uses it.\n\nLet me explain.\n\nAn AWS builder article says training an AI model and running it in production are very different workloads, which is why AWS built separate chips. Trainium is mainly for training and Inferentia is for inference.\n\nTraining is years of study, done once at great cost.\nInference is answering one exam question, done every time someone asks.\n\nLesson learned, each question you send to an AI assistant is a small inference job running in a data centre.\n\nWhich of the two would you like explained in more detail?",
+   "text": "Training and inference sound similar, so what is the difference?\n\nOne teaches the model, the other uses it.\n\nLet me explain.\n\nAn AWS builder article says training an AI model and running it in production are very different workloads, which is why AWS built separate chips. Trainium is mainly for training and Inferentia is for inference.\n\nTraining is years of study, done once at great cost.\nInference is answering one exam question, done every time someone asks.\n\nWhich of the two would you like explained in more detail?",
+   "text_linkedin": "Training and inference sound similar, so what is the difference?\n\nOne teaches the model, the other uses it.\n\nLet me explain.\n\nAn AWS builder article says training an AI model and running it in production are very different workloads, which is why AWS built separate chips. Trainium is mainly for training and Inferentia is for inference.\n\nTraining is years of study, done once at great cost.\nInference is answering one exam question, done every time someone asks.\n\nWhich of the two would you like explained in more detail?",
    "media": [
     "brand-posts/new/N13_Training_Vs_Inference.png"
    ],
@@ -397,8 +383,8 @@
   {
    "id": "ai14-thu14",
    "due": "2027-01-10T13:00:00+00:00",
-   "text": "What do parameters in an AI model really tell you?\n\nThe numbers it learned.\n\nLet me explain.\n\nParameters are the numbers a model adjusts during training, a bit like dials. AMD said on 18 December 2026 that it ran a model of about 763 billion parameters on one Ryzen AI Max+ PRO 495 machine.\n\nIn numbers.\n763 billion parameters.\n2 bits per number.\nUp to 32 tokens per second, an average of three runs of one short prompt.\n\nLesson learned, model size alone may not tell you what hardware a task needs.\n\nWhich would you check first, the size of a model or the speed?",
-   "text_linkedin": "What do parameters in an AI model really tell you?\n\nThe numbers it learned.\n\nLet me explain.\n\nParameters are the numbers a model adjusts during training, a bit like dials. AMD said on 18 December 2026 that it ran a model of about 763 billion parameters on one Ryzen AI Max+ PRO 495 machine.\n\nIn numbers.\n763 billion parameters.\n2 bits per number.\nUp to 32 tokens per second, an average of three runs of one short prompt.\n\nLesson learned, model size alone may not tell you what hardware a task needs.\n\nWhich would you check first, the size of a model or the speed?",
+   "text": "What do parameters in an AI model really tell you?\n\nThe numbers it learned.\n\nLet me explain.\n\nParameters are the numbers a model adjusts during training, a bit like dials. AMD said on 18 December 2026 that it ran a model of about 763 billion parameters on one Ryzen AI Max+ PRO 495 machine.\n\nIn numbers.\n763 billion parameters.\n2 bits per number.\nUp to 32 tokens per second, an average of three runs of one short prompt.\n\nWhich would you check first, the size of a model or the speed?",
+   "text_linkedin": "What do parameters in an AI model really tell you?\n\nThe numbers it learned.\n\nLet me explain.\n\nParameters are the numbers a model adjusts during training, a bit like dials. AMD said on 18 December 2026 that it ran a model of about 763 billion parameters on one Ryzen AI Max+ PRO 495 machine.\n\nIn numbers.\n763 billion parameters.\n2 bits per number.\nUp to 32 tokens per second, an average of three runs of one short prompt.\n\nWhich would you check first, the size of a model or the speed?",
    "media": [],
    "channels": [
     "twitter",

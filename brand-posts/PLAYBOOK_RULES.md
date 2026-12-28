@@ -247,3 +247,14 @@ EXAMPLE OPENER MUST VARY (Abyan, 28 Dec 2026 22.21, STRICT, from now on). The ex
 ANSWER LINE UNDER THE HOOK (Abyan, 28 Dec 2026 22.30, STRICT, from now on, it replaces the old structure order). Every 1 PM post and every extra X and Threads post is built in this order, each on its own line with a blank line between. 1) The hook question. 2) A very short answer line on its own, for example "APIs." or "A data centre." or "Not quite.", never longer than about 40 characters. 3) A new paragraph starting "Let me explain." with the explanation (the explanation must not just repeat the answer line word for word, and it keeps the source named and dated). 4) The example paragraph with its varied opener (EXAMPLE OPENER MUST VARY). 5) One "Lesson learned," line. 6) One question. Example order, "How does an AI agent talk to other apps?" then "Through APIs." then "Let me explain." and so on. Still 650 characters at most (Threads parts 500), so trim the explanation if the answer line makes it too long. Applied to all queued and scheduled posts on 28 Dec 2026.
 
 LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me explain." sits alone on its own line, then a blank line, then the explanation paragraph starts underneath. Order, hook, blank line, answer line, blank line, "Let me explain.", blank line, explanation, blank line, example, blank line, "Lesson learned," line, blank line, question. Applies to every queued and scheduled post on all 3 channels and to every new post.
+
+## 1 PM POSTS, CATEGORIES AND WORDING (28 Dec 2026, from now on)
+- 1 PM posts only. The extra 8.30, 9, 6 and 7 PM posts keep their own style.
+- Keep each post's original category when restyling or replacing it. Explainer stays explainer, list post stays a list of five things, figure post stays a figure post (opens with a number). Change the topic only if needed.
+- Explainer layout: hook, short answer line, "Let me explain." alone on its line, explanation with a named dated source, example or walk through, one closing question.
+- List post and figure post keep their own original layout (no "Let me explain."). List post asks which five things and names all five. Figure post opens with a new figure and a named dated source.
+- NO "Lesson learned," line in any 1 PM post.
+- Hooks are mixed, not all questions. Use statements, numbers and lists as well.
+- Wording, body shape and closing question must not repeat across 1 PM posts.
+- Never retail, returns, refund, receptionist, order or hotel topics.
+- Generator is brand-posts/_builder/explainer_v3.py. New sources used 28 Dec 2026, Postman State of the API 8 Oct 2025 (5,700 respondents, 89% of developers use AI, 24% design APIs for agents), EU AI Act Article 14 (Regulation 2024/1689, July 2024).

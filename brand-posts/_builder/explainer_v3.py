@@ -15,8 +15,6 @@ Your prompt is split into tokens.
 A server in a data centre predicts the reply one token at a time.
 The answer streams back to your screen.
 
-Lesson learned, every answer runs on real hardware, so shorter prompts and fewer calls can cut cost and waiting time.
-
 Would you like the tokens step broken down further?"""
 T["post45-fri02"]="""Ever noticed that an AI does not read words the way you do?
 
@@ -32,12 +30,10 @@ In numbers.
 
 A model splits your text into these small pieces and predicts the next piece, one at a time.
 
-Lesson learned, tokens tend to explain why long prompts cost more, and why an agent making many calls adds up fast.
-
 Want to see how your last prompt splits into tokens?"""
-T["ai04-mon04"]="""Can an AI really answer from your own documents?
+T["ai04-mon04"]="""Your own documents can sit behind an AI assistant.
 
-Yes, with RAG.
+Through RAG.
 
 Let me explain.
 
@@ -48,35 +44,21 @@ With it, the system first fetches the most relevant pages, then the model writes
 
 Ask about a policy and it pulls the right page first, with no retraining.
 
-Lesson learned, fresh documents behind an assistant can matter more than swapping the model.
-
 What is the first document you would hand over?"""
-T["ai05-tue05"]="""Is an AI agent just a chatbot with a new name?
+T["ai05-tue05"]="""89% of developers use AI, yet only 24% design their APIs for AI agents.
 
-Not quite.
+Postman surveyed more than 5,700 developers, architects and executives for its State of the API report, published on 8 October 2025. The gap suggests many tools were built for people to read, not for agents to call.
 
-Let me explain.
+Which of your tools could an agent use today?"""
+T["ai06-wed06"]="""An AI assistant can forget the start of a long chat.
 
-In its Building Effective Agents guide, published in December 2024, Anthropic separates two designs.
-Workflows follow predefined code paths that use models and tools.
-Agents let the model direct its own process and tool use.
-
-A tool that always summarises a document and files it is a workflow. An assistant that picks its own tools to reach a goal is closer to an agent.
-
-Lesson learned, a task with fixed steps might not need an agent at all.
-
-Looking at your week, which tasks follow fixed steps?"""
-T["ai06-wed06"]="""Why does an AI assistant forget the start of a long chat?
-
-The context window.
+The context window is why.
 
 Let me explain.
 
 McKinsey explains that a context window is the amount of information a model can process in one prompt, a bit like short term memory. An early large model could handle only 2,048 tokens at a time, about 1,500 words.
 
 Past the limit, the oldest messages fall out of view, like the first pages of a notebook sliding off the desk.
-
-Lesson learned, repeating the key facts near the end tends to help in a long chat.
 
 How long was the longest document you gave an AI?"""
 T["ai07-thu07"]="""What actually happens when an AI agent uses a tool?
@@ -89,12 +71,10 @@ Many people picture the model pressing the buttons itself. Google says otherwise
 
 Ask for a forecast and your app, not the model, fetches the weather data.
 
-Lesson learned, this split can explain why an agent only does what the app around it allows.
-
 If an agent could call one tool tomorrow, which would it be?"""
-T["ai08-fri08"]="""What is MCP and why do so many AI tools plug into it?
+T["ai08-fri08"]="""So many AI tools now plug into one standard.
 
-A shared standard for connecting tools.
+It is called MCP.
 
 Let me explain.
 
@@ -102,24 +82,12 @@ The Linux Foundation said on 9 December 2025 that MCP, the Model Context Protoco
 
 Before a standard, each AI app needed its own connection to each tool. With one, a calendar connector built once can serve many apps.
 
-Lesson learned, one shared plug tends to save teams from rebuilding the same connection for each app.
-
 What would you plug in first?"""
-T["ai09-sat09"]="""Why do AI models run on GPUs and not ordinary processors?
+T["ai09-sat09"]="""Which five things should a person be able to do with a high risk AI system?
 
-GPUs do many sums at once.
+Article 14 of the EU AI Act, Regulation 2024/1689 published in July 2024, sets out the oversight. The person must be able to understand what the system can and cannot do, watch for over trusting its output, read the output correctly, override or reverse it, and stop it.
 
-Let me explain.
-
-Nvidia explains that a GPU packs thousands of cores, tiny calculators that work in parallel on the maths inside an AI model. An ordinary processor has a few powerful cores.
-
-One person solving a thousand small sums takes a long time. A thousand people each solving one finish together.
-
-AI maths is a huge pile of small sums, so many small workers win.
-
-Lesson learned, that parallel design may be why AI is built in data centres full of GPUs.
-
-Would you like a plain explanation of what those sums actually are?"""
+Which of the five would be hardest to add to an agent?"""
 T["ai10-sun10"]="""Thinking of building a first AI agent? Here is what it needs.
 
 Five simple parts.
@@ -129,8 +97,6 @@ Let me explain.
 Think of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.
 
 Without the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.
-
-Lesson learned, a five line card may catch problems that a demo hides.
 
 Which line would be hardest to write?"""
 T["ai11-mon11"]="""How does an AI automation run without anyone pressing a button?
@@ -145,8 +111,6 @@ Trigger, a new email arrives.
 AI step, it sorts the email.
 Action, it adds it to the right folder.
 
-Lesson learned, naming the trigger and the action first may make an automation easier to plan.
-
 What event in your week would you make a trigger?"""
 T["ai12-tue12"]="""Ever seen an AI sound completely sure and still be wrong?
 
@@ -160,8 +124,6 @@ Two quick checks.
 Open any link the AI gives you, because it may point to a page that never existed.
 Ask for the source of any number before you use it.
 
-Lesson learned, checking a source link before using an AI answer may catch this early.
-
 When did an AI last give you a link that did not work?"""
 T["ai13-wed13"]="""Training and inference sound similar, so what is the difference?
 
@@ -173,8 +135,6 @@ An AWS builder article says training an AI model and running it in production ar
 
 Training is years of study, done once at great cost.
 Inference is answering one exam question, done every time someone asks.
-
-Lesson learned, each question you send to an AI assistant is a small inference job running in a data centre.
 
 Which of the two would you like explained in more detail?"""
 T["ai14-thu14"]="""What do parameters in an AI model really tell you?
@@ -189,8 +149,6 @@ In numbers.
 763 billion parameters.
 2 bits per number.
 Up to 32 tokens per second, an average of three runs of one short prompt.
-
-Lesson learned, model size alone may not tell you what hardware a task needs.
 
 Which would you check first, the size of a model or the speed?"""
 BAD=re.compile(r"[:;\-\u2013\u2014'\u2019#]|http|www\.|\.md")
