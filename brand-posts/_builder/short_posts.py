@@ -23,7 +23,7 @@ Lesson learned, a clear job and a clear return can include quality as well as co
 Which quality number would you track?""",
 "ai04-mon04":"""Anthropic, OpenAI and Block gave their AI agent projects to one foundation in December 2025.
 
-The Agentic AI Foundation sits under the Linux Foundation, backed by Google, Microsoft and AWS. Its first projects are MCP, goose and AGENTS.md.
+The Agentic AI Foundation sits under the Linux Foundation, backed by Google, Microsoft and AWS. Its first projects are MCP, goose and a shared file format for agent instructions.
 
 I would be happy to pick the tool with the best features today, because results matter. However, I would prefer one that supports open standards such as MCP, because it may be easier to switch later.
 
