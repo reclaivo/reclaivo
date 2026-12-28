@@ -259,3 +259,10 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 - Never retail, returns, refund, receptionist, order or hotel topics.
 - Generator is brand-posts/_builder/explainer_v3.py. New sources used 28 Dec 2026, Postman State of the API 8 Oct 2025 (5,700 respondents, 89% of developers use AI, 24% design APIs for agents), Anthropic Building Effective Agents (Dec 2024, five workflow patterns).
 - NEVER country based or law based topics (no EU, UK, US, India or any country, no acts, laws or regulations). Never refunds, returns or sales. Topics are only AI agents, AI automation, AI and tech (how things work, tools, companies, research). Abyan, 28 Dec 2026 23.00, STRICT, from now on, all posts.
+
+## EXTRA POSTS (8.30, 9, 6 and 7 PM on X and Threads) (Abyan, 28 Dec 2026 23.04, STRICT, from now on)
+- These are NOT explainers. NEVER "Let me explain." and no answer line. They override HOOK STYLE V2 and ANSWER LINE for extras.
+- Two types only. (1) RANKING POST, a question asking for 3 or 5 things, one sentence on how they rank, the items named, one soft "Lesson learned," line, one question. (2) PERCENTAGE POST, opens with a real percentage, one or two sentences naming the source and date, one soft "Lesson learned," line, one question.
+- Percentages must be REAL and confirmed by WebSearch with the named source. Never invented or estimated.
+- Topics 60 percent AI agents and AI automation, rest AI and tech. Never country or law topics, never retail, refunds or sales. No tags on extras. One source once.
+- Used 28 Dec 2026 (percentage posts), Stanford AI Index 7 Apr 2025 (78% from 55%), MIT NANDA GenAI Divide Aug 2025 (5% reach production), Stack Overflow Developer Survey 2025 (84% use, 46% distrust), METR 10 Jul 2025 (19% longer), GitHub and Microsoft Research Feb 2023 (55.8% faster), Carnegie Mellon TheAgentCompany Jun 2025 (24%).

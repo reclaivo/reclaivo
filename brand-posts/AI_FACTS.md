@@ -16,3 +16,8 @@
 - Robinhood 17 Dec 2026 agentic trading, 250,000 accounts since May (Robinhood newsroom, Cointelegraph via CryptoBriefing, FinanceFeeds).
 - Postman State of the API 8 Oct 2025, over 5,700 respondents, 89% of developers use generative AI daily, 24% design APIs for AI agents (postman.com, BusinessWire).
 - Anthropic Building Effective Agents Dec 2024, five workflow patterns (prompt chaining, routing, parallelization, orchestrator workers, evaluator optimizer).
+- Stanford AI Index 7 Apr 2025, 78% of organisations used AI in 2024, up from 55% (hai.stanford.edu).
+- MIT NANDA GenAI Divide Aug 2025, only 5% of custom enterprise AI tools reach production, 150 interviews, 350 employee survey, 300 deployments (Fortune, Register, CampusTechnology).
+- Stack Overflow Developer Survey 2025 (Jul 2025), 84% use or plan to use AI tools, 46% distrust accuracy up from 31% (InfoWorld, TechRepublic, survey.stackoverflow.co).
+- METR 10 Jul 2025, 16 developers, 246 tasks, 19% longer with AI, expected 24% faster (metr.org).
+- GitHub and Microsoft Research, paper Feb 2023 (arXiv 2302.06590), Copilot group 55.8% faster on an HTTP server task.
