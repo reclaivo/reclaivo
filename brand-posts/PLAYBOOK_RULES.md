@@ -266,3 +266,10 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 - Percentages must be REAL and confirmed by WebSearch with the named source. Never invented or estimated.
 - Topics 60 percent AI agents and AI automation, rest AI and tech. Never country or law topics, never retail, refunds or sales. No tags on extras. One source once.
 - Used 28 Dec 2026 (percentage posts), Stanford AI Index 7 Apr 2025 (78% from 55%), MIT NANDA GenAI Divide Aug 2025 (5% reach production), Stack Overflow Developer Survey 2025 (84% use, 46% distrust), METR 10 Jul 2025 (19% longer), GitHub and Microsoft Research Feb 2023 (55.8% faster), Carnegie Mellon TheAgentCompany Jun 2025 (24%).
+
+
+## EXTRA POSTS, CORRECTION (28 Dec 2026 23.13)
+- RANKING POST is a real numbered list. Open with a line like "The top five ..." or a question, then lines "1. ...", "2. ...", "3. ..." in rank order, say how they are ranked, then one closing question.
+- RANKING POSTS have NO "Lesson learned," line and NO "Let me explain." Only PERCENTAGE POSTS carry one soft "Lesson learned," line.
+- PERCENTAGE POSTS open with a real percentage, named dated source, one soft "Lesson learned," line, one question. Every percentage must be real.
+- After every Buffer edit, check the post again with get_post. Never report done before checking.
