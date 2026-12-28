@@ -1,9 +1,9 @@
-Meta introduced Muse Network on 21 December, a feature that lets your personal Muse AI agent talk to the Muse agents of friends, family and colleagues to compare calendars and plan together.
+meta introduced muse network on 21 december, a feature that lets your personal muse ai agent talk to the muse agents of friends, family and colleagues to compare calendars and plan together.
 
-Both people have to approve the connection, invitations only go to Facebook friends or mutual Instagram followers, and you can read the conversation between the agents as it happens.
+both people have to approve the connection, invitations only go to facebook friends or mutual instagram followers, and you can read the conversation between the agents as it happens.
 
-I would be happy to let an agent handle the back and forth of finding a date, because group chats can take days. However, I would prefer to decide what my agent may share with each person and to read the first few chats, because agents may share more than expected.
+i would be happy to let an agent handle the back and forth of finding a date, because group chats can take days. however, i would prefer to decide what my agent may share with each person and to read the first few chats, because agents may share more than expected.
 
-Lesson learned, approval and a readable log are two small features that may build trust in agent to agent work.
+lesson learned, approval and a readable log are two small features that may build trust in agent to agent work.
 
-What would you let your agent share with the agent of a colleague?
+what would you let your agent share with the agent of a colleague?

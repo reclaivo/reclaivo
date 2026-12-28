@@ -195,3 +195,6 @@ The CONTENT MIX V2 started TOMORROW, Mon 28 Dec 2026, not 1 Jan. Any prompt or n
 
 ## NO ENQUIRIES LINE (Abyan, 28 Dec 2026, STRICT, from now on)
 Never add "For enquiries" or the connect@abyanhammad.com contact line to any post, image, caption or Threads part. It is removed everywhere going forward (the old carousel last slide rule is retired).
+
+## ALL LOWERCASE FOREVER (Abyan, 28 Dec 2026, STRICT, approved, wins over every older capital letter instruction)
+Every post on every channel (LinkedIn, X, Threads) is written in lowercase only, forever. That covers captions, every Threads part, image text, alt text, the quote image, the iMessage image (including its time stamp, so "today 2:37 pm") and the Twitter card text. Company names, ai, ceo and every acronym are lowercase too. The ONLY capitals are his name Abyan Hammad inside the Twitter card header. This replaces "Lesson learned," with "lesson learned," and "I would be happy" with "i would be happy". All other rules stay (no colon except the iMessage time stamp, no em dashes, kind opinions, one company once, no enquiries line). brand-posts/_builder/styles.py now lowercases automatically and gen_ai_posts.py has lc(). Posts already published on 28 Dec stay as they are, every unposted post (29 Dec onwards) in the queue and in Buffer was converted on 28 Dec 2026.

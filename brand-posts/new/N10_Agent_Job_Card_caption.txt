@@ -1,13 +1,13 @@
-A first AI agent may need less than a page of instructions. I think of it as a job card with five lines.
+a first ai agent may need less than a page of instructions. i think of it as a job card with five lines.
 
-Job, one sentence on what it does.
-Inputs, which files or messages it may read.
-Tools, which actions it may take.
-Owner, the person who reads a sample of its work each week.
-Stop rule, when it hands over to a person.
+job, one sentence on what it does.
+inputs, which files or messages it may read.
+tools, which actions it may take.
+owner, the person who reads a sample of its work each week.
+stop rule, when it hands over to a person.
 
-I would be happy to start with a loose brief, because it is quick to write. However, I would prefer to fill in all five lines first, because gaps tend to show up on the card before they show up in production.
+i would be happy to start with a loose brief, because it is quick to write. however, i would prefer to fill in all five lines first, because gaps tend to show up on the card before they show up in production.
 
-Lesson learned, a five line card may catch problems that a demo hides.
+lesson learned, a five line card may catch problems that a demo hides.
 
-Which line would be hardest to write for your own agent?
+which line would be hardest to write for your own agent?

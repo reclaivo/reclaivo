@@ -4,7 +4,7 @@
 2 quote_image(out, text)  text only on the faint mono topo background, size 104, lines at 45 percent strength. **bold** key phrase.
 3 imessage_image(out, messages, stamp)  cropped screenshot of a message thread. messages is a list of ('r' or 's', text).
    Received messages carry the profile picture (brand-posts/templates/pfp.png). Sent bubbles are blue. No status bar, no header,
-   no input bar. A cut off bubble at the top, a time stamp such as Today 2:37 pm (this is the ONE place a colon is allowed).
+   no input bar. A cut off bubble at the top, a time stamp such as today 2:37 pm (this is the ONE place a colon is allowed).
 Samples are in brand-posts/templates. Check every PNG with the Read tool before scheduling."""
 import os, subprocess, tempfile
 from reportlab.pdfgen import canvas
@@ -17,19 +17,22 @@ def _pdf_to_png(pdf,png):
     base=png[:-4]; subprocess.run(["pdftoppm","-png","-r","72","-singlefile",pdf,base],check=True)
 
 def twitter_card(out,paras,palette):
+    paras=[(t.lower(),sz,g) for t,sz,g in paras]   # ALL LOWERCASE forever (Abyan, 28 Dec 2026), only his name in the header keeps capitals
     keep=canvas.Canvas.drawRightString; canvas.Canvas.drawRightString=lambda *a,**k: None
     try:
         pdf=out[:-4]+"_tmp.pdf"; CL.build(pdf,"card",[paras],palette); _pdf_to_png(pdf,out); os.remove(pdf)
     finally: canvas.Canvas.drawRightString=keep
 
 def quote_image(out,text,size=104):
+    text=text.lower()   # ALL LOWERCASE forever (Abyan, 28 Dec 2026)
     orig=CL.topo
     CL.topo=lambda b,l,seed=11: orig(b,tuple(bb+(ll-bb)*0.45 for bb,ll in zip(b,l)),seed)
     try:
         pdf=out[:-4]+"_tmp.pdf"; CL.quote_card(pdf,"quote",text,size=size); _pdf_to_png(pdf,out); os.remove(pdf)
     finally: CL.topo=orig
 
-def imessage_image(out,messages,stamp="Today 2"+chr(58)+"37 pm",top_cut="Sure, send it"):
+def imessage_image(out,messages,stamp="today 2"+chr(58)+"37 pm",top_cut="sure, send it"):
+    messages=[(w,t.lower()) for w,t in messages]   # ALL LOWERCASE forever (Abyan, 28 Dec 2026)
     S=2; W,H=1080*S,1350*S
     s=lambda v:int(v*S)
     src=Image.open(PFP).convert("RGB")

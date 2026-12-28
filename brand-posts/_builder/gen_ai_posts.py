@@ -188,15 +188,25 @@ def lint(p):
             if b in t: bad.append(("card",b))
     return bad
 
+LOWER_STAMP="today 2"+chr(58)+"37 pm"
+def lc(p):
+    """Abyan, 28 Dec 2026, STRICT forever. Everything lowercase on every post and image, only his name Abyan Hammad (inside the card header) keeps capitals."""
+    q=dict(p)
+    for k in ("text","alt","quote"):
+        if q.get(k): q[k]=q[k].lower()
+    if q.get("card"): q["card"]=[(t.lower(),sz,g) for t,sz,g in q["card"]]
+    if q.get("msgs"): q["msgs"]=[(w,t.lower()) for w,t in q["msgs"]]
+    return q
+
 if __name__=="__main__":
     os.makedirs(OUT,exist_ok=True); problems=0
-    for p in POSTS:
+    for p in map(lc,POSTS):
         b=lint(p)
         if b: print("LINT",p["id"],b); problems+=1
         png=os.path.join(OUT,p["file"]+".png")
         if p["kind"]=="card": ST.twitter_card(png,p["card"],p["pal"])
         elif p["kind"]=="quote": ST.quote_image(png,p["quote"])
-        elif p["kind"]=="imessage": ST.imessage_image(png,p["msgs"])
+        elif p["kind"]=="imessage": ST.imessage_image(png,p["msgs"],stamp=LOWER_STAMP,top_cut="sure, send it")
         open(os.path.join(OUT,p["file"]+"_caption.txt"),"w").write(p["text"]+"\n")
         print(p["id"],p["due"],p["kind"],len(p["text"]))
     print("lint problems",problems)

@@ -1,9 +1,9 @@
-Cloudflare said on 22 December that calls to its incident response unit have risen 3,000% since 1 December, and it links the jump to hackers using autonomous AI tools.
+cloudflare said on 22 december that calls to its incident response unit have risen 3,000% since 1 december, and it links the jump to hackers using autonomous ai tools.
 
-Cloudflare did not publish the number of calls, so this is a rise in demand for help and not a count of attacks across the industry. It also described attackers going after staging sites and APIs, which may be protected less carefully than a main website.
+cloudflare did not publish the number of calls, so this is a rise in demand for help and not a count of attacks across the industry. it also described attackers going after staging sites and apis, which may be protected less carefully than a main website.
 
-I would be happy to let an AI agent build and test quickly in a staging site, because speed helps a team learn. However, I would prefer to give test systems the same access controls as live ones, because attackers using AI tools may find the weaker door faster than a person would.
+i would be happy to let an ai agent build and test quickly in a staging site, because speed helps a team learn. however, i would prefer to give test systems the same access controls as live ones, because attackers using ai tools may find the weaker door faster than a person would.
 
-Lesson learned, a short list of every test site and API a team owns may be a useful first security step.
+lesson learned, a short list of every test site and api a team owns may be a useful first security step.
 
-If you run a website or build with AI agents, which test system would you check first?
+if you run a website or build with ai agents, which test system would you check first?
