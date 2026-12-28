@@ -89,21 +89,28 @@ Anthropic described them in its Building Effective Agents guide, published in De
 
 Each one splits a job differently, from simple steps in a row to one model checking the work of another.
 
-Which of the five would suit your next automation?"""
-T["ai10-sun10"]="""Thinking of building a first AI agent? Here is what it needs.
+Would you start with a simple chain or a second model that checks the first?"""
+T["ai10-sun10"]="""A first AI agent needs five simple parts.
 
-Five simple parts.
+A written job card.
 
 Let me explain.
 
-Think of the agent as a new team member. Before it starts, it needs a job line, the inputs it may read, the tools it may use, an owner who checks its work each week, and a stop rule for when it hands over to a person.
+IBM explains in its guide to AI agents, published on 3 July 2024, that the user gives an agent its goals and decides which tools it may use. A card writes those choices down so nothing is left to guess.
 
-Without the card, an agent that helps with email may do anything. With the card, it sorts new emails into three groups, flags the urgent ones, and stops when a message needs a human.
+Five lines on the card.
+The job.
+The inputs it may read.
+The tools it may use.
+The person who checks its work each week.
+The stop rule for handing over to a human.
 
-Which line would be hardest to write?"""
-T["ai11-mon11"]="""How does an AI automation run without anyone pressing a button?
+Picture an email helper. With the card, it sorts new emails into three groups, flags the urgent ones and stops when a message needs a person.
 
-A trigger starts it.
+What would the first line of your card say?"""
+T["ai11-mon11"]="""Some AI automations run without anyone pressing a button.
+
+A trigger starts them.
 
 Let me explain.
 
@@ -114,7 +121,7 @@ AI step, it sorts the email.
 Action, it adds it to the right folder.
 
 What event in your week would you make a trigger?"""
-T["ai12-tue12"]="""Ever seen an AI sound completely sure and still be wrong?
+T["ai12-tue12"]="""An AI can sound completely sure and still be wrong.
 
 That is called a hallucination.
 
@@ -138,10 +145,10 @@ An AWS builder article says training an AI model and running it in production ar
 Training is years of study, done once at great cost.
 Inference is answering one exam question, done every time someone asks.
 
-Which of the two would you like explained in more detail?"""
-T["ai14-thu14"]="""What do parameters in an AI model really tell you?
+Which of the two are you paying for when you use an AI tool?"""
+T["ai14-thu14"]="""AI model sizes are quoted in parameters.
 
-The numbers it learned.
+They are the numbers it learned.
 
 Let me explain.
 
@@ -152,7 +159,7 @@ In numbers.
 2 bits per number.
 Up to 32 tokens per second, an average of three runs of one short prompt.
 
-Which would you check first, the size of a model or the speed?"""
+Does the size of a model change which one you pick?"""
 BAD=re.compile(r"[:;\-\u2013\u2014'\u2019#]|http|www\.|\.md")
 def split500(t):
     parts,cur=[],''
