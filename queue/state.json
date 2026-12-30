@@ -43,7 +43,9 @@
   "ai07-thu07|twitter": "6b351aa4bb0f54f22d5788ba",
   "ai05-tue05|threads": "6b351ab3efeef029ca18986f",
   "ai06-wed06|threads": "6b351ab30ddb17bb3ee83f44",
-  "ai07-thu07|threads": "6b351ac7bb0f54f22d5799b1"
+  "ai07-thu07|threads": "6b351ac7bb0f54f22d5799b1",
+  "ai08-fri08|twitter": "6b3523800ddb17bb3eed166c",
+  "ai08-fri08|threads": "6b352381bb0f54f22d5c3420"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -506,6 +508,8 @@
   "2026-12-27T13:51:48.666598+00:00 posted text01-sat02 linkedin",
   "2026-12-28T17:09:36.872371+00:00 posted ai08-fri08 linkedin",
   "2026-12-29T15:21:50.494960+00:00 posted ai09-sat09 linkedin",
-  "2026-12-30T14:39:28.075081+00:00 posted ai10-sun10 linkedin"
+  "2026-12-30T14:39:28.075081+00:00 posted ai10-sun10 linkedin",
+  "2026-12-30T15:30:09.505219+00:00 posted ai08-fri08 twitter",
+  "2026-12-30T15:30:10.119518+00:00 posted ai08-fri08 threads"
  ]
 }
