@@ -143,11 +143,19 @@ def create(item, ch, assets, with_topic):
     return r
 
 def scheduled_count(ch):
-    """How many posts are scheduled in Buffer for this channel right now (his own included). None if unknown."""
+    """How many 1 PM posts (13.00 London) are scheduled in Buffer for this channel right now. None if unknown.
+    The extra 8.30, 9, 6 and 7 PM posts are not counted, so they can never block a 1 PM post (fix 30 Dec 2026).
+    Buffer itself allows 10 scheduled posts per channel, so if the channel is full the post still waits."""
+    from zoneinfo import ZoneInfo
     try:
-        r = gql('query($i: PostsInput!){posts(first:100,input:$i){edges{node{id}}}}',
+        r = gql('query($i: PostsInput!){posts(first:100,input:$i){edges{node{id dueAt}}}}',
                 {'i': {'organizationId': ORG, 'filter': {'status': ['scheduled'], 'channelIds': [CH[ch]]}}})
-        return len(r['data']['posts']['edges'])
+        edges = r['data']['posts']['edges']
+        one_pm = 0
+        for e in edges:
+            d = dt.datetime.fromisoformat(e['node']['dueAt'].replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/London'))
+            if d.hour == 13 and d.minute == 0: one_pm += 1
+        return 10 if len(edges) >= 10 else one_pm
     except Exception:
         return None
 
