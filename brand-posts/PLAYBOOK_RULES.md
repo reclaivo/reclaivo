@@ -278,3 +278,10 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 ## 1 PM IMAGE MATCH (28 Dec 2026 23.19)
 - The image on a 1 PM image day (quote, iMessage or card, with text only days between) must show the SAME topic and facts as that day's post text. When a post topic changes, rebuild the image (brand-posts/_builder/styles.py), view it with Read, update media and alt_text in queue.json and replace the asset in Buffer.
 - Current order from 29 Dec. text, quote, text, iMessage, text, card, text, quote, text, iMessage, text, card, text.
+
+## NO BENEFITS ANGLE (Abyan, 30 Dec 2026 03.44, effective immediately, from now on)
+- Do NOT teach the benefits of AI automation or AI agents. Never write that they save time, money or effort, or that they make work faster, cheaper or more productive. Everybody knows that.
+- Write about HOW things work (tools, triggers, context windows, MCP, RAG, tokens, agent patterns) and WHAT real companies built or found, with named dated sources.
+- AI agents and AI automation stay about 60 percent of posts, the rest wider AI and tech. Occasional real examples are fine, never the saves time pitch.
+- Applies to 1 PM posts, extras, captions, images, Lesson learned lines and closing questions. Check every new text for words like saves, faster, cheaper, productivity, efficiency, boost before scheduling.
+- Percentage posts must therefore use facts about adoption, spend, quality, trust or how systems work, not speed or time gains.

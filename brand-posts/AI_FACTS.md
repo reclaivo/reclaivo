@@ -21,3 +21,6 @@
 - Stack Overflow Developer Survey 2025 (Jul 2025), 84% use or plan to use AI tools, 46% distrust accuracy up from 31% (InfoWorld, TechRepublic, survey.stackoverflow.co).
 - METR 10 Jul 2025, 16 developers, 246 tasks, 19% longer with AI, expected 24% faster (metr.org).
 - GitHub and Microsoft Research, paper Feb 2023 (arXiv 2302.06590), Copilot group 55.8% faster on an HTTP server task.
+
+- LangChain State of Agent Engineering, published December 2025, over 1,300 respondents. 57.3 percent have agents in production, up from 51 percent the year before. Quality is the biggest barrier (about one third). Source langchain.com/state-of-agent-engineering.
+- Menlo Ventures 2025 State of Generative AI in the Enterprise, published 9 December 2025, about 500 US enterprise decision makers. Coding was 4.0 billion of 7.3 billion departmental AI spend (55 percent). Source menlovc.com.
