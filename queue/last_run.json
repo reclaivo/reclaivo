@@ -1,25 +1,17 @@
 {
  "problems": [],
  "notes": [
-  "ai09-sat09 twitter: Buffer limit reached, will retry next run",
-  "ai09-sat09 threads: Buffer limit reached, will retry next run",
-  "ai10-sun10 twitter: Buffer limit reached, will retry next run",
-  "ai10-sun10 threads: Buffer limit reached, will retry next run",
+  "ai11-mon11 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai11-mon11 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai11-mon11 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai11-mon11 twitter: Buffer limit reached, will retry next run",
-  "ai11-mon11 threads: Buffer limit reached, will retry next run",
+  "ai12-tue12 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai12-tue12 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai12-tue12 twitter: Buffer limit reached, will retry next run",
-  "ai12-tue12 threads: Buffer limit reached, will retry next run",
-  "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai13-wed13 twitter: Buffer limit reached, will retry next run",
-  "ai13-wed13 threads: Buffer limit reached, will retry next run"
+  "ai13-wed13 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai13-wed13 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
  ],
  "still_waiting": [
-  "ai09-sat09|twitter",
-  "ai09-sat09|threads",
-  "ai10-sun10|twitter",
-  "ai10-sun10|threads",
   "ai11-mon11|twitter",
   "ai11-mon11|threads",
   "ai11-mon11|linkedin",
