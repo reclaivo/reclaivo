@@ -1,8 +1,8 @@
 {
- "problems": [],
+ "problems": [
+  "post45-fri02: due time 2026-12-30T13:00:00+00:00 has passed and it was never posted (post it by hand or move the date)"
+ ],
  "notes": [
-  "post45-fri02 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "post45-fri02 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai05-tue05 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai05-tue05 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai06-wed06 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
@@ -15,13 +15,15 @@
   "ai09-sat09 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai10-sun10 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai10-sun10 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai10-sun10 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai11-mon11 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai11-mon11 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai11-mon11 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai12-tue12 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
+  "ai12-tue12 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai13-wed13 twitter: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai13-wed13 threads: 10 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
  ],
  "still_waiting": [
   "post45-fri02|twitter",
@@ -38,7 +40,6 @@
   "ai09-sat09|threads",
   "ai10-sun10|twitter",
   "ai10-sun10|threads",
-  "ai10-sun10|linkedin",
   "ai11-mon11|twitter",
   "ai11-mon11|threads",
   "ai11-mon11|linkedin",

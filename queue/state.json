@@ -34,7 +34,8 @@
   "ai06-wed06|linkedin": "6b3117f4099bea9d03095f86",
   "ai07-thu07|linkedin": "6b2e79ee20526577bb5e6712",
   "ai08-fri08|linkedin": "6b3297d0fc98c371423c5ca4",
-  "ai09-sat09|linkedin": "6b33d00e83506ddaddc92a6c"
+  "ai09-sat09|linkedin": "6b33d00e83506ddaddc92a6c",
+  "ai10-sun10|linkedin": "6b35179fbb0f54f22d561b18"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -448,6 +449,10 @@
   "brand-posts/new/N11_What_Is_A_Trigger.png": {
    "id": "6b331494174c323f51e31b7b",
    "type": "image"
+  },
+  "brand-posts/new/N13_Training_Vs_Inference.png": {
+   "id": "6b3517a08a0d3d9003de85d4",
+   "type": "image"
   }
  },
  "log": [
@@ -492,6 +497,7 @@
   "2026-12-26T13:37:38.553430+00:00 posted quote09-wed30 linkedin",
   "2026-12-27T13:51:48.666598+00:00 posted text01-sat02 linkedin",
   "2026-12-28T17:09:36.872371+00:00 posted ai08-fri08 linkedin",
-  "2026-12-29T15:21:50.494960+00:00 posted ai09-sat09 linkedin"
+  "2026-12-29T15:21:50.494960+00:00 posted ai09-sat09 linkedin",
+  "2026-12-30T14:39:28.075081+00:00 posted ai10-sun10 linkedin"
  ]
 }
