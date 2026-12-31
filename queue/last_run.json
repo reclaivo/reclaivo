@@ -1,20 +1,17 @@
 {
  "problems": [],
  "notes": [
-  "ai11-mon11 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai11-mon11 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai11-mon11 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai12-tue12 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai13-wed13 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai13-wed13 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
+  "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai14-thu14 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai14-thu14 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
+  "ai14-thu14 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
  ],
  "still_waiting": [
-  "ai11-mon11|twitter",
-  "ai11-mon11|threads",
-  "ai11-mon11|linkedin",
   "ai12-tue12|twitter",
   "ai12-tue12|threads",
   "ai12-tue12|linkedin",
