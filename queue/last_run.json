@@ -1,9 +1,6 @@
 {
  "problems": [],
  "notes": [
-  "ai12-tue12 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai12-tue12 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
-  "ai12-tue12 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai13-wed13 twitter: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai13-wed13 threads: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
   "ai13-wed13 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)",
@@ -12,9 +9,6 @@
   "ai14-thu14 linkedin: 7 already scheduled, cap is 7, waiting (room kept for Abyan)"
  ],
  "still_waiting": [
-  "ai12-tue12|twitter",
-  "ai12-tue12|threads",
-  "ai12-tue12|linkedin",
   "ai13-wed13|twitter",
   "ai13-wed13|threads",
   "ai13-wed13|linkedin",
