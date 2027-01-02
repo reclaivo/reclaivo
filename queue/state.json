@@ -55,7 +55,10 @@
   "ai11-mon11|linkedin": "6b366bc75871fb99d5e8b581",
   "ai12-tue12|twitter": "6b37c36557624d7ef7ccd415",
   "ai12-tue12|threads": "6b37c3655491fab35033a785",
-  "ai12-tue12|linkedin": "6b37c36585d68a419c41f994"
+  "ai12-tue12|linkedin": "6b37c36585d68a419c41f994",
+  "ai13-wed13|twitter": "6b3902b74ded4d9c918c8ed6",
+  "ai13-wed13|threads": "6b3902b85491fab350bee8c3",
+  "ai13-wed13|linkedin": "6b3902b85491fab350beea8a"
  },
  "assets": {
   "brand-posts/post21/Post21_Top_10_Companies_Hold_41_Percent_Of_The_S_and_P_500_Slide-1.png": {
@@ -473,12 +476,13 @@
   "brand-posts/new/N13_Training_Vs_Inference.png": {
    "id": "6b3517a08a0d3d9003de85d4",
    "type": "image"
+  },
+  "brand-posts/new/N15_OSWorld_Gap.png": {
+   "id": "6b3902b8a48f01aa3e279e43",
+   "type": "image"
   }
  },
  "log": [
-  "2026-12-20T12:46:49.861074+00:00 posted post26-tue22 twitter",
-  "2026-12-20T21:50:27.157234+00:00 posted quote02-wed23 twitter",
-  "2026-12-20T21:50:27.411453+00:00 posted video1-thu24 twitter",
   "2026-12-20T21:50:28.633374+00:00 posted post28-sat26 threads",
   "2026-12-20T21:50:29.480588+00:00 posted post29-sun27 threads",
   "2026-12-20T21:50:34.775613+00:00 posted post30-2026-12-30 linkedin",
@@ -525,6 +529,9 @@
   "2026-12-31T14:50:47.434101+00:00 posted ai11-mon11 linkedin",
   "2027-01-01T15:16:53.364320+00:00 posted ai12-tue12 twitter",
   "2027-01-01T15:16:53.589515+00:00 posted ai12-tue12 threads",
-  "2027-01-01T15:16:53.785597+00:00 posted ai12-tue12 linkedin"
+  "2027-01-01T15:16:53.785597+00:00 posted ai12-tue12 linkedin",
+  "2027-01-02T13:59:19.818651+00:00 posted ai13-wed13 twitter",
+  "2027-01-02T13:59:20.212437+00:00 posted ai13-wed13 threads",
+  "2027-01-02T13:59:20.864740+00:00 posted ai13-wed13 linkedin"
  ]
 }
