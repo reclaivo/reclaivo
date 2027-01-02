@@ -1,0 +1,7 @@
+72.36% of computer tasks were completed by humans. The best AI model managed 12.24%.
+
+That comes from the OSWorld paper, posted on arXiv on 11 April 2024, which set 369 computer tasks for AI agents to try, so the two scores come from the same list of tasks.
+
+The gap showed how hard it was, at that time, for an agent to work a computer the way a person does.
+
+Which computer task would you test an agent on first?

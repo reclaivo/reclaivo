@@ -1,0 +1,11 @@
+Why do AI agents do worse over a longer conversation?
+
+Multi turn work is harder.
+
+Let me explain.
+
+Salesforce researchers posted the CRMArena Pro paper on arXiv on 24 May 2025. Across 19 business tasks, leading agents reached around 58% success in single turn tasks and about 35% in multi turn tasks, where the work runs over several messages.
+
+Imagine this, an agent answers one clear question and succeeds. Now it must ask two follow ups, remember the answers and then act, and every step is another place to slip.
+
+Do you test your agent with one message or a whole conversation?

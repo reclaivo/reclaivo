@@ -24,3 +24,19 @@
 
 - LangChain State of Agent Engineering, published December 2025, over 1,300 respondents. 57.3 percent have agents in production, up from 51 percent the year before. Quality is the biggest barrier (about one third). Source langchain.com/state-of-agent-engineering.
 - Menlo Ventures 2025 State of Generative AI in the Enterprise, published 9 December 2025, about 500 US enterprise decision makers. Coding was 4.0 billion of 7.3 billion departmental AI spend (55 percent). Source menlovc.com.
+
+## Added 2 Jan 2027 (Saturday top up, posts 11 to 24 Jan, each page opened and read)
+- OSWorld, arXiv 2404.07972, submitted 11 Apr 2024, 369 computer tasks, humans 72.36%, best model 12.24% (arxiv.org/abs/2404.07972).
+- Mistral AI Mixtral of Experts, 11 Dec 2023, 8 experts, 2 chosen per token, 46.7B total and 12.9B used per token (mistral.ai/news/mixtral-of-experts, arXiv 2401.04088 submitted 8 Jan 2024).
+- Micron at Hot Chips, reported by Wccftech 23 Aug 2026, compute about 3x every two years, HBM bandwidth under 2x (wccftech.com).
+- Brave blog 20 Aug 2025, Perplexity Comet indirect prompt injection (brave.com/blog/comet-prompt-injection). Fix not complete per Brave at that date.
+- Cognition, Walden Yan, Don't Build Multi-Agents, 12 Jun 2025 (cognition.com/blog/dont-build-multi-agents).
+- Hugging Face Transformers generation strategies documentation, greedy search and sampling (huggingface.co/docs/transformers/en/generation_strategies). Temperature is not defined on that page, so it is not used.
+- Capgemini Research Institute, press release 16 Jul 2025, 1,500 executives, confidence in fully autonomous agents 43% to 27%, 2% fully scaled.
+- Sierra tau bench blog 18 Mar 2025, pass^k, under 50% of tasks, about 25% over 8 repeats (sierra.ai/blog/tau-bench-shaping-development-evaluation-agents).
+- CRMArena Pro, arXiv 2505.18878, 24 May 2025, 19 tasks, about 58% single turn and 35% multi turn (Salesforce AI Research).
+- SWE bench, arXiv 2310.06770, first posted 10 Oct 2023, 2,294 problems, 12 repositories, best model 1.96%.
+- CrewAI 2026 State of Agentic AI, 500 executives, 65% already use agents, 81% scaled or expanding, 35% data readiness, reported by Digital Commerce 360 on 11 Feb 2026.
+- MemGPT, UC Berkeley, arXiv 2310.08560 (v2 12 Feb 2024), main context and external context parts.
+- AgentBench, arXiv 2308.03688, first posted 7 Aug 2023, ICLR 2024, 8 environments.
+- ReAct, arXiv 2210.03629, first posted 6 Oct 2022, ICLR 2023.

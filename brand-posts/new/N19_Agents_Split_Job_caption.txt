@@ -1,0 +1,11 @@
+Can two AI agents split one job cleanly?
+
+Only with shared context.
+
+Let me explain.
+
+Walden Yan of Cognition wrote on 12 June 2025 that actions carry implicit decisions, so agents that cannot see the full picture may make conflicting ones.
+
+Let us say one agent builds a game background in one art style and another builds the player in a different style. Each part works on its own, yet the two do not fit.
+
+How much of its work would you let one agent see from another?

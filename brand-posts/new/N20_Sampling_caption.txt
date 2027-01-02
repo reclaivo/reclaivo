@@ -1,0 +1,11 @@
+Ask an AI the same question twice and the answers may differ.
+
+Sampling does that.
+
+Let me explain.
+
+The Hugging Face documentation says greedy search is the default and picks the most likely token at each step. Sampling instead selects a token at random based on the probability across the whole vocabulary, which can give more creative and varied output.
+
+In practice, greedy is like always taking the top suggestion on a phone keyboard. Sampling is picking from the top few at random.
+
+Would you want your AI to pick the top word every time, or mix it up?

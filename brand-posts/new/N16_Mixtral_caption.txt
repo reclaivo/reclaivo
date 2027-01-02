@@ -1,0 +1,11 @@
+A model can hold 46.7B parameters and use only 12.9B for each token.
+
+It uses experts.
+
+Let me explain.
+
+Mistral AI said on 11 December 2023 that its Mixtral model has 8 groups of parameters called experts. A router picks two of them for every token, so most of the model sits idle on any single step.
+
+Picture this, a library with 8 reading rooms. For each word, a guide sends you to 2 rooms, so you never walk through all 8.
+
+Would you expect a model with experts to behave like one big model?

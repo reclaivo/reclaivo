@@ -1,0 +1,5 @@
+Confidence in fully autonomous AI agents fell from 43% to 27% in one year.
+
+The Capgemini Research Institute reported this on 16 July 2025, after surveying 1,500 executives at organisations with more than $1 billion in annual revenue. Only 2% had fully scaled agent deployment at that point. The survey covered the confidence of leaders, not the results of any one agent.
+
+What would an agent need to show you before you trusted it with a whole process?

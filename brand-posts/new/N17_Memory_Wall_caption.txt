@@ -1,0 +1,11 @@
+Why can a powerful AI chip still end up waiting?
+
+Memory.
+
+Let me explain.
+
+Micron said at the Hot Chips event in August 2026, as reported by Wccftech on 23 August 2026, that compute grows about 3x every two years while HBM memory bandwidth grows by less than 2x. HBM is the stacked memory placed right next to an AI chip.
+
+Think of it this way, a cook who can chop three times as fast as the ingredients arrive. The knife is not the limit.
+
+Which part of an AI system would you check first when it stalls?

@@ -1,0 +1,11 @@
+How do you test whether an AI can fix real code?
+
+With real GitHub issues.
+
+Let me explain.
+
+The SWE bench paper, first posted on 10 October 2023, built 2,294 problems from real issues across 12 popular Python repositories. A model reads the issue and the code, then has to write a fix. The best model tested solved a mere 1.96% of them.
+
+To make it real, picture one bug report from a public project. The model reads it, edits the code, and the result is checked against the project.
+
+Would you trust a score on real issues more than a score on puzzles?

@@ -1,0 +1,11 @@
+An AI agent that passes a task once may fail it the next time.
+
+Pass^k measures that.
+
+Let me explain.
+
+Sierra introduced the pass^k metric with tau bench, a test for agents. It measures the chance of success across k repeated runs of the same task. Sierra wrote on 18 March 2025 that top agents of the time succeeded in fewer than 50% of tasks, and only about 25% when a task was repeated 8 times.
+
+Take this case, a task solved 9 times in 10 looks strong, yet 8 clean passes in a row come up only about 43% of the time if each run is independent.
+
+How many repeat runs would you want before trusting an agent?

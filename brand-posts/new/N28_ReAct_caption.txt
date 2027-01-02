@@ -1,0 +1,11 @@
+How does an AI agent decide what to do next?
+
+It thinks, then acts.
+
+Let me explain.
+
+The ReAct paper, first posted on 6 October 2022 and presented at ICLR 2023, has a model write reasoning traces and task actions in an interleaved way. The reasoning helps it track and update its plan, and the actions let it reach outside sources such as knowledge bases.
+
+Here is a case, asked a question, the model writes a thought, searches a source, reads the result, then writes its next thought.
+
+Would you want to read the thoughts your agent writes between its actions?

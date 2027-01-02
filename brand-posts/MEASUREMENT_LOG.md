@@ -98,3 +98,6 @@ Day 7 review (facts, then interpretation)
 - Which examples prompted a story, objection or question. Missing, same reason. The Threads comment counts are highest on D04 slower task, D05 chatbot and D06 travel (2 each), which is a lead and not a finding.
 - Interpretation (early signal only, fewer than 5 comparable posts per format). The 13.00 carousel on its own is reaching very few people on all three channels, while short native Threads opinion posts reach more. Worth testing a first line that states the useful detail more sharply, and keeping the question in the caption so Threads readers have something to answer.
 - Next. Day 14 review on Sunday 3 Jan, it will also compare text only posts, carousels and single images once the first text posts have run.
+
+## Saturday top up 2 Jan 2027
+Built 14 one PM posts for 11 to 24 Jan (N15 to N28, Buffer tags created in org 6b171d3190b1909f40092dbd). Mix, 8 explainers, 2 list posts (14 and 22 Jan), 4 figure posts (11, 17, 21, 23 Jan). Images on 11, 13, 15, 17, 19, 21, 23 Jan (quote, iMessage, card violet, quote, iMessage, card blue, quote). Generator brand-posts/_builder/gen_jan11.py. Next to build is Mon 25 Jan, a card in lime. No company tags were added because no new LinkedIn organisation ids could be verified.

@@ -285,3 +285,7 @@ LET ME EXPLAIN ON ITS OWN LINE (Abyan, 28 Dec 2026 22.34, STRICT). "Let me expla
 - AI agents and AI automation stay about 60 percent of posts, the rest wider AI and tech. Occasional real examples are fine, never the saves time pitch.
 - Applies to 1 PM posts, extras, captions, images, Lesson learned lines and closing questions. Check every new text for words like saves, faster, cheaper, productivity, efficiency, boost before scheduling.
 - Percentage posts must therefore use facts about adoption, spend, quality, trust or how systems work, not speed or time gains.
+
+## Status 2 Jan 2027 (Saturday task)
+- Built and queued 11 to 24 Jan (ai15-mon11 to ai28-sun24, tags N15 to N28), generator brand-posts/_builder/gen_jan11.py. Image days 11 quote, 13 iMessage, 15 card violet, 17 quote, 19 iMessage, 21 card blue, 23 quote. Next to build is Mon 25 Jan, Twitter card in lime, then 26 Jan text, 27 Jan quote.
+- Companies and sources now used as well, Mistral AI, Micron, Brave, Perplexity, Cognition, Hugging Face, Capgemini, Sierra, Salesforce, CrewAI, UC Berkeley. Unverified tags were left plain (no verified LinkedIn ids for these yet).

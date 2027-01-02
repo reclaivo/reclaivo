@@ -1,0 +1,13 @@
+Which five places can hide an instruction for an AI browser?
+
+Brave researchers described a prompt injection in the Perplexity Comet browser in a post on 20 August 2025. The places it named were
+
+White text on a white background.
+An HTML comment.
+An invisible page element.
+A Reddit comment.
+A Facebook post.
+
+Brave said the browser passed page content to the model without separating it from the user request.
+
+Which of the five would you check first?

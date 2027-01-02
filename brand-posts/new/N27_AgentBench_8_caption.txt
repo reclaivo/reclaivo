@@ -1,0 +1,5 @@
+8 environments test whether a language model can act as an agent.
+
+The AgentBench paper, first posted on 7 August 2023 and published at ICLR 2024, found a clear gap between top commercial models and open source models no larger than 70B. It named poor long term reasoning, decision making and instruction following as the main obstacles. The test covers 8 different settings, so a model is judged across many kinds of tasks and not one.
+
+Which of those three would you test an agent on first?

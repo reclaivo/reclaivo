@@ -408,6 +408,237 @@
      "li_vanity": "amd"
     }
    ]
+  },
+  {
+   "id": "ai15-mon11",
+   "due": "2027-01-11T13:00:00+00:00",
+   "text": "72.36% of computer tasks were completed by humans. The best AI model managed 12.24%.\n\nThat comes from the OSWorld paper, posted on arXiv on 11 April 2024, which set 369 computer tasks for AI agents to try, so the two scores come from the same list of tasks.\n\nThe gap showed how hard it was, at that time, for an agent to work a computer the way a person does.\n\nWhich computer task would you test an agent on first?",
+   "text_linkedin": "72.36% of computer tasks were completed by humans. The best AI model managed 12.24%.\n\nThat comes from the OSWorld paper, posted on arXiv on 11 April 2024, which set 369 computer tasks for AI agents to try, so the two scores come from the same list of tasks.\n\nThe gap showed how hard it was, at that time, for an agent to work a computer the way a person does.\n\nWhich computer task would you test an agent on first?",
+   "media": [
+    "brand-posts/new/N15_OSWorld_Gap.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d28d392b2fb2d33730f6",
+   "mentions": [],
+   "alt_text": "Quote image reading Humans completed 72.36% of computer tasks. The best AI model managed 12.24%."
+  },
+  {
+   "id": "ai16-tue12",
+   "due": "2027-01-12T13:00:00+00:00",
+   "text": "A model can hold 46.7B parameters and use only 12.9B for each token.\n\nIt uses experts.\n\nLet me explain.\n\nMistral AI said on 11 December 2023 that its Mixtral model has 8 groups of parameters called experts. A router picks two of them for every token, so most of the model sits idle on any single step.\n\nPicture this, a library with 8 reading rooms. For each word, a guide sends you to 2 rooms, so you never walk through all 8.\n\nWould you expect a model with experts to behave like one big model?",
+   "text_linkedin": "A model can hold 46.7B parameters and use only 12.9B for each token.\n\nIt uses experts.\n\nLet me explain.\n\nMistral AI said on 11 December 2023 that its Mixtral model has 8 groups of parameters called experts. A router picks two of them for every token, so most of the model sits idle on any single step.\n\nPicture this, a library with 8 reading rooms. For each word, a guide sends you to 2 rooms, so you never walk through all 8.\n\nWould you expect a model with experts to behave like one big model?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d28e57624d7ef74408ad",
+   "mentions": []
+  },
+  {
+   "id": "ai17-wed13",
+   "due": "2027-01-13T13:00:00+00:00",
+   "text": "Why can a powerful AI chip still end up waiting?\n\nMemory.\n\nLet me explain.\n\nMicron said at the Hot Chips event in August 2026, as reported by Wccftech on 23 August 2026, that compute grows about 3x every two years while HBM memory bandwidth grows by less than 2x. HBM is the stacked memory placed right next to an AI chip.\n\nThink of it this way, a cook who can chop three times as fast as the ingredients arrive. The knife is not the limit.\n\nWhich part of an AI system would you check first when it stalls?",
+   "text_linkedin": "Why can a powerful AI chip still end up waiting?\n\nMemory.\n\nLet me explain.\n\nMicron said at the Hot Chips event in August 2026, as reported by Wccftech on 23 August 2026, that compute grows about 3x every two years while HBM memory bandwidth grows by less than 2x. HBM is the stacked memory placed right next to an AI chip.\n\nThink of it this way, a cook who can chop three times as fast as the ingredients arrive. The knife is not the limit.\n\nWhich part of an AI system would you check first when it stalls?",
+   "media": [
+    "brand-posts/new/N17_Memory_Wall.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d28e5871fb99d5ee9a6a",
+   "mentions": [],
+   "alt_text": "Message thread about Micron saying compute grows about 3x every two years while HBM memory bandwidth grows by less than 2x."
+  },
+  {
+   "id": "ai18-thu14",
+   "due": "2027-01-14T13:00:00+00:00",
+   "text": "Which five places can hide an instruction for an AI browser?\n\nBrave researchers described a prompt injection in the Perplexity Comet browser in a post on 20 August 2025. The places it named were\n\nWhite text on a white background.\nAn HTML comment.\nAn invisible page element.\nA Reddit comment.\nA Facebook post.\n\nBrave said the browser passed page content to the model without separating it from the user request.\n\nWhich of the five would you check first?",
+   "text_linkedin": "Which five places can hide an instruction for an AI browser?\n\nBrave researchers described a prompt injection in the Perplexity Comet browser in a post on 20 August 2025. The places it named were\n\nWhite text on a white background.\nAn HTML comment.\nAn invisible page element.\nA Reddit comment.\nA Facebook post.\n\nBrave said the browser passed page content to the model without separating it from the user request.\n\nWhich of the five would you check first?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d28f85d68a419cb90af8",
+   "mentions": []
+  },
+  {
+   "id": "ai19-fri15",
+   "due": "2027-01-15T13:00:00+00:00",
+   "text": "Can two AI agents split one job cleanly?\n\nOnly with shared context.\n\nLet me explain.\n\nWalden Yan of Cognition wrote on 12 June 2025 that actions carry implicit decisions, so agents that cannot see the full picture may make conflicting ones.\n\nLet us say one agent builds a game background in one art style and another builds the player in a different style. Each part works on its own, yet the two do not fit.\n\nHow much of its work would you let one agent see from another?",
+   "text_linkedin": "Can two AI agents split one job cleanly?\n\nOnly with shared context.\n\nLet me explain.\n\nWalden Yan of Cognition wrote on 12 June 2025 that actions carry implicit decisions, so agents that cannot see the full picture may make conflicting ones.\n\nLet us say one agent builds a game background in one art style and another builds the player in a different style. Each part works on its own, yet the two do not fit.\n\nHow much of its work would you let one agent see from another?",
+   "media": [
+    "brand-posts/new/N19_Agents_Split_Job.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d28f4ded4d9c9175e010",
+   "mentions": [],
+   "alt_text": "Card reading Cognition wrote that agents working apart can make conflicting decisions that do not fit together."
+  },
+  {
+   "id": "ai20-sat16",
+   "due": "2027-01-16T13:00:00+00:00",
+   "text": "Ask an AI the same question twice and the answers may differ.\n\nSampling does that.\n\nLet me explain.\n\nThe Hugging Face documentation says greedy search is the default and picks the most likely token at each step. Sampling instead selects a token at random based on the probability across the whole vocabulary, which can give more creative and varied output.\n\nIn practice, greedy is like always taking the top suggestion on a phone keyboard. Sampling is picking from the top few at random.\n\nWould you want your AI to pick the top word every time, or mix it up?",
+   "text_linkedin": "Ask an AI the same question twice and the answers may differ.\n\nSampling does that.\n\nLet me explain.\n\nThe Hugging Face documentation says greedy search is the default and picks the most likely token at each step. Sampling instead selects a token at random based on the probability across the whole vocabulary, which can give more creative and varied output.\n\nIn practice, greedy is like always taking the top suggestion on a phone keyboard. Sampling is picking from the top few at random.\n\nWould you want your AI to pick the top word every time, or mix it up?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d2904ded4d9c9175e011",
+   "mentions": []
+  },
+  {
+   "id": "ai21-sun17",
+   "due": "2027-01-17T13:00:00+00:00",
+   "text": "Confidence in fully autonomous AI agents fell from 43% to 27% in one year.\n\nThe Capgemini Research Institute reported this on 16 July 2025, after surveying 1,500 executives at organisations with more than $1 billion in annual revenue. Only 2% had fully scaled agent deployment at that point. The survey covered the confidence of leaders, not the results of any one agent.\n\nWhat would an agent need to show you before you trusted it with a whole process?",
+   "text_linkedin": "Confidence in fully autonomous AI agents fell from 43% to 27% in one year.\n\nThe Capgemini Research Institute reported this on 16 July 2025, after surveying 1,500 executives at organisations with more than $1 billion in annual revenue. Only 2% had fully scaled agent deployment at that point. The survey covered the confidence of leaders, not the results of any one agent.\n\nWhat would an agent need to show you before you trusted it with a whole process?",
+   "media": [
+    "brand-posts/new/N21_Trust_43_to_27.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d2905491fab350a8d382",
+   "mentions": [],
+   "alt_text": "Quote image reading Confidence in fully autonomous AI agents fell from 43% to 27% in one year."
+  },
+  {
+   "id": "ai22-mon18",
+   "due": "2027-01-18T13:00:00+00:00",
+   "text": "An AI agent that passes a task once may fail it the next time.\n\nPass^k measures that.\n\nLet me explain.\n\nSierra introduced the pass^k metric with tau bench, a test for agents. It measures the chance of success across k repeated runs of the same task. Sierra wrote on 18 March 2025 that top agents of the time succeeded in fewer than 50% of tasks, and only about 25% when a task was repeated 8 times.\n\nTake this case, a task solved 9 times in 10 looks strong, yet 8 clean passes in a row come up only about 43% of the time if each run is independent.\n\nHow many repeat runs would you want before trusting an agent?",
+   "text_linkedin": "An AI agent that passes a task once may fail it the next time.\n\nPass^k measures that.\n\nLet me explain.\n\nSierra introduced the pass^k metric with tau bench, a test for agents. It measures the chance of success across k repeated runs of the same task. Sierra wrote on 18 March 2025 that top agents of the time succeeded in fewer than 50% of tasks, and only about 25% when a task was repeated 8 times.\n\nTake this case, a task solved 9 times in 10 looks strong, yet 8 clean passes in a row come up only about 43% of the time if each run is independent.\n\nHow many repeat runs would you want before trusting an agent?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d2915871fb99d5ee9ac7",
+   "mentions": []
+  },
+  {
+   "id": "ai23-tue19",
+   "due": "2027-01-19T13:00:00+00:00",
+   "text": "Why do AI agents do worse over a longer conversation?\n\nMulti turn work is harder.\n\nLet me explain.\n\nSalesforce researchers posted the CRMArena Pro paper on arXiv on 24 May 2025. Across 19 business tasks, leading agents reached around 58% success in single turn tasks and about 35% in multi turn tasks, where the work runs over several messages.\n\nImagine this, an agent answers one clear question and succeeds. Now it must ask two follow ups, remember the answers and then act, and every step is another place to slip.\n\nDo you test your agent with one message or a whole conversation?",
+   "text_linkedin": "Why do AI agents do worse over a longer conversation?\n\nMulti turn work is harder.\n\nLet me explain.\n\nSalesforce researchers posted the CRMArena Pro paper on arXiv on 24 May 2025. Across 19 business tasks, leading agents reached around 58% success in single turn tasks and about 35% in multi turn tasks, where the work runs over several messages.\n\nImagine this, an agent answers one clear question and succeeds. Now it must ask two follow ups, remember the answers and then act, and every step is another place to slip.\n\nDo you test your agent with one message or a whole conversation?",
+   "media": [
+    "brand-posts/new/N23_Multi_Turn_Gap.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d29185d68a419cb90b3c",
+   "mentions": [],
+   "alt_text": "Message thread about Salesforce testing AI agents on 19 business tasks, with about 58% success in single turn tasks and about 35% in multi turn tasks."
+  },
+  {
+   "id": "ai24-wed20",
+   "due": "2027-01-20T13:00:00+00:00",
+   "text": "How do you test whether an AI can fix real code?\n\nWith real GitHub issues.\n\nLet me explain.\n\nThe SWE bench paper, first posted on 10 October 2023, built 2,294 problems from real issues across 12 popular Python repositories. A model reads the issue and the code, then has to write a fix. The best model tested solved a mere 1.96% of them.\n\nTo make it real, picture one bug report from a public project. The model reads it, edits the code, and the result is checked against the project.\n\nWould you trust a score on real issues more than a score on puzzles?",
+   "text_linkedin": "How do you test whether an AI can fix real code?\n\nWith real GitHub issues.\n\nLet me explain.\n\nThe SWE bench paper, first posted on 10 October 2023, built 2,294 problems from real issues across 12 popular Python repositories. A model reads the issue and the code, then has to write a fix. The best model tested solved a mere 1.96% of them.\n\nTo make it real, picture one bug report from a public project. The model reads it, edits the code, and the result is checked against the project.\n\nWould you trust a score on real issues more than a score on puzzles?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d29257624d7ef7440a73",
+   "mentions": []
+  },
+  {
+   "id": "ai26-fri22",
+   "due": "2027-01-22T13:00:00+00:00",
+   "text": "Which five parts let an AI agent remember more than its context window holds?\n\nUC Berkeley researchers described them in the MemGPT paper, revised on 12 February 2024.\n\nSystem instructions.\nWorking context.\nA first in, first out message queue.\nRecall storage.\nArchival storage.\n\nThe first three sit inside the context window. The last two sit outside it, and the model moves information between them with function calls.\n\nWhich of the five would you build first?",
+   "text_linkedin": "Which five parts let an AI agent remember more than its context window holds?\n\nUC Berkeley researchers described them in the MemGPT paper, revised on 12 February 2024.\n\nSystem instructions.\nWorking context.\nA first in, first out message queue.\nRecall storage.\nArchival storage.\n\nThe first three sit inside the context window. The last two sit outside it, and the model moves information between them with function calls.\n\nWhich of the five would you build first?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d293392b2fb2d33733a1",
+   "mentions": []
+  },
+  {
+   "id": "ai27-sat23",
+   "due": "2027-01-23T13:00:00+00:00",
+   "text": "8 environments test whether a language model can act as an agent.\n\nThe AgentBench paper, first posted on 7 August 2023 and published at ICLR 2024, found a clear gap between top commercial models and open source models no larger than 70B. It named poor long term reasoning, decision making and instruction following as the main obstacles. The test covers 8 different settings, so a model is judged across many kinds of tasks and not one.\n\nWhich of those three would you test an agent on first?",
+   "text_linkedin": "8 environments test whether a language model can act as an agent.\n\nThe AgentBench paper, first posted on 7 August 2023 and published at ICLR 2024, found a clear gap between top commercial models and open source models no larger than 70B. It named poor long term reasoning, decision making and instruction following as the main obstacles. The test covers 8 different settings, so a model is judged across many kinds of tasks and not one.\n\nWhich of those three would you test an agent on first?",
+   "media": [
+    "brand-posts/new/N27_AgentBench_8.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d29485d68a419cb90b85",
+   "mentions": [],
+   "alt_text": "Quote image reading 8 environments test whether a language model can act as an agent."
+  },
+  {
+   "id": "ai28-sun24",
+   "due": "2027-01-24T13:00:00+00:00",
+   "text": "How does an AI agent decide what to do next?\n\nIt thinks, then acts.\n\nLet me explain.\n\nThe ReAct paper, first posted on 6 October 2022 and presented at ICLR 2023, has a model write reasoning traces and task actions in an interleaved way. The reasoning helps it track and update its plan, and the actions let it reach outside sources such as knowledge bases.\n\nHere is a case, asked a question, the model writes a thought, searches a source, reads the result, then writes its next thought.\n\nWould you want to read the thoughts your agent writes between its actions?",
+   "text_linkedin": "How does an AI agent decide what to do next?\n\nIt thinks, then acts.\n\nLet me explain.\n\nThe ReAct paper, first posted on 6 October 2022 and presented at ICLR 2023, has a model write reasoning traces and task actions in an interleaved way. The reasoning helps it track and update its plan, and the actions let it reach outside sources such as knowledge bases.\n\nHere is a case, asked a question, the model writes a thought, searches a source, reads the result, then writes its next thought.\n\nWould you want to read the thoughts your agent writes between its actions?",
+   "media": [],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d29457624d7ef7440a75",
+   "mentions": []
+  },
+  {
+   "id": "ai25-thu21",
+   "due": "2027-01-21T13:00:00+00:00",
+   "text": "65% of large enterprises say they already use AI agents, and 35% name data readiness as an obstacle.\n\nCrewAI surveyed 500 senior executives at companies with more than $100 million in revenue, and Digital Commerce 360 reported the results on 11 February 2026. 81% said adoption is fully scaled or expanding across teams. Both figures come from the same group of leaders.\n\nWhich of those numbers surprises you most?",
+   "text_linkedin": "65% of large enterprises say they already use AI agents, and 35% name data readiness as an obstacle.\n\nCrewAI surveyed 500 senior executives at companies with more than $100 million in revenue, and Digital Commerce 360 reported the results on 11 February 2026. 81% said adoption is fully scaled or expanding across teams. Both figures come from the same group of leaders.\n\nWhich of those numbers surprises you most?",
+   "media": [
+    "brand-posts/new/N25_CrewAI_65.png"
+   ],
+   "channels": [
+    "twitter",
+    "threads",
+    "linkedin"
+   ],
+   "threads_topic": "AI Threads",
+   "tag_id": "6b38d2924ded4d9c9175e09f",
+   "mentions": [],
+   "alt_text": "Card reading 65% of large enterprises say they already use AI agents, and 35% name data readiness as an obstacle."
   }
  ]
 }

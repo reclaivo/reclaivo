@@ -1,0 +1,13 @@
+Which five parts let an AI agent remember more than its context window holds?
+
+UC Berkeley researchers described them in the MemGPT paper, revised on 12 February 2024.
+
+System instructions.
+Working context.
+A first in, first out message queue.
+Recall storage.
+Archival storage.
+
+The first three sit inside the context window. The last two sit outside it, and the model moves information between them with function calls.
+
+Which of the five would you build first?
